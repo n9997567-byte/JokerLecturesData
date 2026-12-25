@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "id": "surgery",
+      "icon": "🩸",
+      "ar": "الجراحة",
+      "en": "Surgery",
+      "color": "#b03a2e",
+      "lectures": [
+        {
+          "id": "surgery-1",
+          "no": 1,
+          "en": "Gastrointestinal Tract (GIT)",
+          "ar": "القناة الهضمية",
+          "pages": 8
+        },
+        {
+          "id": "surgery-2",
+          "no": 2,
+          "en": "Oral Cavity",
+          "ar": "تجويف الفم",
+          "pages": 11
+        },
+        {
+          "id": "surgery-3",
+          "no": 3,
+          "en": "Intestinal Obstruction",
+          "ar": "انسداد الأمعاء",
+          "pages": 10
+        },
+        {
+          "id": "surgery-4",
+          "no": 4,
+          "en": "The Vermiform Appendix — Acute Appendicitis",
+          "ar": "الزائدة الدودية — التهاب الزائدة الحاد",
+          "pages": 12
+        },
+        {
+          "id": "surgery-5",
+          "no": 5,
+          "en": "The Peritoneum & Abdominal Wall Hernia",
+          "ar": "الصفاق وفتق جدار البطن",
+          "pages": 8
+        },
+        {
+          "id": "surgery-6",
+          "no": 6,
+          "en": "Stomach and Duodenum",
+          "ar": "المعدة والاثني عشر",
+          "pages": 9
+        },
+        {
+          "id": "surgery-7",
+          "no": 7,
+          "en": "Spleen",
+          "ar": "الطحال",
+          "pages": 23
+        },
+        {
+          "id": "surgery-8",
+          "no": 8,
+          "en": "Gall Bladder and Bile Ducts",
+          "ar": "المرارة والقنوات الصفراوية",
+          "pages": 14
+        },
+        {
+          "id": "surgery-9",
+          "no": 9,
+          "en": "The Breast",
+          "ar": "الثدي",
+          "pages": 13
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "icon": "🫀",
+      "ar": "العناية المركزة",
+      "en": "Critical Care",
+      "color": "#7e1b1b",
+      "lectures": [
+        {
+          "id": "care-1",
+          "no": 1,
+          "en": "ICU Monitoring: Pulse Oximetry & Capnography",
+          "ar": "مراقبة العناية المركزة: قياس الأوكسيجين بالنبض وقياس ثاني أوكسيد الكربون",
+          "pages": 5
+        },
+        {
+          "id": "care-2",
+          "no": 2,
+          "en": "Acid–Base Balance",
+          "ar": "توازن الحمض والقاعدة",
+          "pages": 12
+        },
+        {
+          "id": "care-3",
+          "no": 3,
+          "en": "Mechanical Ventilation (MV) — Invasive Ventilation",
+          "ar": "التهوية الآلية — التهوية الغازية",
+          "pages": 20
+        },
+        {
+          "id": "care-4",
+          "no": 4,
+          "en": "Non-Invasive Ventilation (NIV)",
+          "ar": "التهوية غير الغازية",
+          "pages": 12
+        },
+        {
+          "id": "care-5",
+          "no": 5,
+          "en": "I:E Ratio",
+          "ar": "نسبة الشهيق إلى الزفير",
+          "pages": 4
+        },
+        {
+          "id": "care-6",
+          "no": 6,
+          "en": "Introduction About Mechanical Ventilation",
+          "ar": "مقدمة عن التهوية الآلية",
+          "pages": 10
+        },
+        {
+          "id": "care-7",
+          "no": 7,
+          "en": "Intensive Care Unit (ICU)",
+          "ar": "وحدة العناية المركزة",
+          "pages": 25
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "icon": "🩺",
+      "ar": "الباطنية",
+      "en": "Internal Medicine",
+      "color": "#12808a",
+      "lectures": [
+        {
+          "id": "medicine-1",
+          "no": 1,
+          "en": "Jaundice",
+          "ar": "اليرقان",
+          "pages": 5
+        },
+        {
+          "id": "medicine-2",
+          "no": 2,
+          "en": "Cerebrovascular Accident (CVA)",
+          "ar": "الحادثة الوعائية الدماغية",
+          "pages": 7
+        },
+        {
+          "id": "medicine-3",
+          "no": 3,
+          "en": "Peptic Ulcer Disease",
+          "ar": "داء القرحة الهضمية",
+          "pages": 6
+        },
+        {
+          "id": "medicine-4",
+          "no": 4,
+          "en": "Renal Failure: Acute and Chronic",
+          "ar": "الفشل الكلوي: الحاد والمزمن",
+          "pages": 7
+        },
+        {
+          "id": "medicine-5",
+          "no": 5,
+          "en": "Heart Failure",
+          "ar": "قصور القلب",
+          "pages": 6
+        },
+        {
+          "id": "medicine-6",
+          "no": 6,
+          "en": "Hypertension",
+          "ar": "ارتفاع ضغط الدم",
+          "pages": 8
+        },
+        {
+          "id": "medicine-7",
+          "no": 7,
+          "en": "Ischemic Heart Disease (IHD)",
+          "ar": "مرض القلب الإقفاري",
+          "pages": 8
+        }
+      ]
+    },
+    {
+      "id": "devices",
+      "icon": "🫁",
+      "ar": "الأجهزة النظري",
+      "en": "Devices Theory",
+      "color": "#1c3f6e",
+      "lectures": [
+        {
+          "id": "devices-1",
+          "no": 1,
+          "en": "Supraglottic Airway Devices",
+          "ar": "أجهزة مجرى الهواء فوق المزمار",
+          "pages": 10
+        },
+        {
+          "id": "devices-2",
+          "no": 2,
+          "en": "Anaesthetic Breathing Systems",
+          "ar": "أنظمة التنفس التخديرية",
+          "pages": 9
+        },
+        {
+          "id": "devices-3",
+          "no": 3,
+          "en": "Breathing Systems",
+          "ar": "أنظمة التنفس",
+          "pages": 19
+        }
+      ]
+    },
+    {
+      "id": "practical",
+      "icon": "💉",
+      "ar": "الأجهزة العملي",
+      "en": "Devices Practical",
+      "color": "#24507f",
+      "lectures": [
+        {
+          "id": "practical-1",
+          "no": 1,
+          "en": "Manual Resuscitators",
+          "ar": "أجهزة الإنعاش اليدوية",
+          "pages": 4
+        },
+        {
+          "id": "practical-2",
+          "no": 2,
+          "en": "Endotracheal Tube",
+          "ar": "أنبوب القصبة الهوائية",
+          "pages": 9
+        },
+        {
+          "id": "practical-3",
+          "no": 3,
+          "en": "Spinal, Epidural, and Combined Spinal–Epidural Anesthesia",
+          "ar": "التخدير الشوكي وفوق الجافية والمشترك بينهما",
+          "pages": 10
+        },
+        {
+          "id": "practical-4",
+          "no": 4,
+          "en": "Blood Warmer",
+          "ar": "مدفئ الدم",
+          "pages": 5
+        }
+      ]
+    }
+  ]
+}
