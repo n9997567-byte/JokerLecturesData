@@ -1,0 +1,430 @@
+{
+  "id": "practical-mcq-2",
+  "questions": [
+    {
+      "en": "A 34-year-old man has upper-airway burns and may develop obstruction. Which indication best supports endotracheal intubation?",
+      "ar": "رجل عمره 34 سنة لديه حروق في مجرى الهواء العلوي وقد يحدث انسداد. ما الداعي الأنسب للتنبيب الرغامي؟",
+      "options_en": [
+        "Cardiac arrest during CPR",
+        "Respiratory failure",
+        "Danger of upper airway obstruction",
+        "Loss of consciousness"
+      ],
+      "options_ar": [
+        "توقف القلب أثناء الإنعاش القلبي الرئوي",
+        "الفشل التنفسي",
+        "خطر حدوث انسداد مجرى الهواء العلوي",
+        "فقدان الوعي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 52-year-old woman is at risk of pulmonary aspiration. Why is endotracheal intubation indicated?",
+      "ar": "امرأة عمرها 52 سنة معرضة لخطر الاستنشاق الرئوي (pulmonary aspiration). لماذا يُنصح بالتنبيب الرغامي؟",
+      "options_en": [
+        "Assist ventilation during cardiac arrest",
+        "Support ventilation during general anaesthesia",
+        "Secure airway against aspiration risk",
+        "Treat upper airway obstruction"
+      ],
+      "options_ar": [
+        "المساعدة في التهوية أثناء توقف القلب",
+        "دعم التهوية أثناء التخدير العام",
+        "تأمين مجرى الهواء ضد خطر الاستنشاق الرئوي",
+        "علاج انسداد مجرى الهواء العلوي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A term neonate with respiratory failure needs endotracheal intubation. Which tube size is appropriate?",
+      "ar": "وليد مكتمل الحمل لديه فشل تنفسي ويحتاج إلى التنبيب الرغامي. ما حجم الأنبوب المناسب؟",
+      "options_en": [
+        "3.0 mm",
+        "2.5 mm",
+        "3.5 mm",
+        "4.0 mm"
+      ],
+      "options_ar": [
+        "3.0 ملم",
+        "2.5 ملم",
+        "3.5 ملم",
+        "4.0 ملم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which pairing gives size, then length-from-tip markings?",
+      "ar": "أي زوج يذكر الحجم ثم طول الأنبوب من طرفه؟",
+      "options_en": [
+        "Internal diameter (mm); length (cm)",
+        "External diameter (cm); length (mm)",
+        "External diameter (mm); length (cm)",
+        "Internal diameter (cm); length (mm)"
+      ],
+      "options_ar": [
+        "القطر الداخلي (mm)؛ الطول (cm)",
+        "القطر الخارجي (cm)؛ الطول (mm)",
+        "القطر الخارجي (mm)؛ الطول (cm)",
+        "القطر الداخلي (cm)؛ الطول (mm)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man is intubated during general anaesthesia. Which feature shows tube position on chest X-ray?",
+      "ar": "رجل عمره 68 سنة تم تنبيبه أثناء التخدير العام. ما الميزة التي تُظهر موضع الأنبوب في صورة الصدر بالأشعة؟",
+      "options_en": [
+        "Silicone coating on tube",
+        "Murphy eye opposite bevel",
+        "Left-facing oval bevel",
+        "Radiopaque line along tube"
+      ],
+      "options_ar": [
+        "طبقة سيليكون على الأنبوب",
+        "عين مورفي مقابل الشطبة",
+        "شطبة بيضوية متجهة إلى اليسار",
+        "خط معتم للأشعة على طول الأنبوب"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old woman is ventilated through a tracheal tube, but secretions occlude the bevel. What allows ventilation to continue?",
+      "ar": "امرأة عمرها 45 سنة تُهوّى عبر الأنبوب الرغامي، لكن الإفرازات تسد الشطبة (bevel). ما الذي يسمح باستمرار التهوية؟",
+      "options_en": [
+        "Radiopaque line along tube",
+        "Murphy eye side hole",
+        "Left-facing oval bevel",
+        "PVC tube wall"
+      ],
+      "options_ar": [
+        "خط معتم للأشعة على طول الأنبوب",
+        "فتحة عين مورفي الجانبية",
+        "شطبة بيضوية متجهة إلى اليسار",
+        "جدار الأنبوب من PVC"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which description matches most tracheal tube designs?",
+      "ar": "أي وصف ينطبق على معظم تصاميم الأنبوب الرغامي؟",
+      "options_en": [
+        "PVC tube; right-facing oval bevel",
+        "PVC tube; left-facing round bevel",
+        "PVC tube; left-facing oval bevel",
+        "Silicone tube; left-facing oval bevel"
+      ],
+      "options_ar": [
+        "أنبوب PVC؛ شطبة بيضوية متجهة لليمين",
+        "أنبوب PVC؛ شطبة مستديرة متجهة لليسار",
+        "أنبوب PVC؛ شطبة بيضوية متجهة لليسار",
+        "أنبوب سيليكون؛ شطبة بيضوية متجهة لليسار"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient is ventilated through an uncuffed endotracheal tube. For a given external diameter, what lumen does it provide, reducing resistance?",
+      "ar": "يُهوَّى مريض عبر أنبوب رغامي (endotracheal tube) بلا كُفّة. ما التجويف الذي يوفره لقطر خارجي معيّن، فيقلّل المقاومة؟",
+      "options_en": [
+        "Lumen blocked by secretions",
+        "No lumen for ventilation",
+        "Widest possible lumen",
+        "Narrowest possible lumen"
+      ],
+      "options_ar": [
+        "تجويف مسدود بالإفرازات",
+        "لا تجويف للتهوية",
+        "أوسع تجويف ممكن",
+        "أضيق تجويف ممكن"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A ventilated patient has a kinked tube and cuff herniation through the glottis. Both cause which problem?",
+      "ar": "لدى مريض مُهوَّى أنبوب منثنٍ وانفتاق الكُفّة عبر المزمار. كلاهما يسبّب أيّ مشكلة؟",
+      "options_en": [
+        "Tissue trauma",
+        "Oesophageal intubation",
+        "Bronchial intubation",
+        "Tracheal tube obstruction"
+      ],
+      "options_ar": [
+        "رضح الأنسجة",
+        "التنبيب المريئي",
+        "التنبيب القصبي",
+        "انسداد الأنبوب الرغامي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient needs head and neck surgery with an anatomically L-shaped, non-kinking tube. Which tube is chosen?",
+      "ar": "يحتاج مريض إلى جراحة الرأس والعنق بأنبوب تشريحي على شكل L لا ينثني. أيّ أنبوب يُختار؟",
+      "options_en": [
+        "Armoured tracheal tube",
+        "Uncuffed tracheal tube",
+        "Oxford tracheal tube",
+        "Polar nasal tube"
+      ],
+      "options_ar": [
+        "الأنبوب الرغامي المدرَّع",
+        "أنبوب رغامي بلا كُفّة",
+        "أنبوب أكسفورد الرغامي",
+        "الأنبوب الأنفي القطبي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During head and neck surgery, a patient's head is rotated and flexed. Which embedded feature prevents tube kinking and occlusion?",
+      "ar": "أثناء جراحة الرأس والعنق، يُدوَّر رأس مريض ويُثنى. أيّ ميزة مطمورة تمنع انثناء الأنبوب وانسداده؟",
+      "options_en": [
+        "Anatomical L-shaped design",
+        "Widest possible lumen",
+        "Embedded spiral wire",
+        "Preformed north-facing shape"
+      ],
+      "options_ar": [
+        "تصميم تشريحي بشكل L",
+        "أوسع تجويف ممكن",
+        "لولب سلكي مطمور",
+        "شكل شمالي مُشكَّل مسبقاً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient undergoes maxillofacial surgery needing connections at chin or forehead. Which preformed nasal tube avoids impeding surgical access?",
+      "ar": "يخضع مريض لجراحة الوجه والفكين ويحتاج وصلات عند الذقن أو الجبهة. أيّ أنبوب أنفي مُشكَّل مسبقاً لا يعيق الوصول الجراحي؟",
+      "options_en": [
+        "Oxford tube",
+        "Uncuffed tube",
+        "Armoured tube",
+        "Polar tube"
+      ],
+      "options_ar": [
+        "أنبوب أكسفورد",
+        "أنبوب بلا كُفّة",
+        "الأنبوب المدرَّع",
+        "الأنبوب القطبي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Three tracheal tube cuffs are sorted by volume. Which complete volume set applies?",
+      "ar": "تُصنَّف ثلاث كُفّات أنبوب رغامي حسب الحجم. أيّ مجموعة كاملة تنطبق؟",
+      "options_en": [
+        "High and medium volume only",
+        "High, medium, low volume",
+        "High and low volume only",
+        "Medium and low volume only"
+      ],
+      "options_ar": [
+        "حجم عالٍ ومتوسط فقط",
+        "حجم عالٍ ومتوسط ومنخفض",
+        "حجم عالٍ ومنخفض فقط",
+        "حجم متوسط ومنخفض فقط"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient's tube enters the oesophagus, and tissues are injured. Which pair of safety problems occurred?",
+      "ar": "يدخل أنبوب مريض إلى المريء، وتُصاب الأنسجة. أيّ زوج من مشاكل السلامة حدث؟",
+      "options_en": [
+        "Bronchial intubation, tissue trauma",
+        "Oesophageal intubation, tube obstruction",
+        "Oesophageal intubation, tissue trauma",
+        "Bronchial intubation, tube obstruction"
+      ],
+      "options_ar": [
+        "التنبيب القصبي، رضح الأنسجة",
+        "التنبيب المريئي، انسداد الأنبوب",
+        "التنبيب المريئي، رضح الأنسجة",
+        "التنبيب القصبي، انسداد الأنبوب"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old man undergoes laser surgery on the larynx, so a laser-resistant tracheal tube is chosen. What is its main purpose?",
+      "ar": "رجل عمره 45 سنة يخضع لجراحة ليزر على الحنجرة، فيُختار أنبوب رغامي مقاوم لليزر. ما الغرض الأساسي منه؟",
+      "options_en": [
+        "Better surgical laryngeal exposure",
+        "Withstand laser, avoid fire/damage",
+        "Continuous nerve monitoring with warnings",
+        "Sufficient length for nasal intubation"
+      ],
+      "options_ar": [
+        "كشف جراحي أفضل للحنجرة",
+        "تحمّل الليزر وتجنّب الحريق والتلف",
+        "مراقبة مستمرة للأعصاب مع تحذيرات",
+        "طول كافٍ للتنبيب الأنفي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During laser laryngeal surgery, blue saline leaks from the cuff. What does this indicate, and why was saline used?",
+      "ar": "أثناء جراحة ليزر على الحنجرة، يتسرّب محلول ملحي أزرق من الكُفّة. ماذا يعني ذلك، ولماذا استُخدم المحلول؟",
+      "options_en": [
+        "Cuff rupture; saline improves nerve monitoring",
+        "Vocal-cord contact; saline improves exposure",
+        "Cuff rupture; saline prevents airway fire",
+        "Tube displacement; saline enlarges diameter"
+      ],
+      "options_ar": [
+        "تمزّق الكُفّة؛ المحلول يحسّن مراقبة الأعصاب",
+        "تماس الحبال الصوتية؛ المحلول يحسّن الكشف",
+        "تمزّق الكُفّة؛ المحلول يمنع حريق المسلك الهوائي",
+        "انزياح الأنبوب؛ المحلول يكبّر القطر"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which pair lists two laser-resistant tracheal tube designs?",
+      "ar": "أي زوج يذكر تصميمين لأنابيب رغامية مقاومة لليزر؟",
+      "options_en": [
+        "Stainless steel, two cuffs; protective wrapping",
+        "Electrodes above cuff; earth cable",
+        "Small diameter; adult-sized cuff",
+        "Five-millimetre diameter; protective wrapping"
+      ],
+      "options_ar": [
+        "فولاذ مقاوم للصدأ بكُفّتين؛ غلاف واقٍ لليزر",
+        "أقطاب فوق الكُفّة؛ كابل تأريض",
+        "قطر صغير؛ كُفّة بحجم البالغين",
+        "قطر خمسة ملم؛ غلاف واقٍ"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old woman has thyroid surgery with nerve-damage risk. Tube electrodes above the cuff contact her vocal cords; what benefit follows?",
+      "ar": "امرأة عمرها 50 سنة تخضع لجراحة الغدة الدرقية مع خطر ضرر الأعصاب. أقطاب الأنبوب فوق الكُفّة تلامس حبالها الصوتية؛ ما الفائدة؟",
+      "options_en": [
+        "Improve surgical access to larynx",
+        "Continuous monitoring, visual/audible warnings",
+        "Identify cuff rupture by colour",
+        "Prevent airway fire with saline"
+      ],
+      "options_ar": [
+        "تحسين الوصول الجراحي للحنجرة",
+        "مراقبة مستمرة بتحذيرات بصرية وسمعية",
+        "كشف تمزّق الكُفّة باللون",
+        "منع حريق المسلك الهوائي بالمحلول"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "How is an evoked-potential tube connected for nerve monitoring?",
+      "ar": "كيف يُوصَل أنبوب الجهود المُثارة لمراقبة الأعصاب؟",
+      "options_en": [
+        "Electrodes to laser; earth to saline cuff",
+        "Electrodes to skin; earth to nerve stimulator",
+        "Electrodes to nerve stimulator; earth to skin",
+        "Electrodes to cuff; earth to vocal cords"
+      ],
+      "options_ar": [
+        "الأقطاب بالليزر؛ التأريض بكُفّة المحلول",
+        "الأقطاب على الجلد؛ التأريض بمنبّه الأعصاب",
+        "الأقطاب بمنبّه الأعصاب؛ التأريض على الجلد",
+        "الأقطاب بالكُفّة؛ التأريض بالحبال الصوتية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man needs better surgical access to the larynx. Which microlaryngeal tube design is usually used?",
+      "ar": "رجل عمره 60 سنة يحتاج وصولاً جراحياً أفضل إلى الحنجرة. أي تصميم للأنبوب الحنجري الدقيق يُستخدم عادة؟",
+      "options_en": [
+        "Stainless steel, two adult cuffs",
+        "5 mm internal diameter, adult cuff",
+        "5 mm internal diameter, child cuff",
+        "Adult diameter, 5 mm cuff"
+      ],
+      "options_ar": [
+        "فولاذ مقاوم للصدأ، كُفّتا بالغين",
+        "قطر داخلي 5 ملم، كُفّة بالغين",
+        "قطر داخلي 5 ملم، كُفّة أطفال",
+        "قطر بالغين، كُفّة 5 ملم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 35-year-old woman requires nasal intubation with a microlaryngeal tube. Why can this tube be used by that route?",
+      "ar": "امرأة عمرها 35 سنة تحتاج تنبيباً أنفياً بأنبوب حنجري دقيق. لماذا يمكن استخدام هذا الأنبوب بهذا الطريق؟",
+      "options_en": [
+        "Its length is sufficient",
+        "Its electrodes contact vocal cords",
+        "Its wrapping resists laser beams",
+        "Its cuff contains blue saline"
+      ],
+      "options_ar": [
+        "طوله كافٍ لذلك",
+        "أقطابه تلامس الحبال الصوتية",
+        "غلافه يقاوم أشعة الليزر",
+        "كُفّته تحوي محلولاً أزرق"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man has an oral endotracheal tube for IPPV. The cuff is inflated until no gas leak is heard; why?",
+      "ar": "رجل عمره 45 سنة لديه الأنبوب الرغامي عن طريق الفم للتهوية الإيجابية الضغط المتقطعة (IPPV). تُنفخ الكُفّة حتى لا يُسمع تسرّب للغاز؛ لماذا؟",
+      "options_en": [
+        "Wrinkles improve seal against tracheal wall",
+        "Pilot balloon valve injects air automatically",
+        "Airtight seal prevents aspiration, enables efficient IPPV",
+        "Pressure equilibrates over a wider area"
+      ],
+      "options_ar": [
+        "الطيّات تُحسّن الإحكام على جدار الرغامى",
+        "صمام البالون الدليلي يحقن الهواء تلقائياً",
+        "إحكام يمنع الاستنشاق الرئوي ويُحسّن التهوية",
+        "يتوزع الضغط بالتساوي على مساحة أوسع"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man is ventilated long-term with a high-pressure/low-volume cuff. Why may his tracheal mucosa develop necrosis?",
+      "ar": "رجل عمره 70 سنة يتلقى التهوية لفترة طويلة مع الكُفّة من نوع عالي الضغط منخفض الحجم. لماذا قد يحدث تنخّر في الغشاء المخاطي للرغامى؟",
+      "options_en": [
+        "It spreads pressure over wider area",
+        "It exerts high pressure on tracheal wall",
+        "Pilot balloon indicates cuff inflation",
+        "Wrinkles let secretions pass downward"
+      ],
+      "options_ar": [
+        "توزّع الضغط على مساحة أوسع",
+        "تضغط بشدة على جدار الرغامى",
+        "البالون الدليلي يدل على نفخ الكُفّة",
+        "الطيّات تسمح بمرور الإفرازات للأسفل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 50-year-old woman has an inflated low-pressure/high-volume cuff, yet secretions enter her lungs. What mechanism explains this?",
+      "ar": "امرأة عمرها 50 سنة لديها الكُفّة المنفوخة من نوع منخفض الضغط عالي الحجم، ومع ذلك تدخل الإفرازات إلى رئتيها. ما الآلية التي تفسّر ذلك؟",
+      "options_en": [
+        "Pressure equilibrates over wider area",
+        "It exerts high pressure on tracheal wall",
+        "Wrinkles can form in the cuff",
+        "Pilot balloon valve seals itself"
+      ],
+      "options_ar": [
+        "يتوزع الضغط على مساحة أوسع",
+        "تضغط بشدة على جدار الرغامى",
+        "قد تتشكل طيّات في الكُفّة",
+        "صمام البالون الدليلي يُغلق ذاتياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 65-year-old man needs his cuff inflated for a longer period, so a low-pressure/high-volume cuff is chosen. Why?",
+      "ar": "رجل عمره 65 سنة يحتاج بقاء الكُفّة منفوخة لفترة أطول، فاختير نوع منخفض الضغط عالي الحجم. لماذا؟",
+      "options_en": [
+        "Pilot balloon automatically regulates pressure",
+        "Wrinkles create an airtight seal",
+        "It completely prevents vomitus aspiration",
+        "Minimal wall pressure, spread over wide area"
+      ],
+      "options_ar": [
+        "البالون الدليلي ينظّم الضغط تلقائياً",
+        "الطيّات تصنع إحكاماً مانعاً للتسرب",
+        "تمنع الاستنشاق الرئوي للقيء تماماً",
+        "يبقى ضغط الجدار ضئيلاً ومتوزعاً باتساع"
+      ],
+      "answer": 3
+    }
+  ]
+}

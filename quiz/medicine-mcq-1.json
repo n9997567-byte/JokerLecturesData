@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-1",
+  "questions": [
+    {
+      "en": "A 55-year-old jaundiced man needs general anesthesia. Which drug should be avoided because of hepatotoxicity?",
+      "ar": "رجل عمره 55 سنة لديه يرقان ويحتاج إلى تخدير عام. أي دواء يجب تجنّبه بسبب سمّيته للكبد؟",
+      "options_en": [
+        "Halothane",
+        "Sevoflurane",
+        "Atracurium",
+        "Propofol"
+      ],
+      "options_ar": [
+        "الهالوثان (halothane)",
+        "السيفوفلوران (sevoflurane)",
+        "الأتراكوريوم (atracurium)",
+        "البروبوفول (propofol)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old woman with liver dysfunction needs neuromuscular blockade during surgery. Which muscle relaxant is preferred?",
+      "ar": "امرأة عمرها 40 سنة لديها ضعف في وظيفة الكبد وتحتاج إلى الإحصار العصبي العضلي أثناء الجراحة. أي مُرخٍ عضلي يُفضّل؟",
+      "options_en": [
+        "Halothane",
+        "Paracetamol",
+        "Propofol",
+        "Atracurium"
+      ],
+      "options_ar": [
+        "الهالوثان (halothane)",
+        "الباراسيتامول (paracetamol)",
+        "البروبوفول (propofol)",
+        "الأتراكوريوم (atracurium)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A jaundiced patient needs pain relief after surgery. Which drug should be limited to avoid hepatotoxicity?",
+      "ar": "مريض لديه يرقان ويحتاج إلى مسكّن للألم بعد الجراحة. أي دواء يجب الحدّ منه لتجنّب سمّية الكبد؟",
+      "options_en": [
+        "Propofol",
+        "Sevoflurane",
+        "Atracurium",
+        "Paracetamol"
+      ],
+      "options_ar": [
+        "البروبوفول (propofol)",
+        "السيفوفلوران (sevoflurane)",
+        "الأتراكوريوم (atracurium)",
+        "الباراسيتامول (paracetamol)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A jaundiced patient has coagulopathy before surgery. Which anesthetic plan is safest?",
+      "ar": "مريض لديه يرقان واعتلال التخثر (coagulopathy) قبل الجراحة. أي خطة تخدير هي الأكثر أماناً؟",
+      "options_en": [
+        "Regional anesthesia despite coagulopathy",
+        "Long-acting hepatotoxic agents",
+        "General anesthesia, avoiding regional technique",
+        "General anesthesia with halothane"
+      ],
+      "options_ar": [
+        "تخدير ناحي رغم اعتلال التخثر",
+        "أدوية طويلة المفعول وسامة للكبد",
+        "تخدير عام مع تجنّب التخدير الناحي",
+        "تخدير عام بالهالوثان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "In general anesthesia for jaundice, which drug property is preferred?",
+      "ar": "في التخدير العام لمريض اليرقان، أي خاصية دوائية تُفضّل؟",
+      "options_en": [
+        "Long duration of action",
+        "Correction of coagulopathy",
+        "Hepatotoxic effect",
+        "Minimal hepatic metabolism"
+      ],
+      "options_ar": [
+        "مدة مفعول طويلة",
+        "تصحيح اعتلال التخثر",
+        "تأثير سام للكبد",
+        "الاستقالب الكبدي الأدنى"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old jaundiced patient has suspected obstruction before surgery. Which investigation best assesses this suspected obstruction?",
+      "ar": "مريض عمره 55 سنة مصاب باليرقان ويُشتبه بانسداد لديه قبل العملية. ما الفحص الأنسب لتقييم هذا الانسداد المشتبه به؟",
+      "options_en": [
+        "MRCP",
+        "PT/INR",
+        "Serum albumin",
+        "Viral markers"
+      ],
+      "options_ar": [
+        "تصوير الأقنية الصفراوية بالرنين (MRCP)",
+        "PT/INR",
+        "ألبومين المصل",
+        "الواسمات الفيروسية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old jaundiced man needs general anesthesia, and halothane is proposed. Why should halothane be avoided?",
+      "ar": "رجل عمره 60 سنة مصاب باليرقان يحتاج إلى تخدير عام، واقتُرح الهالوثان (halothane). لماذا يجب تجنّب الهالوثان؟",
+      "options_en": [
+        "It is hepatotoxic",
+        "It has minimal hepatic metabolism",
+        "It prevents hypovolemia",
+        "It corrects electrolytes"
+      ],
+      "options_ar": [
+        "لأنه سام للكبد",
+        "لاستقلابه الكبدي الأدنى",
+        "لأنه يمنع نقص حجم الدم",
+        "لأنه يصحّح الكهارل"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 48-year-old jaundiced man with coagulopathy is scheduled for surgery. Which anesthetic approach should be avoided?",
+      "ar": "رجل عمره 48 سنة مصاب باليرقان واعتلال التخثر (coagulopathy) وسيجري عملية جراحية. ما طريقة التخدير التي يجب تجنّبها؟",
+      "options_en": [
+        "Regional anesthesia",
+        "Muscle relaxation with atracurium",
+        "General anesthesia with sevoflurane",
+        "General anesthesia with propofol"
+      ],
+      "options_ar": [
+        "التخدير الناحي",
+        "إرخاء العضلات بالأتراكوريوم (atracurium)",
+        "التخدير العام بالسيفوفلوران (sevoflurane)",
+        "التخدير العام بالبروبوفول (propofol)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why is atracurium preferred as a muscle relaxant in jaundice?",
+      "ar": "لماذا يُفضّل الأتراكوريوم (atracurium) كمُرخٍ عضلي في اليرقان؟",
+      "options_en": [
+        "It corrects coagulopathy",
+        "Minimal hepatic metabolism",
+        "Long-acting hepatotoxic effect",
+        "It replaces coagulation testing"
+      ],
+      "options_ar": [
+        "يصحّح اعتلال التخثر",
+        "استقلاب كبدي أدنى",
+        "مفعول طويل وسام للكبد",
+        "يغني عن فحوصات التخثر"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 52-year-old jaundiced woman is in recovery after surgery. Which drug should be limited because it is hepatotoxic?",
+      "ar": "امرأة عمرها 52 سنة مصابة باليرقان في الإفاقة بعد العملية. ما الدواء الذي يجب الحدّ منه لسمّيته الكبدية؟",
+      "options_en": [
+        "Propofol",
+        "Paracetamol",
+        "Sevoflurane",
+        "Atracurium"
+      ],
+      "options_ar": [
+        "البروبوفول (propofol)",
+        "الباراسيتامول (paracetamol)",
+        "السيفوفلوران (sevoflurane)",
+        "الأتراكوريوم (atracurium)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 28-year-old man with malaria has yellow sclera, normal-colored urine and stool, and raised unconjugated bilirubin. What is the most likely type of jaundice?",
+      "ar": "رجل عمره 28 سنة مصاب بالملاريا، لديه اصفرار الصلبة، ولون البول والبراز طبيعي، والبيليروبين غير المقترن مرتفع. ما نوع اليرقان الأرجح؟",
+      "options_en": [
+        "Post-hepatic jaundice from bile duct obstruction",
+        "Hepatic jaundice from hepatocellular injury",
+        "Hepatic jaundice from viral hepatitis",
+        "Pre-hepatic jaundice from excessive hemolysis"
+      ],
+      "options_ar": [
+        "يرقان بعد الكبد بانسداد القنوات الصفراوية",
+        "يرقان كبدي من إصابة الخلايا الكبدية",
+        "يرقان كبدي من التهاب الكبد الفيروسي",
+        "يرقان قبل الكبد بانحلال دم مفرط"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 62-year-old woman has jaundice, itching, pale stool, and dark urine before surgery. Which bilirubin and enzyme pattern is most likely?",
+      "ar": "امرأة عمرها 62 سنة لديها يرقان وحكة وبراز شاحب وبول داكن قبل العملية. ما نمط البيليروبين والإنزيمات الأرجح؟",
+      "options_en": [
+        "Raised unconjugated bilirubin; normal ALP, GGT",
+        "Raised conjugated bilirubin, ALP and GGT",
+        "Raised unconjugated bilirubin, ALT and AST",
+        "Raised mixed bilirubin, ALT and AST"
+      ],
+      "options_ar": [
+        "بيليروبين غير مقترن مرتفع؛ ALP وGGT طبيعيان",
+        "بيليروبين مقترن مرتفع مع ALP وGGT",
+        "بيليروبين غير مقترن مرتفع مع ALT وAST",
+        "بيليروبين مختلط مرتفع مع ALT وAST"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old man with viral hepatitis has jaundice, mixed bilirubin, and raised ALT and AST. Before anesthesia, what else should be checked?",
+      "ar": "رجل عمره 45 سنة مصاب بالتهاب الكبد الفيروسي، لديه يرقان وبيليروبين مختلط وارتفاع ALT وAST. قبل التخدير، ما الذي يجب فحصه أيضاً؟",
+      "options_en": [
+        "Raised unconjugated bilirubin only",
+        "Normal ALT and AST",
+        "Mild coagulation abnormality",
+        "Raised ALP and GGT only"
+      ],
+      "options_ar": [
+        "ارتفاع البيليروبين غير المقترن فقط",
+        "ALT وAST طبيعيان",
+        "اضطراب طفيف في التخثر",
+        "ارتفاع ALP وGGT فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Conjugated bilirubin passes in bile to the intestine. Which pair is produced next in bilirubin metabolism?",
+      "ar": "يمر البيليروبين المقترن مع الصفراء إلى الأمعاء. ما الزوج الناتج بعد ذلك في استقلاب البيليروبين؟",
+      "options_en": [
+        "Hemoglobin and albumin",
+        "ALP and GGT",
+        "Urobilinogen and stercobilinogen",
+        "ALT and AST"
+      ],
+      "options_ar": [
+        "الهيموغلوبين والألبومين",
+        "ALP وGGT",
+        "اليوروبيلينوجين والستيركوبيلينوجين",
+        "ALT وAST"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man with jaundice has spider nevi, ascites, and gynecomastia before anesthesia. What do these additional signs indicate?",
+      "ar": "رجل عمره 58 سنة لديه يرقان ووحمات عنكبوتية واستسقاء بطني وتثدٍّ قبل التخدير. على ماذا تدل هذه العلامات الإضافية؟",
+      "options_en": [
+        "Chronic liver disease",
+        "Excessive hemolysis only",
+        "Bile duct obstruction only",
+        "Viral hepatitis only"
+      ],
+      "options_ar": [
+        "مرض كبد مزمن",
+        "انحلال دم مفرط فقط",
+        "انسداد القنوات الصفراوية فقط",
+        "التهاب الكبد الفيروسي فقط"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 24-year-old man with hemolytic anemia develops yellow sclera. Which laboratory pattern is expected?",
+      "ar": "رجل عمره 24 سنة مصاب بفقر الدم الانحلالي، ظهر لديه اصفرار الصلبة (sclera). ما نمط الفحوصات المتوقع؟",
+      "options_en": [
+        "↑ mixed bilirubin; ↑ ALT/AST",
+        "↑ unconjugated bilirubin; normal urine",
+        "↑ conjugated bilirubin; dark urine",
+        "↑ conjugated bilirubin; ↑ ALP/GGT"
+      ],
+      "options_ar": [
+        "ارتفاع البيليروبين بنوعيه؛ ارتفاع ALT/AST",
+        "ارتفاع البيليروبين غير المقترن؛ بول طبيعي",
+        "ارتفاع البيليروبين المقترن؛ بول داكن",
+        "ارتفاع البيليروبين المقترن؛ ارتفاع ALP/GGT"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 62-year-old woman with gallstones has jaundice, pale stool, and dark urine. What is the mechanism?",
+      "ar": "امرأة عمرها 62 سنة لديها حصيات مرارة ويرقان وبراز شاحب وبول داكن. ما الآلية؟",
+      "options_en": [
+        "Hepatocellular injury",
+        "Bile duct obstruction",
+        "Excessive hemolysis",
+        "Impaired drug metabolism"
+      ],
+      "options_ar": [
+        "إصابة الخلايا الكبدية",
+        "انسداد القنوات الصفراوية",
+        "انحلال مفرط للدم",
+        "ضعف استقالب الأدوية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old man with viral hepatitis has jaundice and raised ALT/AST before surgery. Which abnormality may also occur?",
+      "ar": "رجل عمره 45 سنة مصاب بالتهاب الكبد الفيروسي واليرقان وارتفاع ALT/AST قبل الجراحة. ما الاضطراب الذي قد يحدث أيضاً؟",
+      "options_en": [
+        "Raised unconjugated bilirubin alone",
+        "Mild coagulation abnormalities",
+        "Raised conjugated bilirubin alone",
+        "Raised ALP and GGT"
+      ],
+      "options_ar": [
+        "ارتفاع البيليروبين غير المقترن وحده",
+        "اضطرابات طفيفة في التخثر",
+        "ارتفاع البيليروبين المقترن وحده",
+        "ارتفاع ALP/GGT"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "What is the correct sequence of bilirubin metabolism?",
+      "ar": "ما التسلسل الصحيح لاستقالب البيليروبين (bilirubin)؟",
+      "options_en": [
+        "Conjugation, excretion, production, transport",
+        "Transport, production, excretion, conjugation",
+        "Production, conjugation, transport, excretion",
+        "Production, transport, conjugation, excretion"
+      ],
+      "options_ar": [
+        "الاقتران، الإطراح، الإنتاج، النقل",
+        "النقل، الإنتاج، الإطراح، الاقتران",
+        "الإنتاج، الاقتران، النقل، الإطراح",
+        "الإنتاج، النقل، الاقتران، الإطراح"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old man with jaundice has spider nevi, ascites, and gynecomastia. These signs indicate what?",
+      "ar": "رجل عمره 55 سنة مصاب باليرقان ولديه الوحمات العنكبوتية (spider nevi) واستسقاء بطني (ascites) وتثدٍّ (gynecomastia). على ماذا تدل هذه العلامات؟",
+      "options_en": [
+        "Hemolytic anemia",
+        "Gallstone obstruction",
+        "Chronic liver disease",
+        "Malaria"
+      ],
+      "options_ar": [
+        "فقر الدم الانحلالي",
+        "انسداد بسبب حصيات المرارة",
+        "مرض الكبد المزمن",
+        "الملاريا"
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "id": "practical-mcq-3",
+  "questions": [
+    {
+      "en": "A 28-year-old woman in labour needs spinal anesthesia, and dural headache risk must be minimized. Which needle change reduces incidence from 30% to about 1%?",
+      "ar": "امرأة عمرها 28 سنة في المخاض تحتاج تخديراً نخاعياً، ويجب تقليل خطر صداع الجافية (dural headache). أي تغيير للإبرة يقلل الحدوث من 30٪ إلى نحو 1٪؟",
+      "options_en": [
+        "Use 18-G spinal needle",
+        "Use 26-G spinal needle",
+        "Use larger-bore spinal needle",
+        "Keep 20-G spinal needle"
+      ],
+      "options_ar": [
+        "استخدام إبرة نخاعية 18 غيج",
+        "استخدام إبرة نخاعية 26 غيج",
+        "استخدام إبرة نخاعية أكبر قطراً",
+        "إبقاء إبرة نخاعية 20 غيج"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which patient has the highest dural headache risk after spinal anesthesia?",
+      "ar": "أي مريض لديه أعلى خطر لصداع الجافية بعد التخدير النخاعي؟",
+      "options_en": [
+        "Elderly inpatient, no previous headache",
+        "Young pregnant day-surgery patient, previous headache",
+        "Middle-aged inpatient, single dural puncture",
+        "Elderly patient, single dural puncture"
+      ],
+      "options_ar": [
+        "مسنّ مقيم بالمستشفى دون صداع سابق",
+        "شابة حامل بجراحة يوم واحد وصداع سابق",
+        "متوسط العمر مقيم وثقب جافية واحد",
+        "مسنّ مع ثقب جافية واحد"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 65-year-old man with BMI 36 kg/m² and unclear spinal landmarks needs spinal anesthesia. How is his spinal block predicted?",
+      "ar": "رجل عمره 65 سنة، مؤشر كتلة جسمه 36 كغ/م²، ومعالمه الشوكية غير واضحة، ويحتاج تخديراً نخاعياً. كيف يُتوقَّع إحصاره النخاعي؟",
+      "options_en": [
+        "No dural headache risk",
+        "Guaranteed success on first attempt",
+        "Difficult spinal block expected",
+        "Easy spinal block expected"
+      ],
+      "options_ar": [
+        "لا يوجد خطر صداع الجافية",
+        "نجاح مضمون من أول محاولة",
+        "يُتوقَّع إحصار نخاعي صعب",
+        "يُتوقَّع إحصار نخاعي سهل"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman has BMI 25 kg/m², spinal deformity, and difficult lumbar radiology. What is her difficult-spinal score if landmarks are clear?",
+      "ar": "امرأة عمرها 45 سنة، مؤشر كتلة جسمها 25 كغ/م²، ولديها تشوّه شوكي وخصائص شعاعية قطنية صعبة. ما درجتها إذا كانت المعالم واضحة؟",
+      "options_en": [
+        "3 points",
+        "4 points",
+        "6 points",
+        "2 points"
+      ],
+      "options_ar": [
+        "ثلاث درجات",
+        "أربع درجات",
+        "ست درجات",
+        "درجتان"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 32-year-old woman has epidural placement; the catheter exits at an angle, avoiding the dura. What is the needle tip curve?",
+      "ar": "امرأة عمرها 32 سنة يُوضع لها قثطار فوق الجافية، ويخرج القثطار بزاوية متجنباً الجافية. ما انحناء طرف الإبرة؟",
+      "options_en": [
+        "45–60 degrees",
+        "15–30 degrees",
+        "90 degrees",
+        "5–10 degrees"
+      ],
+      "options_ar": [
+        "45–60 درجة",
+        "15–30 درجة",
+        "90 درجة",
+        "5–10 درجات"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A nurse prepares an epidural catheter marked 5, 6, 7, 8, 9, 10, 15, and 20 cm from its tip. What total length is expected?",
+      "ar": "تُحضّر ممرضة قثطار فوق الجافية عليه علامات 5 و6 و7 و8 و9 و10 و15 و20 سم من الطرف. ما الطول الكلي المتوقع؟",
+      "options_en": [
+        "50–60 cm",
+        "120–130 cm",
+        "90–100 cm",
+        "30–40 cm"
+      ],
+      "options_ar": [
+        "50–60 سم",
+        "120–130 سم",
+        "90–100 سم",
+        "30–40 سم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 40-year-old man is prepared for epidural anesthesia, and the catheter tip is inspected. Which tip design is expected?",
+      "ar": "رجل عمره 40 سنة يُحضَّر لتخدير فوق الجافية، ويُفحص طرف القثطار. أي تصميم للطرف متوقع؟",
+      "options_en": [
+        "Flat closed tip without holes",
+        "Rounded closed tip with lateral holes",
+        "Sharp open tip with end hole",
+        "Pointed open tip with lateral holes"
+      ],
+      "options_ar": [
+        "طرف مسطح مغلق دون ثقوب",
+        "طرف مستدير مغلق بثقوب جانبية",
+        "طرف حاد مفتوح بثقب طرفي",
+        "طرف مدبب مفتوح بثقوب جانبية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old man is having spinal anesthesia with a 25-G needle. Which introducer needle is usually used with it?",
+      "ar": "رجل عمره 40 سنة يخضع لتخدير نخاعي بإبرة 25 غيج. ما إبرة المُدخِل (introducer) المستخدمة عادة معها؟",
+      "options_en": [
+        "22-G or 23-G needle",
+        "28-G or 29-G needle",
+        "25-G or 26-G needle",
+        "18-G or 19-G needle"
+      ],
+      "options_ar": [
+        "إبرة 22 أو 23 غيج",
+        "إبرة 28 أو 29 غيج",
+        "إبرة 25 أو 26 غيج",
+        "إبرة 18 أو 19 غيج"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman has spinal anesthesia, and a Whitacre needle is chosen instead of a Quincke needle. How does the Whitacre tip differ?",
+      "ar": "امرأة عمرها 30 سنة تخضع لتخدير نخاعي، واختيرت إبرة ويتاكر بدلاً من إبرة كوينكه. كيف يختلف طرف ويتاكر؟",
+      "options_en": [
+        "Open end with internal stylet",
+        "Rigid shaft, no side hole",
+        "Non-cutting tip, side hole near tip",
+        "Cutting bevel, hole at tip"
+      ],
+      "options_ar": [
+        "طرف مفتوح ومِبزل داخلي فيه",
+        "ساق صلبة بلا ثقب جانبي",
+        "طرف غير قاطع وثقب جانبي قرب الطرف",
+        "شطبة قاطعة وثقب في الطرف"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why does a large 22-G spinal needle give better feedback through different tissue layers?",
+      "ar": "لماذا تعطي الإبرة النخاعية الكبيرة 22 غيج إحساساً ارتجاعياً أفضل عبر طبقات الأنسجة المختلفة؟",
+      "options_en": [
+        "More rigid and easier to direct",
+        "More flexible and harder to direct",
+        "Connected only by safer connector",
+        "Non-cutting with side hole"
+      ],
+      "options_ar": [
+        "أكثر صلابة وأسهل توجيهاً",
+        "أكثر مرونة وأصعب توجيهاً",
+        "متصلة بموصّل أكثر أماناً فقط",
+        "غير قاطعة وذات ثقب جانبي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old woman has spinal anesthesia, and CSF emerges slowly from the needle. Why is it slow, and what can speed its return?",
+      "ar": "امرأة عمرها 55 سنة تخضع لتخدير نخاعي، ويخرج السائل الدماغي الشوكي ببطء من الإبرة. لماذا هو بطيء، وما الذي يسرّع عودته؟",
+      "options_en": [
+        "Large rigid needle; remove stylet",
+        "Cutting bevel; add a filter",
+        "Small needle; gentle syringe aspiration",
+        "Pencil-point tip; safer connector"
+      ],
+      "options_ar": [
+        "إبرة كبيرة صلبة؛ إزالة المِبزل",
+        "شطبة قاطعة؛ تركيب مرشّح",
+        "إبرة صغيرة؛ سحب لطيف بالمحقنة",
+        "رأس قلم؛ موصّل أكثر أماناً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man has a 28-G nylon microcatheter inserted through a 23-G Crawford needle for top-ups. What is removed during insertion, and which filter is attached?",
+      "ar": "رجل عمره 60 سنة أُدخل له قثطار دقيق نايلون 28 غيج عبر إبرة كروفورد 23 غيج لجرعات إضافية. ما الذي يُزال أثناء الإدخال، وما المرشّح المركّب؟",
+      "options_en": [
+        "Introducer needle; 0.2-μm filter",
+        "Pencil-point tip; no filter attached",
+        "Internal stylet; no filter attached",
+        "Internal stylet; 0.2-μm filter"
+      ],
+      "options_ar": [
+        "إبرة المُدخِل؛ مرشّح 0.2 ميكرومتر",
+        "رأس القلم؛ بلا مرشّح مركّب",
+        "المِبزل الداخلي؛ بلا مرشّح مركّب",
+        "المِبزل الداخلي؛ مرشّح 0.2 ميكرومتر"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Continuous spinal anesthesia is achieved by inserting how much of a 28-G microcatheter into the subarachnoid space?",
+      "ar": "يتحقق التخدير النخاعي المستمر بإدخال كم من القثطار الدقيق 28 غيج في الحيز تحت العنكبوتية؟",
+      "options_en": [
+        "23–25 cm",
+        "28–29 cm",
+        "3–4 cm",
+        "18–19 cm"
+      ],
+      "options_ar": [
+        "23–25 سم",
+        "28–29 سم",
+        "3–4 سم",
+        "18–19 سم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old man is about to receive a spinal bolus, but its connector cannot connect to an intravenous Luer connector. Why is it designed this way?",
+      "ar": "رجل عمره 50 سنة سيتلقى جرعة بلعية نخاعية، لكن موصّلها لا يتصل بموصّل لور الوريدي. لماذا صُمم بهذا الشكل؟",
+      "options_en": [
+        "Make needle more rigid",
+        "Prevent intravenous drugs given spinally",
+        "Allow repeated catheter top-ups",
+        "Speed CSF return from needle"
+      ],
+      "options_ar": [
+        "جعل الإبرة أكثر صلابة",
+        "منع إعطاء أدوية وريدية نخاعياً",
+        "السماح بجرعات إضافية بالقثطار",
+        "تسريع عودة السائل الدماغي الشوكي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 58-year-old man with intracranial hypertension needs cerebrospinal fluid (CSF) drainage by lumbar puncture (LP). Which needle is used for this?",
+      "ar": "رجل عمره 58 سنة لديه ارتفاع الضغط داخل القحف ويحتاج تصريف السائل الدماغي الشوكي (CSF) بالبزل القطني (LP). ما الإبرة المستخدمة لهذا؟",
+      "options_en": [
+        "Whitacre pencil-point needle",
+        "Quincke pencil-point needle",
+        "Whitacre cutting needle",
+        "Quincke cutting needle"
+      ],
+      "options_ar": [
+        "إبرة ويتاكر ذات رأس القلم",
+        "إبرة كوينكه ذات رأس القلم",
+        "إبرة ويتاكر القاطعة",
+        "إبرة كوينكه القاطعة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman needs spinal anesthesia, and reducing CSF leak and PDPH is prioritized despite harder handling. Which needle fits this description?",
+      "ar": "امرأة عمرها 30 سنة تحتاج التخدير النخاعي، والأولوية هي تقليل تسرّب السائل الدماغي الشوكي والصداع بعد ثقب الجافية رغم صعوبة الاستخدام. ما الإبرة المناسبة؟",
+      "options_en": [
+        "Cutting Whitacre, no side orifice",
+        "Cutting Quincke, distal side orifice",
+        "Conical Whitacre, distal side orifice",
+        "Conical Quincke, no side orifice"
+      ],
+      "options_ar": [
+        "ويتاكر قاطعة بلا فتحة جانبية",
+        "كوينكه قاطعة بفتحة جانبية بعيدة",
+        "ويتاكر مخروطية بفتحة جانبية بعيدة",
+        "كوينكه مخروطية بلا فتحة جانبية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 42-year-old man is having spinal anesthesia with a cutting needle. Which insertion approach is used to reduce PDPH?",
+      "ar": "رجل عمره 42 سنة يخضع للتخدير النخاعي بإبرة قاطعة. ما طريقة الإدخال المستخدمة لتقليل الصداع بعد ثقب الجافية؟",
+      "options_en": [
+        "Splitting insertion",
+        "Transparent-hub insertion",
+        "Longest-needle insertion",
+        "Early stylet withdrawal"
+      ],
+      "options_ar": [
+        "الإدخال المشقوق",
+        "الإدخال بالمحور الشفاف",
+        "الإدخال بالإبرة الأطول",
+        "سحب المِبزل الداخلي مبكراً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "You are preparing spinal needles ranging from 5 to 15 cm. Which length is most commonly used?",
+      "ar": "تُجهّز إبر التخدير النخاعي بأطوال من 5 إلى 15 سم. ما الطول الأكثر استخداماً؟",
+      "options_en": [
+        "5 cm",
+        "15 cm",
+        "5–15 cm",
+        "10 cm"
+      ],
+      "options_ar": [
+        "5 سم",
+        "15 سم",
+        "5–15 سم",
+        "10 سم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "During spinal anesthesia in a 35-year-old woman, CSF flow must be identified at the needle hub. Which component allows this?",
+      "ar": "أثناء التخدير النخاعي لامرأة عمرها 35 سنة، يجب التعرّف على جريان السائل الدماغي الشوكي عند محور الإبرة. ما المكوّن الذي يسمح بذلك؟",
+      "options_en": [
+        "Transparent hub",
+        "Stylet",
+        "Distal side orifice",
+        "Needle shaft"
+      ],
+      "options_ar": [
+        "المحور الشفاف (hub)",
+        "المِبزل الداخلي (stylet)",
+        "الفتحة الجانبية البعيدة",
+        "جذع الإبرة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old man is undergoing spinal needle insertion with the stylet in place. Which pair describes the stylet’s functions?",
+      "ar": "رجل عمره 50 سنة تُدخل له إبرة التخدير النخاعي والمِبزل الداخلي (stylet) في مكانه. ما الزوج الذي يصف وظيفتيه؟",
+      "options_en": [
+        "Prevents tissue-core occlusion; strengthens shaft",
+        "Identifies CSF flow; strengthens shaft",
+        "Prevents tissue-core occlusion; drains CSF",
+        "Reduces CSF leak; identifies flow"
+      ],
+      "options_ar": [
+        "يمنع سدّ اللمعة بلبّ نسيجي؛ يقوّي الجذع",
+        "يُظهر جريان السائل الدماغي الشوكي؛ يقوّي الجذع",
+        "يمنع سدّ اللمعة بلبّ نسيجي؛ يصرّف السائل",
+        "يقلّل تسرّب السائل الدماغي الشوكي؛ يُظهر جريانه"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "During spinal anesthesia in a 28-year-old woman, the needle tip is now suspected to be subarachnoid. What should be done with the stylet?",
+      "ar": "أثناء التخدير النخاعي لامرأة عمرها 28 سنة، يُشتبه الآن أن طرف الإبرة في الفراغ تحت العنكبوتية. ماذا يُفعل بالمِبزل الداخلي؟",
+      "options_en": [
+        "Withdraw it before insertion",
+        "Withdraw it now",
+        "Keep it inserted throughout",
+        "Reinsert it immediately"
+      ],
+      "options_ar": [
+        "يُسحب قبل الإدخال",
+        "يُسحب الآن",
+        "يبقى مُدخلاً طوال الوقت",
+        "يُعاد إدخاله فوراً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old man receives spinal anesthesia. Minutes later, his blood pressure falls suddenly and sharply. Which drug effect best explains this?",
+      "ar": "تلقّى رجل عمره 70 سنة تخديراً نخاعياً. بعد دقائق هبط ضغط دمه فجأة وبشدة. ما تأثير الدواء الأرجح؟",
+      "options_en": [
+        "Rapid onset with precipitous hypotension",
+        "Slow onset with gradual hypotension",
+        "Postoperative analgesia through epidural catheter",
+        "Prolonged anesthesia through epidural catheter"
+      ],
+      "options_ar": [
+        "بداية سريعة مع هبوط مفاجئ",
+        "بداية بطيئة مع هبوط تدريجي",
+        "تسكين بعد الجراحة عبر القثطار",
+        "تخدير مطوّل عبر قثطار فوق الجافية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old woman needs prolonged anesthesia and postoperative pain control. Which plan best fits both needs?",
+      "ar": "تحتاج امرأة عمرها 58 سنة إلى تخدير مطوّل وتسكين بعد الجراحة. ما الخطة الأنسب للحاجتين؟",
+      "options_en": [
+        "Epidural injection with rapid onset",
+        "Single spinal injection, shorter duration",
+        "Epidural catheter for prolonged, controllable anesthesia",
+        "Spinal injection without postoperative analgesia"
+      ],
+      "options_ar": [
+        "حقنة فوق الجافية سريعة البداية",
+        "حقنة نخاعية واحدة قصيرة المدة",
+        "قثطار فوق الجافية لتخدير مطوّل قابل للتحكم",
+        "حقنة نخاعية دون تسكين لاحق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why is spinal anesthesia associated with low local-anesthetic toxicity?",
+      "ar": "لماذا ترتبط سميّة المخدر الموضعي المنخفضة بالتخدير النخاعي؟",
+      "options_en": [
+        "It requires only small doses",
+        "Catheter allows repeated large doses",
+        "Block height can be extended",
+        "It requires larger epidural doses"
+      ],
+      "options_ar": [
+        "يتطلب جرعات صغيرة فقط",
+        "يسمح القثطار بجرعات كبيرة متكررة",
+        "يمكن رفع مستوى الإحصار",
+        "يتطلب جرعات أكبر فوق الجافية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man has a fixed spinal block that is too low. What limitation affects further dosing?",
+      "ar": "لدى رجل عمره 45 سنة إحصار نخاعي ثابت ومنخفض جداً. ما القيد الذي يؤثر في الجرعات اللاحقة؟",
+      "options_en": [
+        "Height cannot be extended once fixed",
+        "Height can be extended via catheter",
+        "Duration can be prolonged via catheter",
+        "Postoperative analgesia can be provided"
+      ],
+      "options_ar": [
+        "لا يمكن رفع المستوى بعد تثبيته",
+        "يمكن رفع المستوى عبر القثطار",
+        "يمكن إطالة المدة عبر القثطار",
+        "يمكن توفير تسكين بعد الجراحة"
+      ],
+      "answer": 0
+    }
+  ]
+}

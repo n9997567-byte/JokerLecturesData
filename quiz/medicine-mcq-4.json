@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-4",
+  "questions": [
+    {
+      "en": "A 68-year-old man with enlarged prostate develops sudden decreased urine output. Which investigation best looks for obstruction causing his acute kidney failure?",
+      "ar": "رجل عمره 68 سنة لديه تضخم البروستاتا (enlarged prostate) ونقص مفاجئ في كمية البول. ما الفحص الأفضل للكشف عن انسداد يسبب فشله الكلوي الحاد؟",
+      "options_en": [
+        "Electrocardiogram recording",
+        "Blood urea test",
+        "Ultrasound imaging",
+        "Urinalysis for protein"
+      ],
+      "options_ar": [
+        "تخطيط القلب الكهربائي",
+        "فحص يوريا الدم",
+        "التصوير بالموجات فوق الصوتية",
+        "فحص بروتين البول"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman with acute kidney failure has swelling and breathlessness from fluid retention. Which change most directly explains this fluid overload?",
+      "ar": "امرأة عمرها 55 سنة لديها فشل كلوي حاد وتورم وضيق نفس بسبب احتباس السوائل. ما التغيّر الذي يفسّر فرط الحمل بالسوائل مباشرة؟",
+      "options_en": [
+        "Increased body water",
+        "Reduced blood potassium",
+        "Reduced urea accumulation",
+        "Increased urine output"
+      ],
+      "options_ar": [
+        "زيادة ماء الجسم",
+        "نقص بوتاسيوم الدم",
+        "نقص تراكم اليوريا",
+        "زيادة كمية البول"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man has sudden reduced blood flow to the kidneys, then nausea, vomiting and confusion. Which substances accumulate because filtration is reduced?",
+      "ar": "رجل عمره 60 سنة لديه نقص مفاجئ في تدفق الدم إلى الكليتين، ثم غثيان وقيء وتشوش ذهني. ما المواد التي تتراكم بسبب نقص الترشيح؟",
+      "options_en": [
+        "Renin and protein",
+        "Stones and tumors",
+        "Urea and creatinine",
+        "Protein and blood"
+      ],
+      "options_ar": [
+        "الرينين والبروتين",
+        "الحصيات والأورام",
+        "اليوريا والكرياتينين",
+        "البروتين والدم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Tubular injury or glomerular inflammation causes acute kidney failure by damaging which site?",
+      "ar": "تسبب إصابة النبيبات الكلوية (tubular injury) أو التهاب الكُبيبات (glomerular inflammation) الفشل الكلوي الحاد بتلف أين؟",
+      "options_en": [
+        "Within kidney tissue",
+        "By obstructing urine flow",
+        "By raising blood pressure",
+        "By reducing renal blood flow"
+      ],
+      "options_ar": [
+        "داخل نسيج الكلية",
+        "بانسداد مجرى البول",
+        "بارتفاع ضغط الدم",
+        "بنقص تدفق الدم الكلوي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Besides filtering blood and regulating acid–base balance, kidneys produce which pair of hormones?",
+      "ar": "إضافة إلى ترشيح الدم وتنظيم التوازن الحمضي القاعدي، تنتج الكليتان أي زوج من الهرمونات؟",
+      "options_en": [
+        "Erythropoietin and renin",
+        "Urea and creatinine",
+        "Potassium and protein",
+        "Protein and blood"
+      ],
+      "options_ar": [
+        "الإريثروبويتين والرينين",
+        "اليوريا والكرياتينين",
+        "البوتاسيوم والبروتين",
+        "البروتين والدم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old woman with chronic kidney failure reports bone pain during follow-up. Which mineral change explains this pain?",
+      "ar": "امرأة عمرها 58 سنة لديها فشل كلوي مزمن وتشكو من ألم العظام في المتابعة. أي تغيّر معدني يفسّر هذا الألم؟",
+      "options_en": [
+        "Low calcium and high phosphate",
+        "High calcium and low phosphate",
+        "High sodium and low phosphate",
+        "Low potassium and high calcium"
+      ],
+      "options_ar": [
+        "نقص الكالسيوم وارتفاع الفوسفات",
+        "ارتفاع الكالسيوم ونقص الفوسفات",
+        "ارتفاع الصوديوم ونقص الفوسفات",
+        "نقص البوتاسيوم وارتفاع الكالسيوم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 64-year-old man with acute kidney failure has high potassium. Why is an electrocardiogram (ECG) requested?",
+      "ar": "رجل عمره 64 سنة لديه فشل كلوي حاد وارتفاع في البوتاسيوم. لماذا يُطلب تخطيط القلب الكهربائي (electrocardiogram)؟",
+      "options_en": [
+        "To detect small, shrunken kidneys",
+        "To measure kidney filtration rate",
+        "To detect effects of high potassium",
+        "To measure calcium and phosphate"
+      ],
+      "options_ar": [
+        "للكشف عن كليتين صغيرتين منكمشتين",
+        "لقياس معدل ترشيح الكلية",
+        "للكشف عن آثار ارتفاع البوتاسيوم",
+        "لقياس الكالسيوم والفوسفات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man with chronic kidney failure has leg swelling for years and develops heart disease. What mechanism caused it?",
+      "ar": "رجل عمره 70 سنة لديه فشل كلوي مزمن وتورّم في الساقين منذ سنوات، ثم أصيب بمرض القلب. ما الآلية المسبّبة؟",
+      "options_en": [
+        "Acid–base imbalance",
+        "High potassium",
+        "Long-term fluid overload",
+        "Anemia"
+      ],
+      "options_ar": [
+        "اختلال التوازن الحمضي القاعدي",
+        "ارتفاع البوتاسيوم",
+        "فرط الحمل بالسوائل طويل الأمد",
+        "فقر الدم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 52-year-old woman has fatigue, itching and nausea for years, with small, shrunken kidneys on ultrasound. What does this indicate?",
+      "ar": "امرأة عمرها 52 سنة لديها تعب وحكة وغثيان منذ سنوات، وكليتاها صغيرتان منكمشتان في التصوير بالموجات فوق الصوتية (ultrasound). ماذا يشير هذا؟",
+      "options_en": [
+        "High potassium needing ECG detection",
+        "Permanent progressive chronic kidney failure",
+        "Bone disease from low calcium",
+        "Acute kidney failure needing dialysis"
+      ],
+      "options_ar": [
+        "ارتفاع البوتاسيوم يحتاج تخطيط القلب",
+        "فشل كلوي مزمن دائم ومتقدّم",
+        "داء العظام بسبب نقص الكالسيوم",
+        "فشل كلوي حاد يحتاج الغسيل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why are diabetes and hypertension controlled in chronic kidney failure treatment?",
+      "ar": "لماذا يتم ضبط داء السكري وارتفاع ضغط الدم في علاج الفشل الكلوي المزمن؟",
+      "options_en": [
+        "Both result from high phosphate",
+        "Both can cause chronic kidney failure",
+        "Both cause itching and nausea",
+        "Both require dialysis or transplantation"
+      ],
+      "options_ar": [
+        "كلاهما ينتج عن ارتفاع الفوسفات",
+        "كلاهما قد يسبّب الفشل الكلوي المزمن",
+        "كلاهما يسبّب الحكة والغثيان",
+        "كلاهما يحتاج الغسيل الكلوي أو الزراعة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old man with enlarged prostate has decreased urine output and raised urea and creatinine. What is the most likely cause of his acute kidney failure?",
+      "ar": "رجل عمره 70 سنة عنده تضخم البروستاتا (enlarged prostate)، ونقصت كمية البول وارتفعت اليوريا والكرياتينين. ما السبب الأرجح للفشل الكلوي الحاد عنده؟",
+      "options_en": [
+        "Inflammation of glomeruli",
+        "Sudden reduction in renal blood flow",
+        "Injury to kidney tubules",
+        "Obstruction of urine flow"
+      ],
+      "options_ar": [
+        "التهاب الكُبيبات",
+        "نقص مفاجئ في تدفق الدم للكلية",
+        "إصابة النبيبات الكلوية",
+        "انسداد مجرى البول"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old woman with acute kidney failure develops swelling and breathlessness from fluid retention. Which mechanism best explains these features?",
+      "ar": "امرأة عمرها 55 سنة عندها فشل كلوي حاد، ظهر عندها تورم وضيق نفس بسبب احتباس السوائل. ما الآلية التي تفسر هذه المظاهر؟",
+      "options_en": [
+        "Increased filtration removing urea rapidly",
+        "Reduced urea causing fluid retention",
+        "Reduced blood potassium causing fluid loss",
+        "Increased body water causing fluid overload"
+      ],
+      "options_ar": [
+        "زيادة الترشيح تزيل اليوريا بسرعة",
+        "نقص اليوريا يسبب احتباس السوائل",
+        "نقص بوتاسيوم الدم يسبب فقدان السوائل",
+        "زيادة ماء الجسم تسبب فرط الحمل بالسوائل"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man with acute kidney failure is suspected to have stones obstructing urine flow. Which investigation best looks for obstruction?",
+      "ar": "رجل عمره 60 سنة عنده فشل كلوي حاد، ويُشتبه أن حصيات تسد مجرى البول. ما الفحص الأفضل للكشف عن الانسداد؟",
+      "options_en": [
+        "Blood urea and creatinine tests",
+        "Urinalysis for protein or blood",
+        "Electrocardiogram (ECG)",
+        "Ultrasound scan"
+      ],
+      "options_ar": [
+        "فحوصات اليوريا والكرياتينين في الدم",
+        "فحص البول للبروتين أو الدم",
+        "تخطيط القلب الكهربائي (ECG)",
+        "التصوير بالموجات فوق الصوتية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which pair of hormones do the kidneys normally produce?",
+      "ar": "ما زوج الهرمونات (hormones) الذي تنتجه الكليتان عادةً؟",
+      "options_en": [
+        "Erythropoietin and renin",
+        "Renin and urea",
+        "Erythropoietin and creatinine",
+        "Renin and potassium"
+      ],
+      "options_ar": [
+        "الإريثروبويتين (erythropoietin) والرينين (renin)",
+        "الرينين (renin) واليوريا (urea)",
+        "الإريثروبويتين (erythropoietin) والكرياتينين (creatinine)",
+        "الرينين (renin) والبوتاسيوم (potassium)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which combination best matches the definition of renal failure?",
+      "ar": "ما التركيبة التي تطابق تعريف الفشل الكلوي (renal failure)؟",
+      "options_en": [
+        "Inability to remove waste, regulate balance",
+        "Increased filtration and maintained acid–base balance",
+        "Successful waste removal and balanced electrolytes",
+        "Excess hormone production and waste removal"
+      ],
+      "options_ar": [
+        "عجز عن إزالة الفضلات وتنظيم التوازن",
+        "زيادة الترشيح وبقاء التوازن الحمضي القاعدي",
+        "إزالة ناجحة للفضلات وتوازن الكهارل",
+        "زيادة إنتاج الهرمونات وإزالة الفضلات"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Two patients have final-stage kidney failure; one has blood filtered by machine, the other fluid placed in the abdomen. Which pairing is correct?",
+      "ar": "مريضان عندهما فشل كلوي بمرحلته النهائية؛ يُرشَّح دم أحدهما بجهاز، ويُوضع سائل في بطن الآخر. ما الربط الصحيح؟",
+      "options_en": [
+        "Hemodialysis—potassium; peritoneal dialysis—urine output",
+        "Hemodialysis—abdominal fluid; peritoneal dialysis—machine",
+        "Hemodialysis—urine output; peritoneal dialysis—potassium",
+        "Hemodialysis—machine; peritoneal dialysis—abdominal fluid"
+      ],
+      "options_ar": [
+        "الغسيل الدموي—البوتاسيوم؛ الغسيل البريتوني—كمية البول",
+        "الغسيل الدموي—سائل البطن؛ الغسيل البريتوني—جهاز",
+        "الغسيل الدموي—كمية البول؛ الغسيل البريتوني—البوتاسيوم",
+        "الغسيل الدموي—جهاز؛ الغسيل البريتوني—سائل البطن"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old woman with renal failure is being prepared for surgery. Which three checks are needed before surgery?",
+      "ar": "امرأة عمرها 55 سنة عندها فشل كلوي وتُجهَّز للجراحة. ما الفحوصات الثلاثة اللازمة قبل الجراحة؟",
+      "options_en": [
+        "Potassium, hemoglobin, acid–base status",
+        "Hemoglobin, acid–base status, abdominal fluid",
+        "Potassium, acid–base status, machine filtration",
+        "Potassium, hemoglobin, urine output"
+      ],
+      "options_ar": [
+        "البوتاسيوم والهيموغلوبين والتوازن الحمضي القاعدي",
+        "الهيموغلوبين والتوازن الحمضي القاعدي وسائل البطن",
+        "البوتاسيوم والتوازن الحمضي القاعدي وترشيح الجهاز",
+        "البوتاسيوم والهيموغلوبين وكمية البول"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man with renal failure is undergoing surgery. Which approach to fluids and drugs is safest during surgery?",
+      "ar": "رجل عمره 68 سنة عنده فشل كلوي ويخضع لجراحة. ما الطريقة الأكثر أماناً للسوائل والأدوية أثناء الجراحة؟",
+      "options_en": [
+        "Careful fluids, use kidney-harmful drugs",
+        "Careful fluids, avoid kidney-harmful drugs",
+        "Careless fluids, use kidney-harmful drugs",
+        "Careless fluids, avoid kidney-harmful drugs"
+      ],
+      "options_ar": [
+        "سوائل بحذر واستخدام أدوية ضارة بالكليتين",
+        "سوائل بحذر وتجنّب أدوية ضارة بالكليتين",
+        "سوائل بلا حذر واستخدام أدوية ضارة بالكليتين",
+        "سوائل بلا حذر وتجنّب أدوية ضارة بالكليتين"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 48-year-old man with renal failure is in recovery after surgery. Which output should be monitored after surgery?",
+      "ar": "رجل عمره 48 سنة عنده فشل كلوي وهو في الإفاقة بعد الجراحة. ما الكمية التي يجب مراقبتها بعد الجراحة؟",
+      "options_en": [
+        "Acid–base status",
+        "Potassium level",
+        "Urine output",
+        "Hemoglobin level"
+      ],
+      "options_ar": [
+        "التوازن الحمضي القاعدي",
+        "مستوى البوتاسيوم",
+        "كمية البول",
+        "مستوى الهيموغلوبين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which description fits chronic kidney failure rather than acute kidney failure?",
+      "ar": "ما الوصف الذي يناسب الفشل الكلوي المزمن وليس الفشل الكلوي الحاد؟",
+      "options_en": [
+        "Sudden onset, always permanent",
+        "Slow onset, may be reversible",
+        "Sudden onset, may be reversible",
+        "Slow, progressive, and permanent"
+      ],
+      "options_ar": [
+        "يحدث فجأة وهو دائم",
+        "بداية بطيئة وقد يتراجع",
+        "يحدث فجأة وقد يتراجع",
+        "بطيء ومتقدم ودائم"
+      ],
+      "answer": 3
+    }
+  ]
+}

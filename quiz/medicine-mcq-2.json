@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-2",
+  "questions": [
+    {
+      "en": "A 68-year-old man develops sudden right hemiplegia and aphasia lasting over 24 hours. Which artery is most likely affected?",
+      "ar": "رجل عمره 68 سنة أصيب فجأة بشلل نصفي أيمن وحبسة (aphasia) استمرت أكثر من 24 ساعة. ما الشريان المصاب غالباً؟",
+      "options_en": [
+        "Middle cerebral artery (MCA)",
+        "Anterior cerebral artery (ACA)",
+        "Small cerebral vessel",
+        "Posterior cerebral artery (PCA)"
+      ],
+      "options_ar": [
+        "الشريان الدماغي الأوسط (MCA)",
+        "الشريان الدماغي الأمامي (ACA)",
+        "وعاء دماغي صغير",
+        "الشريان الدماغي الخلفي (PCA)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 72-year-old woman with atrial fibrillation develops sudden focal weakness. A clot from her heart occludes a cerebral artery. What type of stroke is this?",
+      "ar": "امرأة عمرها 72 سنة لديها رجفان أذيني (atrial fibrillation)، أصيبت فجأة بضعف موضعي. سدّت خثرة من قلبها شرياناً دماغياً. ما نوع السكتة؟",
+      "options_en": [
+        "Embolic ischemic stroke",
+        "Thrombotic ischemic stroke",
+        "Hemorrhagic stroke",
+        "Lacunar ischemic stroke"
+      ],
+      "options_ar": [
+        "سكتة إقفارية صمّية",
+        "سكتة إقفارية خثارية",
+        "سكتة نزفية",
+        "سكتة إقفارية جوبية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man has intracerebral hemorrhage from a ruptured small artery. His deficit worsens as brain tissue is compressed. What drives this deterioration?",
+      "ar": "رجل عمره 60 سنة لديه نزف داخل الدماغ (ICH) بسبب تمزق شريان صغير. ساء العجز مع انضغاط نسيج الدماغ. ما سبب هذا التدهور؟",
+      "options_en": [
+        "Cytotoxic edema after ischemia",
+        "Local thrombus formation",
+        "Small-vessel occlusion",
+        "Increased intracranial pressure (ICP)"
+      ],
+      "options_ar": [
+        "وذمة سامة للخلايا بعد الإقفار",
+        "تكوّن خثرة موضعية",
+        "انسداد وعاء صغير",
+        "ارتفاع الضغط داخل القحف (ICP)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old man has hypertension, diabetes, hyperlipidemia, and smokes. Which of these is the most important stroke risk factor?",
+      "ar": "رجل عمره 55 سنة لديه ارتفاع ضغط الدم والسكري وفرط شحميات الدم، ويدخّن. أيّها أهم عامل خطر للسكتة؟",
+      "options_en": [
+        "Hyperlipidemia",
+        "Diabetes mellitus",
+        "Smoking",
+        "Hypertension"
+      ],
+      "options_ar": [
+        "فرط شحميات الدم",
+        "داء السكري",
+        "التدخين",
+        "ارتفاع ضغط الدم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In ischemic stroke, neuronal energy failure is followed by which process before infarction?",
+      "ar": "في السكتة الإقفارية، ما العملية التي تلي فشل طاقة العصبونات وقبل الاحتشاء (infarction)؟",
+      "options_en": [
+        "Aneurysm rupture",
+        "Cytotoxic edema",
+        "Cerebral vessel rupture",
+        "Increased intracranial pressure"
+      ],
+      "options_ar": [
+        "تمزق أم الدم",
+        "وذمة سامة للخلايا",
+        "تمزق وعاء دماغي",
+        "ارتفاع الضغط داخل القحف"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 68-year-old man has sudden right hemiplegia and aphasia lasting 30 hours. Which duration criterion defines this as stroke?",
+      "ar": "رجل عمره 68 سنة أصيب فجأة بشلل نصفي أيمن وحبسة منذ 30 ساعة. ما معيار المدة الذي يعرّف هذه الحالة سكتة دماغية؟",
+      "options_en": [
+        "Deficit lasting under 24 hours",
+        "Deficit lasting over 24 hours",
+        "Deficit lasting over 24 minutes",
+        "Deficit lasting exactly 24 hours"
+      ],
+      "options_ar": [
+        "عجز يدوم أقل من 24 ساعة",
+        "عجز يدوم أكثر من 24 ساعة",
+        "عجز يدوم أكثر من 24 دقيقة",
+        "عجز يدوم 24 ساعة تماماً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 72-year-old woman with atrial fibrillation develops sudden aphasia. A clot from her heart occludes a cerebral artery. Which stroke type is this?",
+      "ar": "امرأة عمرها 72 سنة لديها رجفان أذيني (atrial fibrillation) وأصيبت فجأة بحبسة. سدّت خثرة من قلبها شرياناً دماغياً. ما نوع السكتة؟",
+      "options_en": [
+        "Intracerebral hemorrhagic stroke",
+        "Embolic ischemic stroke",
+        "Lacunar ischemic stroke",
+        "Thrombotic ischemic stroke"
+      ],
+      "options_ar": [
+        "سكتة نزفية داخل الدماغ",
+        "سكتة إقفارية صمّية",
+        "سكتة إقفارية جوبية",
+        "سكتة إقفارية خثارية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 50-year-old hypertensive man has sudden neurological deficit from a ruptured cerebral aneurysm. Which stroke type is this?",
+      "ar": "رجل عمره 50 سنة لديه ارتفاع ضغط الدم وأصيب بعجز عصبي مفاجئ بسبب تمزق أم دم دماغية. ما نوع السكتة؟",
+      "options_en": [
+        "Thrombotic ischemic stroke",
+        "Intracerebral hemorrhage (ICH)",
+        "Lacunar ischemic stroke",
+        "Subarachnoid hemorrhage (SAH)"
+      ],
+      "options_ar": [
+        "سكتة إقفارية خثارية",
+        "نزف داخل الدماغ (ICH)",
+        "سكتة إقفارية جوبية",
+        "نزف تحت العنكبوتية (SAH)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "After cerebral ischemia, which sequence leads to infarction?",
+      "ar": "بعد الإقفار الدماغي، ما التسلسل الذي يؤدي إلى الاحتشاء؟",
+      "options_en": [
+        "Energy failure, infarction, cytotoxic edema",
+        "Energy failure, cytotoxic edema, infarction",
+        "Cytotoxic edema, energy failure, infarction",
+        "Infarction, cytotoxic edema, energy failure"
+      ],
+      "options_ar": [
+        "فشل الطاقة، احتشاء، وذمة سامة للخلايا",
+        "فشل الطاقة، وذمة سامة للخلايا، احتشاء",
+        "وذمة سامة للخلايا، فشل الطاقة، احتشاء",
+        "احتشاء، وذمة سامة للخلايا، فشل الطاقة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which proportions correctly classify stroke by type?",
+      "ar": "ما النسب الصحيحة لتصنيف السكتة الدماغية حسب النوع؟",
+      "options_en": [
+        "Ischemic about 65%, hemorrhagic about 35%",
+        "Ischemic about 15%, hemorrhagic about 85%",
+        "Ischemic about 85%, hemorrhagic about 15%",
+        "Ischemic about 50%, hemorrhagic about 50%"
+      ],
+      "options_ar": [
+        "إقفارية نحو 65٪، نزفية نحو 35٪",
+        "إقفارية نحو 15٪، نزفية نحو 85٪",
+        "إقفارية نحو 85٪، نزفية نحو 15٪",
+        "إقفارية نحو 50٪، نزفية نحو 50٪"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 66-year-old man has confirmed ischemic stroke 5 hours after onset, with no contraindication. Which treatment is still within its time window?",
+      "ar": "رجل عمره 66 سنة لديه سكتة إقفارية مؤكدة بعد 5 ساعات من بدايتها، دون موانع. أي علاج ما زال ضمن نافذته الزمنية؟",
+      "options_en": [
+        "Intravenous alteplase thrombolysis",
+        "Reversal of anticoagulation",
+        "Hematoma evacuation surgery",
+        "Mechanical thrombectomy"
+      ],
+      "options_ar": [
+        "إذابة الخثرة بالألتيبلاز وريدياً",
+        "عكس تأثير مضادات التخثر",
+        "إفراغ التجمع الدموي جراحياً",
+        "استئصال الخثرة ميكانيكياً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 74-year-old woman has hemorrhagic stroke with systolic blood pressure 175 mmHg. What systolic target should be achieved?",
+      "ar": "امرأة عمرها 74 سنة لديها سكتة نزفية وضغطها الانقباضي 175 ملم زئبق. ما الهدف المطلوب للضغط الانقباضي؟",
+      "options_en": [
+        "180 mmHg or above",
+        "140–159 mmHg",
+        "Below 140 mmHg",
+        "160–179 mmHg"
+      ],
+      "options_ar": [
+        "180 ملم زئبق أو أكثر",
+        "140–159 ملم زئبق",
+        "أقل من 140 ملم زئبق",
+        "160–179 ملم زئبق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 59-year-old man suddenly loses balance and develops vision changes, both BE FAST signs. What should be done immediately?",
+      "ar": "رجل عمره 59 سنة فقد التوازن فجأة وتغيّرت رؤيته، وهما علامتان من BE FAST. ما الإجراء الفوري الصحيح؟",
+      "options_en": [
+        "Perform carotid Doppler first",
+        "Wait 24 hours first",
+        "Give intravenous alteplase immediately",
+        "Call 911 immediately"
+      ],
+      "options_ar": [
+        "إجراء دوبلر السباتي أولاً",
+        "الانتظار 24 ساعة أولاً",
+        "إعطاء الألتيبلاز وريدياً فوراً",
+        "الاتصال بالطوارئ 911 فوراً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Non-contrast CT has excluded hemorrhage, but early infarction is still suspected. Which investigation is more sensitive for early infarction?",
+      "ar": "استبعد التصوير المقطعي دون مادة تباين وجود نزف، لكن ما زال يُشتبه باحتشاء مبكر. أي فحص أكثر حساسية لكشف الاحتشاء المبكر؟",
+      "options_en": [
+        "Brain MRI",
+        "Carotid Doppler ultrasound",
+        "Electrocardiogram (ECG)",
+        "Non-contrast CT scan"
+      ],
+      "options_ar": [
+        "الرنين المغناطيسي للدماغ",
+        "دوبلر الشريان السباتي",
+        "تخطيط القلب الكهربائي",
+        "التصوير المقطعي دون تباين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man with raised intracranial pressure is under anesthesia. Which CO₂ range should be maintained?",
+      "ar": "رجل عمره 68 سنة لديه ارتفاع الضغط داخل القحف وهو تحت التخدير. ما مدى CO₂ الواجب الحفاظ عليه؟",
+      "options_en": [
+        "55–60 mmHg",
+        "25–30 mmHg",
+        "35–40 mmHg",
+        "45–50 mmHg"
+      ],
+      "options_ar": [
+        "55–60 ملم زئبق",
+        "25–30 ملم زئبق",
+        "35–40 ملم زئبق",
+        "45–50 ملم زئبق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 62-year-old woman had a stroke 2 months ago and needs elective surgery. What is the best timing decision?",
+      "ar": "امرأة عمرها 62 سنة أصيبت بسكتة قبل شهرين وتحتاج جراحة اختيارية. ما قرار التوقيت الأفضل؟",
+      "options_en": [
+        "Delay until ≥6 months post-stroke",
+        "Delay surgery one week only",
+        "Proceed with elective surgery now",
+        "Cancel elective surgery permanently"
+      ],
+      "options_ar": [
+        "التأجيل 6 أشهر على الأقل بعد السكتة",
+        "تأجيل الجراحة أسبوعاً واحداً فقط",
+        "إجراء الجراحة الاختيارية الآن",
+        "إلغاء الجراحة الاختيارية نهائياً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old man in recovery after stroke surgery develops hypoxia, hypercarbia, and hypotension. What is the main concern?",
+      "ar": "رجل عمره 70 سنة في الإفاقة بعد جراحة عقب سكتة، ظهر لديه نقص الأكسجة وفرط ثاني أكسيد الكربون في الدم وانخفاض ضغط الدم. ما القلق الرئيسي؟",
+      "options_en": [
+        "Need for secondary prevention",
+        "Reduced cerebral metabolism",
+        "Impaired cerebral perfusion",
+        "Eligibility for thrombolysis"
+      ],
+      "options_ar": [
+        "الحاجة إلى الوقاية الثانوية",
+        "انخفاض استقلاب الدماغ",
+        "ضعف التروية الدماغية",
+        "الأهلية لإذابة الخثرة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "For stroke prevention in atrial fibrillation, which therapy is specifically indicated?",
+      "ar": "ما العلاج المناسب تحديداً للوقاية من السكتة مع الرجفان الأذيني؟",
+      "options_en": [
+        "Anticoagulation",
+        "Clopidogrel antiplatelet therapy",
+        "Aspirin antiplatelet therapy",
+        "Statin secondary prevention therapy"
+      ],
+      "options_ar": [
+        "مضادات التخثر",
+        "العلاج المضاد للصفيحات بالكلوبيدوغريل",
+        "العلاج المضاد للصفيحات بالأسبرين",
+        "الستاتينات للوقاية الثانوية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 74-year-old woman has a hyperdense area on CT after vessel rupture. Which management is most appropriate?",
+      "ar": "امرأة عمرها 74 سنة لديها منطقة مفرطة الكثافة في التصوير المقطعي بعد تمزّق وعاء دموي. ما التدبير الأنسب؟",
+      "options_en": [
+        "Blood pressure control, surgery if needed",
+        "Propofol to reduce cerebral metabolism",
+        "Thrombolysis and antiplatelet therapy",
+        "Antiplatelets, statins, blood pressure control"
+      ],
+      "options_ar": [
+        "ضبط ضغط الدم والجراحة عند الحاجة",
+        "البروبوفول لخفض استقلاب الدماغ",
+        "إذابة الخثرة والعلاج المضاد للصفيحات",
+        "مضادات الصفيحات والستاتينات وضبط ضغط الدم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 64-year-old woman develops sudden right leg weakness, much greater than arm weakness, without aphasia. Which cerebral artery territory is most likely affected?",
+      "ar": "امرأة عمرها 64 سنة ظهر عندها فجأة ضعف في الساق اليمنى أشد بكثير من ضعف الذراع، دون حبسة. أي شريان دماغي يُرجَّح أن منطقته مصابة؟",
+      "options_en": [
+        "Middle cerebral artery (MCA)",
+        "Posterior cerebral artery (PCA)",
+        "Anterior cerebral artery (ACA)",
+        "Carotid artery"
+      ],
+      "options_ar": [
+        "الشريان الدماغي الأوسط (MCA)",
+        "الشريان الدماغي الخلفي (PCA)",
+        "الشريان الدماغي الأمامي (ACA)",
+        "الشريان السباتي"
+      ],
+      "answer": 2
+    }
+  ]
+}

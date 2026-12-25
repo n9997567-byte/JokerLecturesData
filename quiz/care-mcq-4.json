@@ -1,0 +1,430 @@
+{
+  "id": "care-mcq-4",
+  "questions": [
+    {
+      "en": "A 62-year-old man with acute respiratory failure receives ventilatory support through a tight-fitting oronasal mask, without an endotracheal tube. What is this support called?",
+      "ar": "رجل عمره 62 سنة لديه فشل تنفسي حاد، ويتلقى دعم التهوية بقناع أنفي فموي محكم دون أنبوب رغامي. ما اسم هذا الدعم؟",
+      "options_en": [
+        "Non-invasive ventilation (NIV)",
+        "Invasive artificial airway ventilation",
+        "Tracheostomy tube ventilation",
+        "Endotracheal intubation"
+      ],
+      "options_ar": [
+        "التهوية غير الغازية (NIV)",
+        "التهوية بمجرى هوائي اصطناعي غازٍ",
+        "التهوية بأنبوب فغر الرغامي",
+        "التنبيب الرغامي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old woman is receiving NIV, and endotracheal intubation is now clinically indicated. What is the best next step?",
+      "ar": "مريضة عمرها 55 سنة تتلقى التهوية غير الغازية (NIV)، وأصبح التنبيب الرغامي مستطباً سريرياً الآن. ما الخطوة الأفضل التالية؟",
+      "options_en": [
+        "Proceed with indicated intubation promptly",
+        "Continue NIV and postpone intubation",
+        "Switch to nasal mask only",
+        "Remove mask and stop support"
+      ],
+      "options_ar": [
+        "إجراء التنبيب المستطب دون تأخير",
+        "متابعة التهوية غير الغازية وتأجيل التنبيب",
+        "التبديل إلى قناع أنفي فقط",
+        "نزع القناع وإيقاف الدعم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A recovering patient on NIV needs repeated breaks from support during weaning. Which feature makes this easier?",
+      "ar": "مريض يتعافى ويتلقى التهوية غير الغازية (NIV) ويحتاج إلى فترات راحة متكررة أثناء الفطام. ما الميزة التي تسهّل ذلك؟",
+      "options_en": [
+        "Deep suctioning below vocal cords",
+        "Mask readily taken on/off",
+        "Direct protection of airway",
+        "Easy application of high pressures"
+      ],
+      "options_ar": [
+        "الشفط العميق تحت الحبال الصوتية",
+        "يُنزع القناع ويُعاد بسهولة",
+        "حماية مباشرة للمجرى الهوائي",
+        "تطبيق الضغوط العالية بسهولة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient on NIV needs deep suctioning below the vocal cords. What is the main limitation here?",
+      "ar": "مريض على التهوية غير الغازية (NIV) يحتاج إلى شفط عميق تحت الحبال الصوتية. ما القيد الرئيسي هنا؟",
+      "options_en": [
+        "NIV cannot provide this suctioning",
+        "Ventilator-associated pneumonia is unavoidable",
+        "Sedation complications are unavoidable",
+        "Mask prevents all communication"
+      ],
+      "options_ar": [
+        "لا توفر التهوية غير الغازية هذا الشفط",
+        "الالتهاب الرئوي المرتبط بجهاز التهوية حتمي",
+        "مضاعفات التهدئة لا يمكن تجنبها",
+        "يمنع القناع كل التواصل"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "How many interface types can be used during NIV therapy in the acute setting?",
+      "ar": "كم نوعاً من الواجهات يمكن استخدامه أثناء التهوية غير الغازية (NIV) في الحالات الحادة؟",
+      "options_en": [
+        "4 types",
+        "5 types",
+        "6 types",
+        "7 types"
+      ],
+      "options_ar": [
+        "4 أنواع",
+        "5 أنواع",
+        "6 أنواع",
+        "7 أنواع"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "For a patient with acute respiratory failure starting NIV, which interface factor is essential for successful ventilation?",
+      "ar": "لمريض لديه فشل تنفسي حاد ويبدأ التهوية غير الغازية (NIV)، ما عامل الواجهة الأساسي لنجاح التهوية؟",
+      "options_en": [
+        "Correct size and fit",
+        "Largest available mask size",
+        "Tightest possible mask straps",
+        "Gel material in every case"
+      ],
+      "options_ar": [
+        "المقاس والملاءمة الصحيحان",
+        "أكبر مقاس قناع متوفر",
+        "ربط القناع بأقصى شدة",
+        "المادة الهلامية في كل حالة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "What is the most commonly used material for NIV interfaces?",
+      "ar": "ما المادة الأكثر استخداماً في واجهات التهوية غير الغازية (NIV)؟",
+      "options_en": [
+        "Silicone",
+        "Plastic",
+        "Rubber",
+        "Gel"
+      ],
+      "options_ar": [
+        "السيليكون",
+        "البلاستيك",
+        "المطاط",
+        "الهلام"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man with pulmonary edema has flooded alveoli that remain perfused but poorly ventilated. What causes his hypoxemia?",
+      "ar": "رجل عمره 68 سنة لديه وذمة رئوية وحويصلات مغمورة ما تزال مروّاة لكن تهويتها ضعيفة. ما سبب نقص الأكسجة في دمه؟",
+      "options_en": [
+        "Intrapulmonary shunt",
+        "Increased functional residual capacity",
+        "Improved lung compliance",
+        "Reduced venous return"
+      ],
+      "options_ar": [
+        "تحويلة داخل الرئة",
+        "زيادة السعة المتبقية الوظيفية",
+        "تحسّن مطاوعة الرئة",
+        "نقص العود الوريدي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old woman with alveolar collapse and low compliance starts CPAP and collapsed alveoli reopen. Why does compliance improve?",
+      "ar": "امرأة عمرها 55 سنة لديها انخماص حويصلات ومطاوعة منخفضة، وبدأت CPAP فأعيد فتح الحويصلات. لماذا تتحسّن المطاوعة؟",
+      "options_en": [
+        "Greater oxygen diffusion distance",
+        "Lower alveolar pressure",
+        "More lung tissue ventilated",
+        "Increased venous return"
+      ],
+      "options_ar": [
+        "زيادة مسافة انتشار الأوكسيجين",
+        "نقص الضغط الحويصلي",
+        "تهوية نسيج رئوي أكثر",
+        "زيادة العود الوريدي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man on CPAP has recruited alveoli and now achieves the same tidal volume more easily. What has CPAP reduced?",
+      "ar": "رجل عمره 60 سنة على CPAP أعيد فتح حويصلاته ويحقق الآن الحجم المدّي نفسه بسهولة أكبر. ماذا قلّل CPAP؟",
+      "options_en": [
+        "Inspiratory effort decreased",
+        "Inspiratory effort increased",
+        "Diffusion distance increased",
+        "Venous return increased"
+      ],
+      "options_ar": [
+        "قلّ الجهد الشهيقي",
+        "زاد الجهد الشهيقي",
+        "زادت مسافة الانتشار",
+        "زاد العود الوريدي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 72-year-old woman with pulmonary edema improves on CPAP, with less fluid entering alveoli. Which cardiovascular changes contribute?",
+      "ar": "امرأة عمرها 72 سنة لديها وذمة رئوية وتتحسّن على CPAP مع دخول سائل أقل إلى الحويصلات. أي تغيّرات قلبية وعائية تساهم؟",
+      "options_en": [
+        "Lower preload, afterload, and hydrostatic pressure",
+        "Lower preload, higher afterload, hydrostatic pressure",
+        "Higher preload, lower afterload, hydrostatic pressure",
+        "Higher preload, afterload, and hydrostatic pressure"
+      ],
+      "options_ar": [
+        "نقص الحمل القبلي والبعدي والضغط الهيدروستاتي",
+        "نقص الحمل القبلي وزيادة البعدي والهيدروستاتي",
+        "زيادة الحمل القبلي ونقص البعدي والهيدروستاتي",
+        "زيادة الحمل القبلي والبعدي والضغط الهيدروستاتي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "In pulmonary edema, CPAP raises alveolar pressure and prevents collapse. What happens to functional residual capacity and oxygenation?",
+      "ar": "في الوذمة الرئوية، يرفع CPAP الضغط الحويصلي ويمنع الانخماص. ماذا يحدث للسعة المتبقية الوظيفية (FRC) والأكسجة؟",
+      "options_en": [
+        "Both decrease",
+        "Both increase",
+        "FRC increases, oxygenation decreases",
+        "FRC decreases, oxygenation increases"
+      ],
+      "options_ar": [
+        "ينقص كلاهما",
+        "يزداد كلاهما",
+        "تزداد السعة وتنقص الأكسجة",
+        "تنقص السعة وتزداد الأكسجة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "As pulmonary edema worsens, fluid moves from interstitium into alveolar spaces. What happens to oxygen diffusion distance?",
+      "ar": "مع تفاقم الوذمة الرئوية، ينتقل السائل من النسيج الخلالي إلى الفراغات الحويصلية. ماذا يحدث لمسافة انتشار الأوكسيجين؟",
+      "options_en": [
+        "It remains unchanged",
+        "It may increase",
+        "It disappears completely",
+        "It always shortens"
+      ],
+      "options_ar": [
+        "تبقى دون تغيير",
+        "قد تزداد",
+        "تختفي تماماً",
+        "تقصر دائماً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated 64-year-old man still has positive alveolar pressure at end-expiration. What is this called?",
+      "ar": "رجل عمره 64 سنة على التهوية ما يزال لديه ضغط حويصلي إيجابي في نهاية الزفير. ماذا يُسمّى هذا؟",
+      "options_en": [
+        "Pulmonary edema",
+        "Intrapulmonary shunt",
+        "Auto-PEEP (intrinsic PEEP)",
+        "Functional residual capacity"
+      ],
+      "options_ar": [
+        "الوذمة الرئوية",
+        "تحويلة داخل الرئة",
+        "الضغط الإيجابي الذاتي بنهاية الزفير (Auto-PEEP)",
+        "السعة المتبقية الوظيفية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man with moderate-to-severe respiratory distress starts CPAP. Why does his oxygenation improve?",
+      "ar": "رجل عمره 60 سنة عنده ضائقة تنفسية متوسطة إلى شديدة، بدأ CPAP. لماذا تتحسّن الأكسجة عنده؟",
+      "options_en": [
+        "Decreases FRC and collapses more alveoli",
+        "Increases FRC and collapses more alveoli",
+        "Decreases FRC and recruits collapsed alveoli",
+        "Increases FRC and recruits collapsed alveoli"
+      ],
+      "options_ar": [
+        "يقلّل FRC ويُخمص حويصالات أكثر",
+        "يزيد FRC ويُخمص حويصالات أكثر",
+        "يقلّل FRC ويعيد فتح الحويصالات المنخمصة",
+        "يزيد FRC ويعيد فتح الحويصالات المنخمصة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old woman breathes spontaneously on CPAP. How is positive airway pressure delivered?",
+      "ar": "امرأة عمرها 55 سنة تتنفس تلقائياً على CPAP. كيف يُعطى ضغط المسلك الهوائي الإيجابي؟",
+      "options_en": [
+        "Only when spontaneous ventilation stops",
+        "Only during expiration, not inspiration",
+        "Only during inspiration, not expiration",
+        "Throughout all phases of spontaneous ventilation"
+      ],
+      "options_ar": [
+        "فقط عند توقف التهوية التلقائية",
+        "أثناء الزفير فقط، لا الشهيق",
+        "أثناء الشهيق فقط، لا الزفير",
+        "طوال جميع أطوار التهوية التلقائية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old man is placed on CPAP. Which effect is expected?",
+      "ar": "رجل عمره 70 سنة وُضع على CPAP. ما التأثير المتوقع؟",
+      "options_en": [
+        "Reduced preload and reduced afterload",
+        "Increased preload and increased afterload",
+        "Increased preload and reduced afterload",
+        "Reduced preload and increased afterload"
+      ],
+      "options_ar": [
+        "نقص الحمل القبلي والحمل البعدي",
+        "زيادة الحمل القبلي والحمل البعدي",
+        "زيادة الحمل القبلي ونقص الحمل البعدي",
+        "نقص الحمل القبلي وزيادة الحمل البعدي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 65-year-old woman has moderate-to-severe respiratory distress and accessory-muscle use. Which blood-gas pattern also meets NIPPV criteria?",
+      "ar": "امرأة عمرها 65 سنة عندها ضائقة تنفسية متوسطة إلى شديدة وتستخدم العضلات المساعدة. أي نمط لغازات الدم يوافق أيضاً معايير NIPPV؟",
+      "options_en": [
+        "pH <7.35 and PaCO₂ <45 mmHg",
+        "pH >7.35 and PaCO₂ >45 mmHg",
+        "pH <7.35 and PaCO₂ >45 mmHg",
+        "pH >7.35 and PaCO₂ <45 mmHg"
+      ],
+      "options_ar": [
+        "pH <7.35 وPaCO₂ <45 ملم زئبق",
+        "pH >7.35 وPaCO₂ >45 ملم زئبق",
+        "pH <7.35 وPaCO₂ >45 ملم زئبق",
+        "pH >7.35 وPaCO₂ <45 ملم زئبق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why are CPAP and BiPAP grouped under NIPPV rather than NPV?",
+      "ar": "لماذا يُصنّف CPAP وBiPAP ضمن NIPPV وليس NPV؟",
+      "options_en": [
+        "They are non-invasive positive-pressure subtypes",
+        "They are negative-pressure ventilation subtypes",
+        "They are main types above NIPPV",
+        "They are interfaces, not ventilation modes"
+      ],
+      "options_ar": [
+        "هما نوعان فرعيان للضغط الإيجابي غير الغازي",
+        "هما نوعان فرعيان للتهوية بالضغط السلبي",
+        "هما النوعان الرئيسيان الأعلى من NIPPV",
+        "هما واجهتان، وليسا نمطي تهوية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "When choosing the initial NIV mode, which combination should guide the decision?",
+      "ar": "عند اختيار نمط التهوية غير الغازية الأولي، أي مجموعة توجّه القرار؟",
+      "options_en": [
+        "Past experience, treated condition, respiratory rate",
+        "Past experience, ventilator capability, treated condition",
+        "Ventilator capability, treated condition, respiratory rate",
+        "Past experience, ventilator capability, respiratory rate"
+      ],
+      "options_ar": [
+        "الخبرة السابقة، الحالة المعالجة، معدل التنفس",
+        "الخبرة السابقة، إمكانات الجهاز، الحالة المعالجة",
+        "إمكانات الجهاز، الحالة المعالجة، معدل التنفس",
+        "الخبرة السابقة، إمكانات الجهاز، معدل التنفس"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 50-year-old man needs an NIV interface. Which option lists only interface types?",
+      "ar": "رجل عمره 50 سنة يحتاج واجهة للتهوية غير الغازية. أي خيار يذكر أنواع واجهات فقط؟",
+      "options_en": [
+        "Nasal mask, CPAP, helmet",
+        "Nasal mask, oro-nasal mask, helmet",
+        "Oro-nasal mask, BiPAP, helmet",
+        "Total face mask, NPV, helmet"
+      ],
+      "options_ar": [
+        "قناع أنفي، CPAP، خوذة",
+        "قناع أنفي، قناع أنفي فموي، خوذة",
+        "قناع أنفي فموي، BiPAP، خوذة",
+        "قناع الوجه الكامل، NPV، خوذة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 68-year-old man with pulmonary oedema and low work of breathing improves on CPAP. Which haemodynamic effect helps explain this?",
+      "ar": "تحسّن رجل عمره 68 سنة لديه وذمة رئوية وجهد تنفسي منخفض مع CPAP. ما التأثير في الدورة الدموية الذي يفسّر ذلك؟",
+      "options_en": [
+        "Reduced preload, increased afterload",
+        "Increased preload, reduced afterload",
+        "Reduced preload and afterload",
+        "Increased preload and afterload"
+      ],
+      "options_ar": [
+        "نقص الحمل القبلي وزيادة البعدي",
+        "زيادة الحمل القبلي ونقص البعدي",
+        "نقص الحمل القبلي والبعدي",
+        "زيادة الحمل القبلي والبعدي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman on CPAP develops gastric distension after pressure is raised above the usual range. Which pressure range is usually used?",
+      "ar": "أصيبت امرأة عمرها 55 سنة على CPAP بانتفاخ المعدة بعد رفع الضغط فوق النطاق المعتاد. ما نطاق الضغط المستخدم عادة؟",
+      "options_en": [
+        "2–4 cm H₂O",
+        "15–18 cm H₂O",
+        "20–25 cm H₂O",
+        "5–12 cm H₂O"
+      ],
+      "options_ar": [
+        "2–4 سم ماء",
+        "15–18 سم ماء",
+        "20–25 سم ماء",
+        "5–12 سم ماء"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 72-year-old woman needs CPAP pressure above 12 cm H₂O and develops gastric distension. What may be required continually via a nasogastric tube?",
+      "ar": "تحتاج امرأة عمرها 72 سنة إلى ضغط CPAP أعلى من 12 سم ماء وأصيبت بانتفاخ المعدة. ما الذي قد يلزم باستمرار عبر الأنبوب الأنفي المعدي؟",
+      "options_en": [
+        "Air insufflation",
+        "Gastric feeding",
+        "Gastric suction",
+        "Contrast injection"
+      ],
+      "options_ar": [
+        "نفخ الهواء",
+        "التغذية المعدية",
+        "الشفط لمحتويات المعدة",
+        "حقن الصبغة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man with respiratory failure and reduced FRC has alveolar collapse during expiration. How does CPAP help maintain alveolar patency?",
+      "ar": "لدى رجل عمره 60 سنة فشل تنفسي ونقص في السعة المتبقية الوظيفية (FRC)، وتنهار بعض الحويصلات أثناء الزفير. كيف يساعد CPAP على بقاء الحويصلات مفتوحة؟",
+      "options_en": [
+        "Increasing pressure only during inspiration",
+        "Removing pressure at end-expiration",
+        "Lowering alveolar volume during expiration",
+        "Maintaining PEEP at end-expiration"
+      ],
+      "options_ar": [
+        "زيادة الضغط أثناء الشهيق فقط",
+        "إزالة الضغط بنهاية الزفير",
+        "خفض حجم الحويصلات أثناء الزفير",
+        "الحفاظ على PEEP بنهاية الزفير"
+      ],
+      "answer": 3
+    }
+  ]
+}

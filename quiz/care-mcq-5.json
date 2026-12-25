@@ -1,0 +1,260 @@
+{
+  "id": "care-mcq-5",
+  "questions": [
+    {
+      "en": "A 63-year-old woman with severe CHF has pH 7.18 and PaCO2 83 on a non-rebreather. What does this severe hypercapnia indicate?",
+      "ar": "امرأة عمرها 63 سنة بقصور قلب احتقاني شديد (CHF)، وpH 7.18 وPaCO2 83. ماذا يدلّ عليه فرط ثاني أكسيد الكربون في الدم؟",
+      "options_en": [
+        "Primary oxygenation failure",
+        "Inadequate minute ventilation",
+        "Excessive minute ventilation",
+        "Normal carbon dioxide elimination"
+      ],
+      "options_ar": [
+        "فشل الأكسجة الأساسي",
+        "التهوية الدقيقة غير كافية",
+        "التهوية الدقيقة زائدة",
+        "إخراج طبيعي لثاني أكسيد الكربون"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated patient has respiratory rate 15/min and I:E ratio 1:4. What are inspiratory and expiratory times?",
+      "ar": "مريض على جهاز التهوية، معدّل التنفس 15/دقيقة ونسبة I:E هي 1:4. ما زمن الشهيق وزمن الزفير؟",
+      "options_en": [
+        "Ti 0.8 s, Te 3.2 s",
+        "Ti 0.8 s, Te 4.0 s",
+        "Ti 1.0 s, Te 3.0 s",
+        "Ti 3.2 s, Te 0.8 s"
+      ],
+      "options_ar": [
+        "Ti ‏0.8 ثانية، Te ‏3.2 ثانية",
+        "Ti ‏0.8 ثانية، Te ‏4.0 ثانية",
+        "Ti ‏1.0 ثانية، Te ‏3.0 ثانية",
+        "Ti ‏3.2 ثانية، Te ‏0.8 ثانية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "During normal spontaneous breathing, expiration lasts about twice as long as inspiration. What is the approximate I:E ratio?",
+      "ar": "أثناء التنفس التلقائي الطبيعي، يدوم الزفير نحو ضعف مدة الشهيق. ما نسبة I:E التقريبية؟",
+      "options_en": [
+        "1:4",
+        "1:2",
+        "2:1",
+        "1:1"
+      ],
+      "options_ar": [
+        "1:4",
+        "1:2",
+        "2:1",
+        "1:1"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated patient needs a higher respiratory rate to reduce PaCO2. Monitoring the I:E ratio helps prevent which complication?",
+      "ar": "مريض على جهاز التهوية يحتاج زيادة معدّل التنفس لخفض PaCO2. مراقبة نسبة I:E تساعد على منع أي مضاعفة؟",
+      "options_en": [
+        "Air-trapping",
+        "Hypoxia",
+        "Barotrauma",
+        "Atelectasis"
+      ],
+      "options_ar": [
+        "احتباس الهواء",
+        "نقص الأكسجة",
+        "إصابة الرئة بالضغط",
+        "الانخماص الرئوي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 63-year-old woman with severe CHF has PaCO2 83, tidal volume 400 mL, and rate 15/min. Which change best increases minute ventilation to reduce PaCO2?",
+      "ar": "امرأة عمرها 63 سنة ولديها فشل قلب احتقاني شديد، وPaCO2 لديها 83، والحجم المدّي 400 mL، والمعدل 15/دقيقة. أي تغيير يزيد التهوية الدقيقة لتقليل PaCO2؟",
+      "options_en": [
+        "Increase FiO2 only",
+        "Decrease tidal volume",
+        "Increase respiratory rate",
+        "Increase PEEP only"
+      ],
+      "options_ar": [
+        "زيادة FiO2 فقط",
+        "تقليل الحجم المدّي",
+        "زيادة معدل التنفس",
+        "زيادة PEEP فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man is ventilated with tidal volume 400 mL, rate 15/min, and I:E 1:4. What is the constant inspiratory flow?",
+      "ar": "رجل عمره 70 سنة على جهاز التهوية، الحجم المدّي 400 mL، والمعدل 15/دقيقة، ونسبة I:E هي 1:4. ما تدفّق الشهيق الثابت؟",
+      "options_en": [
+        "15 L/min",
+        "60 L/min",
+        "20 L/min",
+        "30 L/min"
+      ],
+      "options_ar": [
+        "15 L/min",
+        "60 L/min",
+        "20 L/min",
+        "30 L/min"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "During normal spontaneous breathing, an I:E ratio of about 1:2 means what?",
+      "ar": "أثناء التنفس الطبيعي التلقائي، ماذا تعني نسبة I:E القريبة من 1:2؟",
+      "options_en": [
+        "Inspiration and expiration equally long",
+        "Expiration four times as long as inspiration",
+        "Inspiration twice as long as expiration",
+        "Expiration twice as long as inspiration"
+      ],
+      "options_ar": [
+        "الشهيق والزفير متساويان في الطول",
+        "الزفير أطول بأربع مرات من الشهيق",
+        "الشهيق أطول بمرتين من الزفير",
+        "الزفير أطول بمرتين من الشهيق"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 63-year-old woman with severe CHF needs PaCO2 reduced by increasing tidal volume above 400 mL. Which complication requires particular caution?",
+      "ar": "امرأة عمرها 63 سنة ولديها فشل قلب احتقاني شديد وتحتاج تقليل PaCO2 بزيادة الحجم المدّي عن 400 mL. أي مضاعفة تحتاج حذراً خاصاً؟",
+      "options_en": [
+        "Hypercapnia",
+        "Air-trapping",
+        "Barotrauma",
+        "Inadequate minute ventilation"
+      ],
+      "options_ar": [
+        "فرط ثاني أكسيد الكربون في الدم (hypercapnia)",
+        "احتباس الهواء (air-trapping)",
+        "إصابة الرئة بسبب الضغط (barotrauma)",
+        "التهوية الدقيقة غير الكافية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 63-year-old woman with severe CHF on a non-rebreather has pH 7.18, PaCO2 83, PaO2 98. What does this ABG mainly indicate?",
+      "ar": "امرأة عمرها 63 سنة لديها قصور قلب شديد (CHF) وتتنفس عبر قناع (non-rebreather)، وغازات الدم: pH 7.18 وPaCO2 83 وPaO2 98. ماذا تشير هذه النتيجة أساساً؟",
+      "options_en": [
+        "Severe hypoxia",
+        "Inadequate minute ventilation",
+        "Normal minute ventilation",
+        "Excessive minute ventilation"
+      ],
+      "options_ar": [
+        "نقص الأكسجة الشديد",
+        "التهوية الدقيقة غير الكافية",
+        "التهوية الدقيقة الطبيعية",
+        "التهوية الدقيقة الزائدة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated 63-year-old woman with severe CHF has PaCO2 83 despite Vt 400 mL and rate 15/min. How should PaCO2 be reduced?",
+      "ar": "امرأة عمرها 63 سنة لديها قصور قلب شديد وعلى التهوية، وPaCO2 83 رغم الحجم المدّي 400 مل ومعدل التنفس 15/دقيقة. كيف نخفض PaCO2؟",
+      "options_en": [
+        "Decrease tidal volume and rate",
+        "Increase rate; monitor I:E for air-trapping",
+        "Increase FiO2 without changing ventilation",
+        "Decrease PEEP without changing ventilation"
+      ],
+      "options_ar": [
+        "خفض الحجم المدّي والمعدل",
+        "زيادة المعدل ومراقبة I:E لاحتجاز الهواء",
+        "زيادة FiO2 دون تغيير التهوية",
+        "خفض PEEP دون تغيير التهوية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "In normal spontaneous breathing, what does an I:E ratio of about 1:2 mean?",
+      "ar": "في التنفس التلقائي الطبيعي، ماذا تعني نسبة I:E البالغة 1:2 تقريباً؟",
+      "options_en": [
+        "Inspiration twice as long as expiration",
+        "Inspiration and expiration equal duration",
+        "Expiration four times inspiration duration",
+        "Expiration twice as long as inspiration"
+      ],
+      "options_ar": [
+        "الشهيق أطول بمرتين من الزفير",
+        "الشهيق والزفير متساويان بالمدة",
+        "الزفير أطول بأربع مرات من الشهيق",
+        "الزفير أطول بمرتين من الشهيق"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A ventilated patient with ARDS needs a lower PaCO2. If tidal volume is increased, which complication requires caution?",
+      "ar": "مريض على التهوية لديه ARDS ويحتاج خفض PaCO2. إذا زدنا الحجم المدّي، فما المضاعفة التي تستدعي الحذر؟",
+      "options_en": [
+        "Air-trapping",
+        "Hypercapnia",
+        "Barotrauma",
+        "Hypoxia"
+      ],
+      "options_ar": [
+        "احتجاز الهواء",
+        "فرط ثاني أكسيد الكربون في الدم",
+        "إصابة الرئة بالضغط (barotrauma)",
+        "نقص الأكسجة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 63-year-old woman with severe CHF is ventilated at Vt 400 mL, rate 15/min, I:E 1:4; PaCO2 is 83 and PaO2 98. Why does hypercapnia persist?",
+      "ar": "امرأة عمرها 63 سنة لديها قصور قلب شديد (CHF) على التهوية الميكانيكية، الحجم المدّي 400 مل والمعدل 15/دقيقة ونسبة I:E هي 1:4؛ PaCO2 لديها 83 وPaO2 98. لماذا يستمر فرط ثاني أكسيد الكربون في الدم؟",
+      "options_en": [
+        "FiO2 alone is inadequate",
+        "PEEP alone is inadequate",
+        "Minute ventilation is inadequate",
+        "Expiratory time is excessively long"
+      ],
+      "options_ar": [
+        "FiO2 وحده غير كافٍ",
+        "PEEP وحده غير كافٍ",
+        "التهوية الدقيقة غير كافية",
+        "زمن الزفير طويل جداً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 63-year-old woman with severe CHF and PaCO2 83 has her ventilator rate increased to improve ventilation. Why must I:E ratio be monitored?",
+      "ar": "امرأة عمرها 63 سنة لديها قصور قلب شديد (CHF) وPaCO2 لديها 83، وتمت زيادة معدل جهاز التهوية لتحسين التهوية. لماذا يجب مراقبة نسبة I:E؟",
+      "options_en": [
+        "Shorter expiration may cause air-trapping",
+        "Shorter inspiration increases tidal volume",
+        "Longer expiration may cause air-trapping",
+        "Longer inspiration reduces minute ventilation"
+      ],
+      "options_ar": [
+        "قِصَر الزفير قد يسبب احتباس الهواء",
+        "قِصَر الشهيق يزيد الحجم المدّي",
+        "طول الزفير قد يسبب احتباس الهواء",
+        "طول الشهيق يقلل التهوية الدقيقة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why is increasing tidal volume used cautiously in CHF or ARDS when lowering PaCO2?",
+      "ar": "لماذا تُستخدم زيادة الحجم المدّي بحذر في CHF أو ARDS عند خفض PaCO2؟",
+      "options_en": [
+        "It lowers inspiratory flow",
+        "It reduces minute ventilation",
+        "It prolongs expiratory time",
+        "It may cause barotrauma"
+      ],
+      "options_ar": [
+        "تخفض التدفق الشهيقي",
+        "تقلل التهوية الدقيقة",
+        "تطيل زمن الزفير",
+        "قد تسبب الرضح الضغطي (barotrauma)"
+      ],
+      "answer": 3
+    }
+  ]
+}

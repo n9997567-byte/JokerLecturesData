@@ -1,0 +1,345 @@
+{
+  "id": "care-mcq-1",
+  "questions": [
+    {
+      "en": "A 60-year-old man in ICU has low PaO₂. PEEP is increased and oxygenation improves. By what mechanism does PEEP mainly improve oxygenation?",
+      "ar": "رجل عمره 60 سنة في العناية المركزة لديه انخفاض PaO₂. زيد PEEP فتحسّنت الأكسجة. بأي آلية يحسّن PEEP الأكسجة أساساً؟",
+      "options_en": [
+        "Decreases alveolar ventilation directly",
+        "Increases functional residual capacity (FRC)",
+        "Reduces carbon dioxide production",
+        "Constricts cerebral blood vessels"
+      ],
+      "options_ar": [
+        "يقلّل التهوية السنخية مباشرة",
+        "يزيد السعة المتبقية الوظيفية (FRC)",
+        "يقلّل إنتاج ثاني أكسيد الكربون",
+        "يضيّق الأوعية الدموية الدماغية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old ventilated woman has high PaCO₂. Which change lowers PaCO₂ by increasing alveolar ventilation?",
+      "ar": "امرأة عمرها 45 سنة على جهاز التهوية لديها ارتفاع PaCO₂. أي تغيير يخفض PaCO₂ بزيادة التهوية السنخية؟",
+      "options_en": [
+        "Decrease minute ventilation deliberately",
+        "Decrease respiratory rate and tidal volume",
+        "Increase respiratory rate or tidal volume",
+        "Increase FiO₂ without changing ventilation"
+      ],
+      "options_ar": [
+        "تقليل التهوية الدقيقة عمداً",
+        "تقليل معدل التنفس والحجم المدّي",
+        "زيادة معدل التنفس أو الحجم المدّي",
+        "زيادة FiO₂ دون تغيير التهوية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why is PaCO₂ rarely diffusion-limited, unlike oxygen transfer?",
+      "ar": "لماذا نادراً ما يكون PaCO₂ محدوداً بالانتشار، بخلاف انتقال الأوكسيجين؟",
+      "options_en": [
+        "CO₂ is produced by cellular metabolism",
+        "CO₂ is about 20 times more soluble",
+        "CO₂ constricts cerebral blood vessels",
+        "CO₂ depends only on FiO₂"
+      ],
+      "options_ar": [
+        "يُنتج CO₂ من الأيض الخلوي",
+        "ذوبانية CO₂ أعلى بنحو 20 مرة",
+        "يضيّق CO₂ الأوعية الدموية الدماغية",
+        "يعتمد CO₂ على FiO₂ فقط"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old ICU patient has low PaO₂ but normal PaCO₂. Which adjustment best targets oxygen transfer?",
+      "ar": "مريض عمره 70 سنة في العناية المركزة لديه انخفاض PaO₂ و PaCO₂ طبيعي. أي تعديل يستهدف انتقال الأوكسيجين أفضل؟",
+      "options_en": [
+        "Increase minute ventilation only",
+        "Decrease tidal volume only",
+        "Decrease respiratory rate only",
+        "Optimize FiO₂ and PEEP"
+      ],
+      "options_ar": [
+        "زيادة التهوية الدقيقة فقط",
+        "تقليل الحجم المدّي فقط",
+        "تقليل معدل التنفس فقط",
+        "تحسين FiO₂ و PEEP"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old man develops hypercapnia during ventilation. How do his cerebral vessels respond, and why?",
+      "ar": "رجل عمره 55 سنة حدث لديه فرط ثاني أكسيد الكربون في الدم أثناء التهوية. كيف تستجيب أوعيته الدماغية، ولماذا؟",
+      "options_en": [
+        "Constrict, increasing flow to wash out CO₂",
+        "Dilate, decreasing flow and retaining CO₂",
+        "Constrict, decreasing flow and retaining CO₂",
+        "Dilate, increasing flow to wash out CO₂"
+      ],
+      "options_ar": [
+        "تتضيّق لزيادة التدفق وطرد CO₂",
+        "تتوسّع لتقليل التدفق وحبس CO₂",
+        "تتضيّق لتقليل التدفق وحبس CO₂",
+        "تتوسّع لزيادة التدفق وطرد CO₂"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man without COPD is in ICU with SpO₂ 89%. What is the interpretation and best action?",
+      "ar": "رجل عمره 60 سنة دون انسداد رئوي مزمن في العناية المركزة، وقياس التأكسج النبضي (SpO₂) لديه 89%. ما التفسير والإجراء الأفضل؟",
+      "options_en": [
+        "Normal oxygenation; remove pulse oximeter",
+        "Normal saturation; stop oxygen therapy",
+        "Adequate ventilation; reduce inspired oxygen",
+        "Hypoxemia; increase guided oxygen therapy"
+      ],
+      "options_ar": [
+        "أكسجة طبيعية؛ إزالة مقياس التأكسج النبضي",
+        "تشبّع طبيعي؛ إيقاف العلاج بالأوكسيجين",
+        "تهوية كافية؛ تقليل الأوكسيجين المستنشق",
+        "نقص تأكسج الدم؛ زيادة الأوكسيجين الموجهة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old woman is intubated in ICU and ETCO₂ is 40 mmHg. What does this capnography finding support?",
+      "ar": "امرأة عمرها 45 سنة بعد التنبيب في العناية المركزة، وETCO₂ لديها 40 ملم زئبق. ماذا يدعم تخطيط ثاني أكسيد الكربون الزفيري هذا؟",
+      "options_en": [
+        "Ventilator failure with high ETCO₂",
+        "Hypoxemia requiring only increased FiO₂",
+        "Esophageal placement with absent ventilation",
+        "Correct endotracheal tube placement, normal ventilation"
+      ],
+      "options_ar": [
+        "فشل جهاز التهوية مع ETCO₂ مرتفع",
+        "نقص تأكسج الدم يحتاج زيادة FiO₂ فقط",
+        "موضع مريئي مع غياب التهوية",
+        "موضع صحيح للأنبوب الرغامي وتهوية طبيعية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A ventilated 70-year-old man remains hypoxemic, so FiO₂ is increased. Which tension directly rises to improve PaO₂?",
+      "ar": "رجل عمره 70 سنة على جهاز التهوية وما زال لديه نقص تأكسج الدم، فزاد FiO₂. أي ضغط يرتفع مباشرة لتحسين PaO₂؟",
+      "options_en": [
+        "Alveolar carbon dioxide tension",
+        "Alveolar oxygen tension (PAO₂)",
+        "Pulmonary capillary carbon dioxide tension",
+        "End-tidal carbon dioxide tension"
+      ],
+      "options_ar": [
+        "الضغط السنخي لثاني أكسيد الكربون",
+        "الضغط السنخي للأوكسيجين (PAO₂)",
+        "ضغط ثاني أكسيد الكربون الشعيري الرئوي",
+        "ضغط ثاني أكسيد الكربون الزفيري"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why does oxygen diffuse more slowly than carbon dioxide across the alveolar-capillary membrane?",
+      "ar": "لماذا ينتشر الأوكسيجين أبطأ من ثاني أكسيد الكربون عبر الغشاء السنخي الشعيري؟",
+      "options_en": [
+        "Oxygen diffusion coefficient exceeds carbon dioxide's",
+        "Lower oxygen solubility lowers diffusion coefficient",
+        "Oxygen binds hemoglobin before alveolar diffusion",
+        "Higher oxygen solubility raises diffusion coefficient"
+      ],
+      "options_ar": [
+        "معامل انتشار الأوكسيجين يفوق ثاني أكسيد الكربون",
+        "ذوبانية الأوكسيجين الأقل تخفض معامل الانتشار",
+        "يرتبط الأوكسيجين بالهيموغلوبين قبل الانتشار السنخي",
+        "ذوبانية الأوكسيجين الأعلى ترفع معامل الانتشار"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated 55-year-old woman has poor oxygenation despite increased FiO₂, so PEEP is added. What is its main expected benefit?",
+      "ar": "امرأة عمرها 55 سنة على جهاز التهوية والأكسجة لديها ضعيفة رغم زيادة FiO₂، فأُضيف PEEP. ما فائدته الرئيسية المتوقعة؟",
+      "options_en": [
+        "Measure arterial oxygen saturation",
+        "Measure end-tidal carbon dioxide",
+        "Improve oxygenation and PaO₂",
+        "Confirm endotracheal tube placement"
+      ],
+      "options_ar": [
+        "قياس تشبّع الدم الشرياني بالأوكسيجين",
+        "قياس ثاني أكسيد الكربون الزفيري",
+        "تحسين الأكسجة وPaO₂",
+        "تأكيد موضع الأنبوب الرغامي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 65-year-old ventilated man has prolonged hypercapnia, with dilated cerebral vessels and raised cerebral blood flow. Which complication should be watched for?",
+      "ar": "رجل عمره 65 سنة على التهوية لديه فرط ثاني أكسيد الكربون في الدم (hypercapnia) لفترة طويلة، مع توسّع الأوعية الدماغية وزيادة تدفّق الدم الدماغي. ما المضاعفة التي يجب الانتباه لها؟",
+      "options_en": [
+        "Lowered intracranial pressure",
+        "Constricted cerebral blood vessels",
+        "Reduced cerebral blood flow",
+        "Raised intracranial pressure"
+      ],
+      "options_ar": [
+        "انخفاض الضغط داخل الجمجمة",
+        "تضيّق الأوعية الدموية الدماغية",
+        "انخفاض تدفّق الدم الدماغي",
+        "ارتفاع الضغط داخل الجمجمة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman with brain injury and raised intracranial pressure is briefly hyperventilated. Which intended effect helps lower the pressure?",
+      "ar": "امرأة عمرها 30 سنة لديها إصابة دماغية وارتفاع الضغط داخل الجمجمة، وتُعطى فرط التهوية لفترة وجيزة. ما التأثير المطلوب الذي يساعد على خفض الضغط؟",
+      "options_en": [
+        "Cerebral vessels constrict, flow falls",
+        "Cerebral vessels constrict, flow rises",
+        "Cerebral vessels dilate, flow falls",
+        "Cerebral vessels dilate, flow rises"
+      ],
+      "options_ar": [
+        "تتضيّق الأوعية الدماغية ويقلّ التدفّق",
+        "تتضيّق الأوعية الدماغية ويزداد التدفّق",
+        "تتوسّع الأوعية الدماغية ويقلّ التدفّق",
+        "تتوسّع الأوعية الدماغية ويزداد التدفّق"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man with brain injury receives excessive hyperventilation for many hours, causing prolonged hypocapnia. Which cerebral complication is most likely?",
+      "ar": "رجل عمره 45 سنة لديه إصابة دماغية ويتلقّى فرط التهوية بشكل مفرط لساعات طويلة، ما يسبّب نقص ثاني أكسيد الكربون في الدم لفترة طويلة. ما المضاعفة الدماغية الأكثر احتمالاً؟",
+      "options_en": [
+        "Dilated cerebral blood vessels",
+        "Increased cerebral blood flow",
+        "Raised intracranial pressure",
+        "Cerebral ischemia"
+      ],
+      "options_ar": [
+        "توسّع الأوعية الدموية الدماغية",
+        "زيادة تدفّق الدم الدماغي",
+        "ارتفاع الضغط داخل الجمجمة",
+        "نقص تروية الدماغ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 58-year-old woman in intensive care has blood pH falling from 7.4 to 7.0. How does her hydrogen ion concentration change?",
+      "ar": "امرأة عمرها 58 سنة في العناية المركّزة انخفض الأس الهيدروجيني (pH) في دمها من 7.4 إلى 7.0. كيف يتغيّر تركيز أيونات الهيدروجين لديها؟",
+      "options_en": [
+        "Rises from 40 to 100 nmol/L",
+        "Falls from 100 to 40 nmol/L",
+        "Rises from 40 to 50 nmol/L",
+        "Rises from 40 to 44 nmol/L"
+      ],
+      "options_ar": [
+        "يرتفع من 40 إلى 100 نانومول/لتر",
+        "ينخفض من 100 إلى 40 نانومول/لتر",
+        "يرتفع من 40 إلى 50 نانومول/لتر",
+        "يرتفع من 40 إلى 44 نانومول/لتر"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why can a small fall in pH indicate a much larger rise in hydrogen ion concentration?",
+      "ar": "لماذا قد يدلّ انخفاض صغير في الأس الهيدروجيني (pH) على ارتفاع أكبر بكثير في تركيز أيونات الهيدروجين؟",
+      "options_en": [
+        "The pH scale is logarithmic",
+        "The pH scale is linear",
+        "pH ignores hydrogen ion concentration",
+        "pH rises as hydrogen ions rise"
+      ],
+      "options_ar": [
+        "مقياس الأس الهيدروجيني لوغاريتمي",
+        "مقياس الأس الهيدروجيني خطّي",
+        "يتجاهل الأس الهيدروجيني تركيز أيونات الهيدروجين",
+        "يرتفع الأس الهيدروجيني مع ارتفاع أيونات الهيدروجين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man without COPD is in ICU. His SpO₂ is 92%; what does this suggest?",
+      "ar": "رجل عمره 40 سنة، دون انسداد رئوي مزمن (COPD)، في العناية المركزة. تشبّعه (SpO₂) 92٪؛ ماذا يشير إليه؟",
+      "options_en": [
+        "Normal end-tidal carbon dioxide",
+        "Normal arterial oxygen saturation",
+        "Below-normal saturation; possible hypoxemia",
+        "Above-normal saturation; excess oxygenation"
+      ],
+      "options_ar": [
+        "ثاني أكسيد كربون زفيري طبيعي",
+        "تشبّع شرياني طبيعي بالأوكسيجين",
+        "تشبّع دون الطبيعي؛ احتمال نقص تأكسج الدم",
+        "تشبّع فوق الطبيعي؛ أكسجة زائدة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman is intubated in ICU. Which monitor confirms endotracheal tube placement, with its normal range?",
+      "ar": "امرأة عمرها 55 سنة خضعت للتنبيب في العناية المركزة. أيّ مراقبة تؤكد موضع الأنبوب الرغامي، مع مداها الطبيعي؟",
+      "options_en": [
+        "Pulse oximetry; 35–45 mmHg",
+        "Pulse oximetry; 95–100%",
+        "Capnography; 35–45 mmHg",
+        "Capnography; 95–100%"
+      ],
+      "options_ar": [
+        "قياس التأكسج النبضي؛ 35–45 mmHg",
+        "قياس التأكسج النبضي؛ 95–100٪",
+        "تخطيط ثاني أكسيد الكربون الزفيري؛ 35–45 mmHg",
+        "تخطيط ثاني أكسيد الكربون الزفيري؛ 95–100٪"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which sequence defines oxygenation (oxygen delivery)?",
+      "ar": "أيّ تسلسل يعرّف الأكسجة (توصيل الأوكسيجين)؟",
+      "options_en": [
+        "Capillary blood, alveolar oxygen, hemoglobin",
+        "Alveolar oxygen, pulmonary capillary blood, hemoglobin",
+        "Hemoglobin, pulmonary capillary blood, alveolar oxygen",
+        "Alveolar carbon dioxide, capillary blood, hemoglobin"
+      ],
+      "options_ar": [
+        "دم الشعيرات، أوكسيجين الحويصلات، الهيموغلوبين",
+        "أوكسيجين الحويصلات، دم الشعيرات الرئوية، الهيموغلوبين",
+        "الهيموغلوبين، دم الشعيرات الرئوية، أوكسيجين الحويصلات",
+        "ثاني أكسيد كربون الحويصلات، دم الشعيرات، الهيموغلوبين"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why is oxygen diffusion slower than carbon dioxide, and how long does oxygen loading normally take?",
+      "ar": "لماذا انتشار الأوكسيجين أبطأ من ثاني أكسيد الكربون، وكم يستغرق تحميله طبيعياً؟",
+      "options_en": [
+        "Lower solubility; 0.25 seconds",
+        "Higher solubility; 0.25 seconds",
+        "Lower solubility; 2.5 seconds",
+        "Higher solubility; 2.5 seconds"
+      ],
+      "options_ar": [
+        "ذوبانية أقل؛ 0.25 ثانية",
+        "ذوبانية أعلى؛ 0.25 ثانية",
+        "ذوبانية أقل؛ 2.5 ثانية",
+        "ذوبانية أعلى؛ 2.5 ثانية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A ventilated 60-year-old man in ICU has poor oxygenation; inspired oxygen fraction (FiO₂) is increased. What happens directly to PAO₂?",
+      "ar": "رجل عمره 60 سنة على التهوية الآلية في العناية المركزة، أكسجته ضعيفة؛ زيد الكسر المستنشق من الأوكسيجين (FiO₂). ماذا يحدث مباشرةً للضغط السنخي للأوكسيجين (PAO₂)؟",
+      "options_en": [
+        "It remains unchanged",
+        "It becomes unmeasurable",
+        "It decreases directly",
+        "It increases directly"
+      ],
+      "options_ar": [
+        "يبقى دون تغيّر",
+        "يصبح غير قابل للقياس",
+        "ينقص مباشرةً",
+        "يزداد مباشرةً"
+      ],
+      "answer": 3
+    }
+  ]
+}

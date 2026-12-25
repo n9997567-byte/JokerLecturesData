@@ -1,0 +1,430 @@
+{
+  "id": "surgery-mcq-8",
+  "questions": [
+    {
+      "en": "During cholecystectomy in a 50-year-old woman, the surgeon identifies the duct formed by the cystic and common hepatic ducts. What is its approximate length?",
+      "ar": "أثناء استئصال المرارة (cholecystectomy) لدى امرأة عمرها 50 سنة، حدّد الجراح القناة المتكونة من القناة الكيسية والقناة الكبدية المشتركة. ما طولها التقريبي؟",
+      "options_en": [
+        "5 cm",
+        "12 cm",
+        "3 cm",
+        "7.5 cm"
+      ],
+      "options_ar": [
+        "5 سم",
+        "12 سم",
+        "3 سم",
+        "7.5 سم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 40-year-old man has bile salts measured after digestion. About 95% are normally reabsorbed at which site, completing enterohepatic circulation?",
+      "ar": "رجل عمره 40 سنة قِيست أملاح الصفراء عنده بعد الهضم. أين يُعاد امتصاص نحو 95% منها عادةً ضمن الدوران المعوي الكبدي؟",
+      "options_en": [
+        "Terminal ileum",
+        "Duodenum",
+        "Gall bladder",
+        "Common bile duct"
+      ],
+      "options_ar": [
+        "اللفائفي الانتهائي",
+        "الاثنا عشري",
+        "المرارة",
+        "القناة الصفراوية المشتركة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old woman with suspected gallstones has a normal plain X-ray. Why does this not exclude gallstones?",
+      "ar": "امرأة عمرها 55 سنة يُشتبه بإصابتها بحصيات المرارة، وكانت صورة الأشعة البسيطة طبيعية. لماذا لا ينفي هذا وجود الحصيات؟",
+      "options_en": [
+        "Only 10% are radiopaque",
+        "Only 30% are radiopaque",
+        "Only 97% are radiopaque",
+        "Only 95% are radiopaque"
+      ],
+      "options_ar": [
+        "10% فقط تظهر بالأشعة",
+        "30% فقط تظهر بالأشعة",
+        "97% فقط تظهر بالأشعة",
+        "95% فقط تظهر بالأشعة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A newborn develops jaundice by the end of the first week, with pale stools and dark urine. Which condition is most likely?",
+      "ar": "ظهر اليرقان عند مولود جديد بنهاية الأسبوع الأول، مع براز شاحب وبول داكن. ما الحالة الأرجح؟",
+      "options_en": [
+        "Double gall bladder",
+        "Acute cholecystitis",
+        "Gall bladder torsion",
+        "Extrahepatic biliary atresia"
+      ],
+      "options_ar": [
+        "مرارة مزدوجة",
+        "التهاب المرارة الحاد",
+        "التواء المرارة",
+        "رتق القنوات الصفراوية خارج الكبد"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Gall bladder torsion causes pain and an acute abdomen. Which anatomical feature is required, and what is its treatment?",
+      "ar": "يسبب التواء المرارة ألماً وبطناً حاداً. ما الصفة التشريحية اللازمة لحدوثه، وما علاجه؟",
+      "options_en": [
+        "Long mesentery and observation only",
+        "Absent mesentery and bile drainage",
+        "Short mesentery and cholecystectomy",
+        "Long mesentery and cholecystectomy"
+      ],
+      "options_ar": [
+        "مساريق طويلة والمراقبة فقط",
+        "غياب المساريق وتصريف الصفراء",
+        "مساريق قصيرة واستئصال المرارة",
+        "مساريق طويلة واستئصال المرارة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "An obese woman taking oral contraceptives develops bile supersaturated through increased cholesterol secretion. Which gallstone type is most directly promoted?",
+      "ar": "امرأة بدينة تأخذ موانع حمل فموية أصبحت صفراؤها مشبعة بسبب زيادة إفراز الكولسترول. أي نوع حصيات يزداد تكوّنه مباشرةً؟",
+      "options_en": [
+        "Mixed stones",
+        "Cholesterol stones",
+        "Brown pigment stones",
+        "Black pigment stones"
+      ],
+      "options_ar": [
+        "حصيات مختلطة",
+        "حصيات الكولسترول",
+        "حصيات صبغية بنية",
+        "حصيات صبغية سوداء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old man with gallstones has continuing right upper quadrant pain, fever, and leukocytosis. Which diagnosis should now be considered?",
+      "ar": "رجل عمره 60 سنة لديه حصيات مرارة، واستمر ألم الربع العلوي الأيمن مع حمى وارتفاع الكريات البيض. ما التشخيص الواجب التفكير فيه الآن؟",
+      "options_en": [
+        "Asymptomatic cholelithiasis",
+        "Gall bladder torsion",
+        "Porcelain gall bladder",
+        "Acute cholecystitis"
+      ],
+      "options_ar": [
+        "حصيات مرارة بلا أعراض",
+        "التواء المرارة",
+        "المرارة الخزفية",
+        "التهاب المرارة الحاد"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 38-year-old obese woman taking oral contraceptives develops gallstones. Which mechanism most likely increased her bile lithogenicity?",
+      "ar": "امرأة عمرها 38 سنة، لديها سمنة وتأخذ موانع حمل فموية، وأصيبت بحصى المرارة. ما الآلية الأرجح لزيادة تكوّن الحصى في عصارتها الصفراوية؟",
+      "options_en": [
+        "Increased cholesterol secretion supersaturating bile",
+        "Reduced phospholipid production by liver",
+        "Decreased bilirubin excretion into bile",
+        "Increased bile-salt reabsorption in ileum"
+      ],
+      "options_ar": [
+        "زيادة إفراز الكوليسترول وتشبع العصارة به",
+        "نقص إنتاج الفوسفوليبيدات في الكبد",
+        "نقص إفراز البيليروبين في العصارة الصفراوية",
+        "زيادة امتصاص أملاح العصارة في اللفائفي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A newborn develops jaundice by the end of the first week, with pale stools, dark urine, and raised bilirubin and alkaline phosphatase. What is the most likely diagnosis?",
+      "ar": "ظهر اليرقان عند مولود جديد بنهاية الأسبوع الأول، مع براز شاحب وبول داكن وارتفاع البيليروبين والفوسفاتاز القلوي. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Acute cholecystitis",
+        "Gall bladder torsion",
+        "Extrahepatic biliary atresia",
+        "Cholesterol gallstones"
+      ],
+      "options_ar": [
+        "التهاب المرارة الحاد",
+        "التواء المرارة",
+        "رتق القنوات الصفراوية خارج الكبد",
+        "حصى مرارة كوليسترولية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman has right upper quadrant pain radiating to the back. Pain continues with fever and leukocytosis; what diagnosis should be considered?",
+      "ar": "امرأة عمرها 45 سنة لديها ألم في الربع العلوي الأيمن ينتشر إلى الظهر. استمر الألم مع حرارة وارتفاع كريات الدم البيضاء؛ ما التشخيص الذي يجب التفكير فيه؟",
+      "options_en": [
+        "Asymptomatic gallstones",
+        "Gall bladder torsion",
+        "Acute cholecystitis",
+        "Double gall bladder"
+      ],
+      "options_ar": [
+        "حصى مرارة دون أعراض",
+        "التواء المرارة",
+        "التهاب المرارة الحاد",
+        "مرارة مزدوجة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old man has epigastric pain and fat intolerance. Which investigation shows both gallstones and biliary dilatation?",
+      "ar": "رجل عمره 50 سنة لديه ألم شرسوفي وعدم تحمّل الدهون. أي فحص يُظهر حصى المرارة وتوسّع القنوات الصفراوية معاً؟",
+      "options_en": [
+        "Plain X-ray",
+        "MRCP",
+        "ERCP",
+        "Ultrasound scan"
+      ],
+      "options_ar": [
+        "أشعة سينية بسيطة",
+        "الفحص MRCP",
+        "الفحص ERCP",
+        "فحص الموجات فوق الصوتية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "About 95% of bile salts are reabsorbed at which site during enterohepatic circulation?",
+      "ar": "يُعاد امتصاص نحو 95% من أملاح العصارة الصفراوية في أي مكان خلال الدورة المعوية الكبدية؟",
+      "options_en": [
+        "Common hepatic duct",
+        "Gall bladder fundus",
+        "Cystic duct",
+        "Terminal ileum"
+      ],
+      "options_ar": [
+        "القناة الكبدية المشتركة",
+        "قاع المرارة",
+        "القناة المرارية",
+        "اللفائفي الانتهائي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A pear-shaped structure under the liver, between its right and left lobes, holds 25–30 mL. Which structure is this?",
+      "ar": "بنية كمثرية الشكل تحت الكبد، بين فصّيه الأيمن والأيسر، وسعتها 25–30 مل. ما هذه البنية؟",
+      "options_en": [
+        "Gall bladder",
+        "Common bile duct",
+        "Duodenum",
+        "Cystic duct"
+      ],
+      "options_ar": [
+        "المرارة",
+        "القناة الصفراوية المشتركة",
+        "الاثنا عشري",
+        "القناة المرارية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient with a long gall bladder mesentery presents with pain and an acute abdomen. Which rare condition requires cholecystectomy?",
+      "ar": "مريض لديه مساريق مرارة طويل، جاء بألم وبطن حاد. أي حالة نادرة تحتاج إلى استئصال المرارة؟",
+      "options_en": [
+        "Double gall bladder",
+        "Asymptomatic gallstones",
+        "Gall bladder torsion",
+        "Extrahepatic biliary atresia"
+      ],
+      "options_ar": [
+        "مرارة مزدوجة",
+        "حصى مرارة دون أعراض",
+        "التواء المرارة",
+        "رتق القنوات الصفراوية خارج الكبد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old man has epigastric pain radiating to the back, repeated vomiting, tachycardia, and hypotension. What is the most likely diagnosis?",
+      "ar": "رجل عمره 45 سنة لديه ألم في أعلى البطن (epigastric) يمتد إلى الظهر، وقيء متكرر، وتسرّع قلب، وانخفاض ضغط الدم. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Pancreatic carcinoma",
+        "Chronic pancreatitis",
+        "Biliary calculi",
+        "Acute pancreatitis"
+      ],
+      "options_ar": [
+        "سرطان البنكرياس",
+        "التهاب البنكرياس المزمن",
+        "حصيات صفراوية",
+        "التهاب البنكرياس الحاد"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which pair comprises the two major causes of acute pancreatitis?",
+      "ar": "أي زوج يمثّل السببين الرئيسيين لالتهاب البنكرياس الحاد؟",
+      "options_en": [
+        "Biliary calculi and alcohol abuse",
+        "Pancreatic duct obstruction and weight loss",
+        "Alcohol abuse and pancreatic duct obstruction",
+        "Biliary calculi and pancreatic duct obstruction"
+      ],
+      "options_ar": [
+        "حصيات صفراوية وإساءة استعمال الكحول",
+        "انسداد قناة البنكرياس وفقدان الوزن",
+        "إساءة استعمال الكحول وانسداد قناة البنكرياس",
+        "حصيات صفراوية وانسداد قناة البنكرياس"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old woman with acute pancreatitis has pain radiating to the chest and tachypnoea. Which condition can this presentation simulate?",
+      "ar": "امرأة عمرها 60 سنة مصابة بالتهاب البنكرياس الحاد ولديها ألم يمتد إلى الصدر وتسرّع تنفس. أي حالة يمكن أن تحاكيها هذه الصورة؟",
+      "options_en": [
+        "Chronic pancreatitis",
+        "Myocardial infarction",
+        "Pancreatic carcinoma",
+        "Biliary calculi"
+      ],
+      "options_ar": [
+        "التهاب البنكرياس المزمن",
+        "احتشاء عضلة القلب",
+        "سرطان البنكرياس",
+        "حصيات صفراوية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 38-year-old woman with acute pancreatitis has nausea and repeated vomiting. Which conservative plan is most appropriate?",
+      "ar": "امرأة عمرها 38 سنة مصابة بالتهاب البنكرياس الحاد ولديها غثيان وقيء متكرر. ما الخطة المحافظة الأنسب؟",
+      "options_en": [
+        "Frequent observations, surgery, prolonged fasting",
+        "Analgesics, antiemetics, pancreatic resection",
+        "IV fluid, brief fasting, nasogastric tube",
+        "IV fluid, pancreatic resection, palliation"
+      ],
+      "options_ar": [
+        "مراقبة متكررة وجراحة وصيام طويل",
+        "مسكّنات ومضادات قيء واستئصال البنكرياس",
+        "سوائل وريدية وصيام قصير وأنبوب أنفي معدي",
+        "سوائل وريدية واستئصال البنكرياس ورعاية تلطيفية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old man with alcohol-related chronic pancreatitis has severe subcostal pain and weight loss. How are most such patients managed?",
+      "ar": "رجل عمره 55 سنة لديه التهاب بنكرياس مزمن مرتبط بالكحول وألم شديد تحت الأضلاع وفقدان وزن. كيف يُعالج معظم هؤلاء المرضى؟",
+      "options_en": [
+        "By surgery and palliation",
+        "With a nasogastric tube",
+        "With medical measures",
+        "By pancreatic resection"
+      ],
+      "options_ar": [
+        "بالجراحة والرعاية التلطيفية",
+        "بأنبوب أنفي معدي",
+        "بتدابير طبية",
+        "باستئصال البنكرياس"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 68-year-old woman has painless jaundice, pruritus, dark urine, pale stools, anorexia, and weight loss. What is the most likely diagnosis?",
+      "ar": "امرأة عمرها 68 سنة لديها يرقان غير مؤلم وحكّة وبول داكن وبراز شاحب وفقدان شهية ووزن. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Pancreatic carcinoma",
+        "Biliary calculi",
+        "Acute pancreatitis",
+        "Chronic pancreatitis"
+      ],
+      "options_ar": [
+        "سرطان البنكرياس",
+        "حصيات صفراوية",
+        "التهاب البنكرياس الحاد",
+        "التهاب البنكرياس المزمن"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why are more than 85% of pancreatic carcinoma patients unsuitable for resection?",
+      "ar": "لماذا لا يناسب الاستئصال أكثر من 85% من مرضى سرطان البنكرياس؟",
+      "options_en": [
+        "Disease is too advanced",
+        "Vomiting is repeated",
+        "Pain is too severe",
+        "Jaundice is painless"
+      ],
+      "options_ar": [
+        "المرض متقدّم جداً",
+        "القيء متكرر",
+        "الألم شديد جداً",
+        "اليرقان غير مؤلم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A man with acute cholecystitis receives conservative treatment. Why is cefuroxime an appropriate antibiotic choice?",
+      "ar": "رجل مصاب بالتهاب المرارة الحاد ويتلقى علاجاً تحفظياً. لماذا يُعدّ السيفوروكسيم (cefuroxime) مناسباً؟",
+      "options_en": [
+        "Blocks pancreatic enzyme release",
+        "Effective only against Gram-positive anaerobes",
+        "Effective against Gram-negative aerobes",
+        "Neutralizes alkaline pancreatic fluid"
+      ],
+      "options_ar": [
+        "يوقف إفراز إنزيمات البنكرياس",
+        "فعّال فقط ضد اللاهوائية إيجابية الغرام",
+        "فعّال ضد الجراثيم الهوائية سلبية الغرام",
+        "يعادل سائل البنكرياس القلوي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A critically ill woman recovering from major burns develops acalculous cholecystitis. Why is mortality high in this condition?",
+      "ar": "امرأة في حالة حرجة تتعافى من حروق كبيرة وأصيبت بالتهاب المرارة اللاحصوي (acalculous cholecystitis). لماذا تكون الوفيات عالية في هذه الحالة؟",
+      "options_en": [
+        "Treatment requires oral pancreatic enzymes",
+        "Inflammation causes pancreatic necrosis",
+        "Diagnosis is often missed",
+        "Oral fluids restart too early"
+      ],
+      "options_ar": [
+        "يتطلب العلاج إنزيمات بنكرياس فموية",
+        "يسبب الالتهاب نخر البنكرياس",
+        "غالباً ما يُفوَّت التشخيص",
+        "تُستأنف السوائل الفموية مبكراً جداً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man has abdominal pain, anorexia, weight loss, pruritus, and jaundice. Which diagnosis is most likely?",
+      "ar": "رجل عمره 60 سنة لديه ألم في البطن وفقدان الشهية والوزن وحكة ويرقان. ما التشخيص الأكثر احتمالاً؟",
+      "options_en": [
+        "Acalculous cholecystitis",
+        "Acute pancreatitis",
+        "Bile duct cancer (cholangiocarcinoma)",
+        "Acute cholecystitis"
+      ],
+      "options_ar": [
+        "التهاب المرارة اللاحصوي",
+        "التهاب البنكرياس الحاد",
+        "سرطان القناة الصفراوية (cholangiocarcinoma)",
+        "التهاب المرارة الحاد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "After a meal, food stimulates the duodenal mucosa. Which hormone then causes pancreatic enzyme release?",
+      "ar": "بعد وجبة، يحفّز الطعام مخاطية الاثني عشر. أي هرمون يسبب بعد ذلك إفراز إنزيمات البنكرياس؟",
+      "options_en": [
+        "Cholecystokinin from duodenal mucosa",
+        "Glucagon from A cells",
+        "Insulin from B cells",
+        "Somatostatin from D cells"
+      ],
+      "options_ar": [
+        "الكوليسيستوكينين (CCK) من مخاطية الاثني عشر",
+        "الغلوكاغون (glucagon) من خلايا A",
+        "الإنسولين (insulin) من خلايا B",
+        "السوماتوستاتين (somatostatin) من خلايا D"
+      ],
+      "answer": 0
+    }
+  ]
+}

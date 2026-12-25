@@ -1,0 +1,515 @@
+{
+  "id": "theory-mcq-3",
+  "questions": [
+    {
+      "en": "A 4-year-old child breathes spontaneously through a Mapleson E system. Which problem is expected at this age?",
+      "ar": "طفل عمره 4 سنوات يتنفس تلقائياً عبر نظام مابلسون E. ما المشكلة المتوقعة في هذا العمر؟",
+      "options_en": [
+        "Large dead space volume",
+        "High functional residual capacity",
+        "Low functional residual capacity",
+        "High resistance to breathing"
+      ],
+      "options_ar": [
+        "حجم كبير للحيّز الميّت",
+        "سعة وظيفية متبقية مرتفعة",
+        "سعة وظيفية متبقية منخفضة",
+        "مقاومة مرتفعة للتنفس"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 30-kg child uses the pediatric reservoir-tube system intended up to 25 kg. What will happen?",
+      "ar": "طفل وزنه 30 كغم يستعمل نظام أنبوب الخزّان للأطفال المخصص حتى 25 كغم. ماذا سيحدث؟",
+      "options_en": [
+        "Rebreathes only expired gas",
+        "Inspires room air",
+        "Receives excess fresh gas",
+        "Develops high breathing resistance"
+      ],
+      "options_ar": [
+        "يعيد تنفس الغاز الزفيري فقط",
+        "يستنشق هواء الغرفة",
+        "يتلقى غازاً طازجاً زائداً",
+        "تحدث لديه مقاومة تنفس مرتفعة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "To prevent room-air inspiration and rebreathing in the pediatric system, which combination is required?",
+      "ar": "لمنع تنفس هواء الغرفة وإعادة التنفس في نظام الأطفال، ما التركيبة المطلوبة؟",
+      "options_en": [
+        "Limb > VT; FGF half MV",
+        "Limb > VT; FGF 2–3× MV",
+        "Limb < VT; FGF 2–3× MV",
+        "Limb < VT; FGF equals MV"
+      ],
+      "options_ar": [
+        "الذراع > VT؛ FGF نصف MV",
+        "الذراع > VT؛ FGF ‏2–3× MV",
+        "الذراع < VT؛ FGF ‏2–3× MV",
+        "الذراع < VT؛ FGF يساوي MV"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During Jackson-Rees ventilation in a child, a 0.5-L open-ended bag is attached. What is its main role?",
+      "ar": "أثناء التهوية بنظام جاكسون-ريس لطفل، يُربط كيس مفتوح الطرف سعته 0.5 لتر. ما دوره الرئيسي؟",
+      "options_en": [
+        "Increases dead space greatly",
+        "Visual monitor of breathing",
+        "Stores expired gas only",
+        "Replaces fresh gas flow"
+      ],
+      "options_ar": [
+        "يزيد الحيّز الميّت كثيراً",
+        "مراقب بصري للتنفس",
+        "يخزّن الغاز الزفيري فقط",
+        "يحل محل تدفّق الغاز الطازج"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A child on Mapleson F changes from spontaneous to controlled ventilation. What fresh gas flow remains required?",
+      "ar": "طفل على نظام مابلسون F ينتقل من التهوية التلقائية إلى التهوية المُتحكَّم بها. ما تدفّق الغاز الطازج المطلوب؟",
+      "options_en": [
+        "2–2½ times minute ventilation",
+        "2–3 times minute ventilation",
+        "Half the minute ventilation",
+        "Equal to minute ventilation"
+      ],
+      "options_ar": [
+        "2–2½ أضعاف التهوية الدقيقة",
+        "2–3 أضعاف التهوية الدقيقة",
+        "نصف التهوية الدقيقة",
+        "مساوٍ للتهوية الدقيقة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "An adult breathes spontaneously through a Magill attachment. What fresh gas flow is required?",
+      "ar": "بالغ يتنفس تلقائياً عبر وصلة ماجيل. ما تدفّق الغاز الطازج المطلوب؟",
+      "options_en": [
+        "2 times minute ventilation",
+        "2–3 times minute ventilation",
+        "Half the minute ventilation",
+        "Equal minute ventilation, ~80 mL/kg/min"
+      ],
+      "options_ar": [
+        "ضعفا التهوية الدقيقة",
+        "2–3 أضعاف التهوية الدقيقة",
+        "نصف التهوية الدقيقة",
+        "مساوٍ للتهوية الدقيقة، نحو 80 مل/كغم/دقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "An adult needs controlled ventilation, but only a Magill attachment is available. Why is it a poor choice?",
+      "ar": "بالغ يحتاج إلى التهوية المُتحكَّم بها، لكن لا تتوفر إلا وصلة ماجيل. لماذا هي خيار ضعيف؟",
+      "options_en": [
+        "Dead space is greatly increased",
+        "Required flow very high, unpredictable",
+        "Required flow equals minute ventilation",
+        "Bag provides visual monitoring"
+      ],
+      "options_ar": [
+        "يزداد الحيّز الميّت كثيراً",
+        "التدفّق المطلوب عالٍ جداً ويصعب التنبؤ به",
+        "التدفّق المطلوب يساوي التهوية الدقيقة",
+        "يوفّر الكيس مراقبة بصرية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient receives controlled ventilation through Waters' to-and-fro system. What fresh gas flow is required?",
+      "ar": "مريض يتلقى التهوية المُتحكَّم بها عبر نظام ووترز ذهاباً وإياباً. ما تدفّق الغاز الطازج المطلوب؟",
+      "options_en": [
+        "Half the minute ventilation",
+        "Equal to minute ventilation",
+        "2–2½ times minute ventilation",
+        "2 times minute ventilation"
+      ],
+      "options_ar": [
+        "نصف التهوية الدقيقة",
+        "مساوٍ للتهوية الدقيقة",
+        "2–2½ أضعاف التهوية الدقيقة",
+        "ضعفا التهوية الدقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 40-year-old man breathes spontaneously through Mapleson B, and rebreathing persists. What fresh gas flow is needed to reduce rebreathing?",
+      "ar": "رجل عمره 40 سنة يتنفس تلقائياً عبر مابلسون B، وتستمر إعادة التنفس. ما تدفّق الغاز الطازج اللازم لتقليل إعادة التنفس؟",
+      "options_en": [
+        "Equal to minute ventilation",
+        "Half minute ventilation",
+        "Below minute ventilation only",
+        "2–3 times minute ventilation"
+      ],
+      "options_ar": [
+        "مساوٍ للتهوية الدقيقة",
+        "نصف التهوية الدقيقة",
+        "أقل من التهوية الدقيقة فقط",
+        "2–3 أضعاف التهوية الدقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman receives controlled ventilation through Mapleson C, yet rebreathing remains marked. Why is this system inefficient here?",
+      "ar": "امرأة عمرها 30 سنة تتلقى تهوية مُتحكَّماً بها عبر مابلسون C، لكن إعادة التنفس تبقى كبيرة. لماذا يكون النظام غير فعّال هنا؟",
+      "options_en": [
+        "Fresh gas bypasses reservoir bag",
+        "Expiratory valve removes all alveolar gas",
+        "Dead-space gas contains much carbon dioxide",
+        "Much exhaled gas is rebreathed"
+      ],
+      "options_ar": [
+        "يتجاوز الغاز الطازج كيس الخزّان",
+        "يزيل صمام الزفير كل الغاز السنخي",
+        "يحوي غاز الحيّز الميّت CO₂ كثيراً",
+        "يُعاد تنفس غاز زفيري كثير"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 25-year-old man breathes spontaneously through Mapleson D with fresh gas flow below minute ventilation. Why does hypercapnia risk increase?",
+      "ar": "رجل عمره 25 سنة يتنفس تلقائياً عبر مابلسون D وتدفّق الغاز الطازج أقل من التهوية الدقيقة. لماذا يزداد خطر فرط ثاني أكسيد الكربون في الدم؟",
+      "options_en": [
+        "Dead-space gas contains carbon dioxide",
+        "Alveolar gas escapes expiratory valve",
+        "Alveolar gas rebreathed from reservoir bag",
+        "Fresh gas flow equals minute ventilation"
+      ],
+      "options_ar": [
+        "يحوي غاز الحيّز الميّت CO₂",
+        "يخرج الغاز السنخي عبر صمام الزفير",
+        "يُعاد تنفس الغاز السنخي من كيس الخزّان",
+        "يساوي تدفّق الغاز الطازج التهوية الدقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old woman receives controlled ventilation through Mapleson D, with fresh gas flow equal to minute ventilation. Why can exhaled dead-space gas be reused?",
+      "ar": "امرأة عمرها 50 سنة تتلقى تهوية مُتحكَّماً بها عبر مابلسون D، وتدفّق الغاز الطازج يساوي التهوية الدقيقة. لماذا يمكن إعادة استعمال غاز الحيّز الميّت الزفيري؟",
+      "options_en": [
+        "It warms fresh gas flow",
+        "It contains alveolar carbon dioxide",
+        "It fills expiratory valve first",
+        "It contains no carbon dioxide"
+      ],
+      "options_ar": [
+        "يدفّئ تدفّق الغاز الطازج",
+        "يحوي ثاني أكسيد الكربون السنخي",
+        "يملأ صمام الزفير أولاً",
+        "لا يحوي ثاني أكسيد الكربون"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "During controlled ventilation with Mapleson D, why does alveolar gas escape through the expiratory valve?",
+      "ar": "أثناء التهوية المُتحكَّم بها بمابلسون D، لماذا يخرج الغاز السنخي عبر صمام الزفير؟",
+      "options_en": [
+        "Reservoir bag already full with fresh gas",
+        "Reservoir bag empty during exhalation",
+        "Dead-space gas blocks fresh gas",
+        "Fresh gas flow exceeds minute ventilation"
+      ],
+      "options_ar": [
+        "كيس الخزّان ممتلئ أصلاً بالغاز الطازج",
+        "كيس الخزّان فارغ أثناء الزفير",
+        "يمنع غاز الحيّز الميّت الغاز الطازج",
+        "يتجاوز تدفّق الغاز الطازج التهوية الدقيقة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why is the inner tube of the Bain circuit used for fresh gas flow?",
+      "ar": "لماذا يُستعمل الأنبوب الداخلي في دائرة باين لتدفّق الغاز الطازج؟",
+      "options_en": [
+        "To bypass expiratory valve",
+        "To decrease resistance",
+        "To increase dead space",
+        "To increase rebreathing"
+      ],
+      "options_ar": [
+        "لتجاوز صمام الزفير",
+        "لتقليل المقاومة",
+        "لزيادة الحيّز الميّت",
+        "لزيادة إعادة التنفس"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old man receives anesthesia for MRI using a 540 cm Bain circuit. Why is this long circuit needed?",
+      "ar": "رجل عمره 60 سنة يتلقى تخديراً للتصوير بالرنين المغناطيسي (MRI) بدائرة باين طولها 540 سم. لماذا يلزم هذا الطول؟",
+      "options_en": [
+        "Machine stays outside magnetic field",
+        "Fresh gas flow decreases resistance",
+        "Patient breathes spontaneously more easily",
+        "Rebreathing increases during controlled ventilation"
+      ],
+      "options_ar": [
+        "يبقى الجهاز خارج المجال المغناطيسي",
+        "يقلل تدفّق الغاز الطازج المقاومة",
+        "يتنفس المريض تلقائياً بسهولة أكبر",
+        "تزداد إعادة التنفس أثناء التهوية المُتحكَّم بها"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "How does the Bain coaxial design affect fresh gas reaching the patient?",
+      "ar": "كيف يؤثر تصميم باين المحوري في الغاز الطازج الواصل للمريض؟",
+      "options_en": [
+        "Cools and dries it",
+        "Removes its carbon dioxide",
+        "Warms and humidifies it",
+        "Increases rebreathing of it"
+      ],
+      "options_ar": [
+        "يبرّده ويجفّفه",
+        "يزيل ثاني أكسيد الكربون منه",
+        "يدفّئه ويرطّبه",
+        "يزيد إعادة تنفسه"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old man is maintained on a circle system. Soda lime changes from white to violet and inspired CO₂ rises. What does this indicate?",
+      "ar": "رجل عمره 55 سنة تحت التخدير بنظام الدائرة (circle system). تغيّر الجير الصودي من الأبيض إلى البنفسجي وارتفع ثاني أكسيد الكربون المستنشق. ما معنى هذا؟",
+      "options_en": [
+        "Excess silica hardening the granules",
+        "Fresh soda lime, pH 13.5",
+        "Powder formation during transport only",
+        "Exhausted soda lime, pH below 10"
+      ],
+      "options_ar": [
+        "زيادة السيليكا لتقوية الحبيبات",
+        "جير صودي جديد، pH يساوي 13.5",
+        "تكوّن المسحوق أثناء النقل فقط",
+        "جير صودي منتهٍ، pH أقل من 10"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old woman needs a long operation using a circle system. Which CO₂ absorbent gives the greatest absorption capacity per 100 g?",
+      "ar": "امرأة عمرها 70 سنة تحتاج عملية طويلة بنظام الدائرة (circle system). أي مادة ماصة لثاني أكسيد الكربون تعطي أكبر سعة امتصاص لكل 100 غم؟",
+      "options_en": [
+        "Amsorb: 6–12 L/100 g",
+        "Soda lime: 14–24 L/100 g",
+        "Amsorb: 14–24 L/100 g",
+        "Baralyme: 9–18 L/100 g"
+      ],
+      "options_ar": [
+        "الأمزورب: 6–12 لتر/100 غم",
+        "الجير الصودي: 14–24 لتر/100 غم",
+        "الأمزورب: 14–24 لتر/100 غم",
+        "البارالايم: 9–18 لتر/100 غم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "All of the following are in soda lime EXCEPT:",
+      "ar": "كل ما يلي موجود في الجير الصودي ما عدا:",
+      "options_en": [
+        "Ca(OH)₂ 94%",
+        "Ba(OH)₂ 20%",
+        "NaOH 5%",
+        "Silica 0.2%"
+      ],
+      "options_ar": [
+        "هيدروكسيد الكالسيوم 94%",
+        "هيدروكسيد الباريوم 20%",
+        "هيدروكسيد الصوديوم 5%",
+        "السيليكا 0.2%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old man breathes through a circle system with high resistance after granule transport damage. Which additive reduces powder formation by hardening absorbent?",
+      "ar": "رجل عمره 40 سنة يتنفس بنظام الدائرة مع مقاومة عالية بعد تضرر الحبيبات أثناء النقل. أي مادة مضافة تقلل تكوّن المسحوق بتقوية المادة الماصة؟",
+      "options_en": [
+        "Ethyl violet dye",
+        "Sodium hydroxide 5%",
+        "Silica 0.2%",
+        "Titan yellow dye"
+      ],
+      "options_ar": [
+        "صبغة البنفسج الإيثيلي",
+        "هيدروكسيد الصوديوم 5%",
+        "السيليكا 0.2%",
+        "صبغة الأصفر التيتاني"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 40-year-old woman breathes spontaneously through a Bain circuit during maintenance. Which fresh gas flow prevents partial rebreathing?",
+      "ar": "امرأة عمرها 40 سنة تتنفس تلقائياً عبر دائرة باين أثناء استمرار التخدير. ما تدفّق الغاز الطازج اللازم لمنع إعادة التنفس الجزئية؟",
+      "options_en": [
+        "500 mL/kg/min",
+        "70 mL/kg/min",
+        "30 mL/kg/min",
+        "200 mL/kg/min"
+      ],
+      "options_ar": [
+        "500 مل/كغم/دقيقة",
+        "70 مل/كغم/دقيقة",
+        "30 مل/كغم/دقيقة",
+        "200 مل/كغم/دقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man receives controlled ventilation through a Bain circuit. Which fresh gas flow prevents partial rebreathing?",
+      "ar": "رجل عمره 60 سنة يتلقى التهوية المُتحكَّم بها عبر دائرة باين. ما تدفّق الغاز الطازج اللازم لمنع إعادة التنفس الجزئية؟",
+      "options_en": [
+        "70 mL/kg/min",
+        "500 mL/kg/min",
+        "30 mL/kg/min",
+        "200 mL/kg/min"
+      ],
+      "options_ar": [
+        "70 مل/كغم/دقيقة",
+        "500 مل/كغم/دقيقة",
+        "30 مل/كغم/دقيقة",
+        "200 مل/كغم/دقيقة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 35-year-old man is maintained on a Bain circuit; its inner tube disconnects. What happens?",
+      "ar": "رجل عمره 35 سنة يستمر تخديره بدائرة باين وينفصل الأنبوب الداخلي. ماذا يحدث؟",
+      "options_en": [
+        "Effective scavenging of waste gas",
+        "Increased dead space and rebreathing",
+        "Smaller dead space, more rebreathing",
+        "Obstructed fresh gas flow"
+      ],
+      "options_ar": [
+        "جمع الغازات الزائدة والتخلّص منها بفعالية",
+        "ازدياد الحيّز الميّت وإعادة التنفس",
+        "الحيّز الميّت أصغر وإعادة التنفس أكثر",
+        "انسداد تدفّق الغاز الطازج"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Before induction, a Bain inner tube is kinked and fresh gas delivery is obstructed. Which colour arrangement helps detect this?",
+      "ar": "قبل بدء التخدير، ينثني الأنبوب الداخلي لدائرة باين وينسدّ وصول الغاز الطازج. ما ترتيب الألوان الذي يساعد على كشفه؟",
+      "options_en": [
+        "Blue/green inner, transparent outer",
+        "Transparent inner, blue/green outer",
+        "Transparent inner and outer tubes",
+        "Blue inner, green outer"
+      ],
+      "options_ar": [
+        "الداخلي أزرق/أخضر والخارجي شفاف",
+        "الداخلي شفاف والخارجي أزرق/أخضر",
+        "الأنبوبان الداخلي والخارجي شفافان",
+        "الداخلي أزرق والخارجي أخضر"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why is a high fresh gas flow in a Bain circuit disadvantageous?",
+      "ar": "لماذا يُعدّ تدفّق الغاز الطازج العالي في دائرة باين عيباً؟",
+      "options_en": [
+        "Prevents inner tube kinking",
+        "Wastes vapour, uneconomical, causes pollution",
+        "Reduces dead space and rebreathing",
+        "Allows effective scavenging"
+      ],
+      "options_ar": [
+        "يمنع انثناء الأنبوب الداخلي",
+        "يهدر البخار وغير اقتصادي ويسبب التلوث",
+        "يقلل الحيّز الميّت وإعادة التنفس",
+        "يتيح جمع الغازات الزائدة والتخلّص منها بفعالية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 28-year-old woman's mask connects to the second port of Mapleson E. What best reduces dead space?",
+      "ar": "يتصل قناع امرأة عمرها 28 سنة بالفتحة الثانية في مابلسون E. ما أفضل ما يقلل الحيّز الميّت؟",
+      "options_en": [
+        "Connect mask to reservoir tubing",
+        "Shorten patient connection as much as possible",
+        "Lengthen patient connection as much as possible",
+        "Add double-ended bag to connection"
+      ],
+      "options_ar": [
+        "وصل القناع بأنبوب الخزّان",
+        "تقصير وصلة المريض قدر الإمكان",
+        "إطالة وصلة المريض قدر الإمكان",
+        "إضافة كيس مفتوح الطرفين للوصلة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "The third Mapleson E port leads to reservoir tubing. What did Jackson-Rees add there, making it Mapleson F?",
+      "ar": "تؤدي الفتحة الثالثة في مابلسون E إلى أنبوب الخزّان. ماذا أضاف جاكسون-ريس هناك فصار مابلسون F؟",
+      "options_en": [
+        "Transparent outer tube",
+        "Double-ended bag at reservoir-tubing end",
+        "500 mL closed-ended reservoir bag",
+        "APL valve before closed-ended bag"
+      ],
+      "options_ar": [
+        "أنبوب خارجي شفاف",
+        "كيس مفتوح الطرفين بنهاية أنبوب الخزّان",
+        "كيس الخزّان مغلق الطرف 500 مل",
+        "صمام APL قبل كيس مغلق الطرف"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old man uses modified Mapleson E with APL valve and 500 mL closed-ended reservoir bag, allowing effective scavenging. At what pressure does relief actuate?",
+      "ar": "رجل عمره 45 سنة يستخدم مابلسون E معدّلة فيها صمام APL وكيس الخزّان مغلق الطرف سعته 500 مل، وتتيح جمع الغازات الزائدة والتخلّص منها بفعالية. عند أي ضغط تعمل آلية التخفيف؟",
+      "options_en": [
+        "500 cm H₂O",
+        "200 cm H₂O",
+        "30 cm H₂O",
+        "70 cm H₂O"
+      ],
+      "options_ar": [
+        "500 سم ماء",
+        "200 سم ماء",
+        "30 سم ماء",
+        "70 سم ماء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman breathes spontaneously during maintenance with a Magill Mapleson A system. Which performance is expected?",
+      "ar": "امرأة عمرها 45 سنة تتنفس تلقائياً أثناء استمرار التخدير بنظام ماجيل مابلسون A (Magill). ما الأداء المتوقّع؟",
+      "options_en": [
+        "Inefficient for spontaneous ventilation",
+        "Inefficient for spontaneous and controlled ventilation",
+        "Sufficient for spontaneous ventilation",
+        "Efficient for controlled ventilation"
+      ],
+      "options_ar": [
+        "غير فعّال للتهوية التلقائية",
+        "غير فعّال للتهويتين التلقائية والمُتحكَّم بها",
+        "كافٍ للتهوية التلقائية",
+        "فعّال للتهوية المُتحكَّم بها"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 6-year-old, 20-kg child needs general anesthesia, and the team considers a Magill system. What is the best decision?",
+      "ar": "طفل عمره 6 سنوات ووزنه 20 كغم يحتاج تخديراً عاماً، ويفكّر الفريق بنظام ماجيل. ما القرار الأفضل؟",
+      "options_en": [
+        "Use with machine-end APL valve",
+        "Do not use Magill system",
+        "Use Magill system routinely",
+        "Use only for controlled ventilation"
+      ],
+      "options_ar": [
+        "استعمله مع صمام APL عند طرف الجهاز",
+        "لا تستعمل نظام ماجيل",
+        "استعمل نظام ماجيل بشكل روتيني",
+        "استعمله للتهوية المُتحكَّم بها فقط"
+      ],
+      "answer": 1
+    }
+  ]
+}

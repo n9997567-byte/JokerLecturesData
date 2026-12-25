@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-3",
+  "questions": [
+    {
+      "en": "What defines dynamic intestinal obstruction?",
+      "ar": "ما الذي يُعرِّف الانسداد الديناميكي (Dynamic) للأمعاء؟",
+      "options_en": [
+        "Peristalsis absent with no mechanical obstruction",
+        "Peristalsis normal with a mechanical obstruction",
+        "Peristalsis working against a mechanical obstruction",
+        "Peristalsis inadequate with no mechanical obstruction"
+      ],
+      "options_ar": [
+        "التمعّج (peristalsis) غائب ولا يوجد انسداد ميكانيكي",
+        "التمعّج (peristalsis) طبيعي مع وجود انسداد ميكانيكي",
+        "التمعّج (peristalsis) يعمل ضد انسداد ميكانيكي",
+        "التمعّج (peristalsis) غير كافٍ ولا يوجد انسداد ميكانيكي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with paralytic ileus has absent peristalsis and no mechanical obstruction. Which type of intestinal obstruction is this?",
+      "ar": "مريض مصاب بالعلوص الشللي (paralytic ileus) لديه غياب التمعّج (peristalsis) ولا يوجد انسداد ميكانيكي. ما نوع انسداد الأمعاء هذا؟",
+      "options_en": [
+        "Extramural obstruction",
+        "Dynamic obstruction",
+        "Intraluminal obstruction",
+        "Adynamic obstruction"
+      ],
+      "options_ar": [
+        "الانسداد خارج الجدار (Extramural)",
+        "الانسداد الديناميكي (Dynamic)",
+        "الانسداد داخل اللمعة (Intraluminal)",
+        "الانسداد اللاحركي (Adynamic)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which of the following is NOT an intramural cause of dynamic intestinal obstruction?",
+      "ar": "أيٌّ مما يلي ليس سببًا داخل الجدار (Intramural) للانسداد الديناميكي (Dynamic) للأمعاء؟",
+      "options_en": [
+        "Intussusception",
+        "Malignancy",
+        "Stricture",
+        "Gallstone"
+      ],
+      "options_ar": [
+        "الانغلاف (Intussusception)",
+        "الخباثة (Malignancy)",
+        "التضيّق (Stricture)",
+        "حصاة مرارية (Gallstone)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In dynamic intestinal obstruction, if the obstruction is not relieved, the proximal bowel ultimately shows:",
+      "ar": "في الانسداد الديناميكي (Dynamic) للأمعاء، إذا لم يُرفع الانسداد، فإن الأمعاء القريبة تُظهر في النهاية:",
+      "options_en": [
+        "Normal peristalsis and absorption until it collapses",
+        "Continued dilatation with increased peristaltic strength",
+        "Reduced peristaltic strength, flaccidity and paralysis",
+        "Increased peristalsis to overcome the obstruction"
+      ],
+      "options_ar": [
+        "تمعّج (peristalsis) وامتصاص طبيعيان حتى ينخمص",
+        "استمرار التمدّد مع زيادة قوة التمعّج (peristalsis)",
+        "انخفاض قوة التمعّج (peristalsis) مع الارتخاء والشلل",
+        "زيادة التمعّج (peristalsis) للتغلّب على الانسداد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with a mechanical intestinal obstruction has markedly increased proximal peristalsis. What is this increased peristalsis attempting to do?",
+      "ar": "مريض لديه انسداد معوي ميكانيكي (mechanical) مع زيادة ملحوظة في التمعّج (peristalsis) القريب. ما الذي يحاول هذا التمعّج المتزايد تحقيقه؟",
+      "options_en": [
+        "Empty the distal bowel",
+        "Stop absorption below the obstruction",
+        "Overcome the obstruction",
+        "Reduce proximal dilatation"
+      ],
+      "options_ar": [
+        "إفراغ الأمعاء البعيدة (distal)",
+        "إيقاف الامتصاص أسفل الانسداد",
+        "التغلّب على الانسداد",
+        "تقليل تمدّد الأمعاء القريبة (proximal)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "In dynamic intestinal obstruction, the bowel below the obstruction shows normal peristalsis and absorption until it becomes empty and then it ______.",
+      "ar": "في الانسداد المعوي الديناميكي (Dynamic)، تُظهر الأمعاء الواقعة أسفل الانسداد تمعّجاً (peristalsis) وامتصاصاً طبيعيين حتى تفرغ ثم ______.",
+      "options_en": [
+        "becomes obstructed",
+        "increases peristalsis",
+        "collapses",
+        "dilates"
+      ],
+      "options_ar": [
+        "تنسدّ",
+        "يزداد تمعّجها (peristalsis)",
+        "تنخمص",
+        "تتمدد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A hernia compresses the bowel from outside and peristalsis works against the block. Which type of obstruction is this?",
+      "ar": "فتق (hernia) يضغط الأمعاء من الخارج ويعمل التمعّج (peristalsis) ضد الانسداد. ما نوع هذا الانسداد؟",
+      "options_en": [
+        "Adynamic",
+        "Dynamic, extramural",
+        "Dynamic, intraluminal",
+        "Dynamic, intramural"
+      ],
+      "options_ar": [
+        "لاحركي (Adynamic)",
+        "ديناميكي (Dynamic)، خارج الجدار (extramural)",
+        "ديناميكي (Dynamic)، داخل اللمعة (intraluminal)",
+        "ديناميكي (Dynamic)، داخل الجدار (intramural)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "All of the following are features of dynamic intestinal obstruction EXCEPT:",
+      "ar": "كل ما يلي من سمات الانسداد المعوي الديناميكي (Dynamic) ما عدا:",
+      "options_en": [
+        "It may occur in acute or chronic form",
+        "Peristalsis works against a mechanical obstruction",
+        "Proximal bowel dilates",
+        "No mechanical obstruction is present"
+      ],
+      "options_ar": [
+        "قد يظهر بصورة حادة (acute) أو مزمنة (chronic)",
+        "التمعّج (peristalsis) يعمل ضد انسداد ميكانيكي (mechanical)",
+        "تمدّد الأمعاء القريبة (proximal)",
+        "لا يوجد انسداد ميكانيكي (mechanical)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient has a bezoar inside the bowel lumen. Peristalsis is working against a mechanical obstruction. How is this obstruction classified?",
+      "ar": "مريض لديه بازهرة (Bezoar) داخل لمعة الأمعاء، ويعمل التمعّج ضد انسداد ميكانيكي. كيف يُصنَّف هذا الانسداد؟",
+      "options_en": [
+        "Dynamic, extramural",
+        "Adynamic",
+        "Dynamic, intraluminal",
+        "Dynamic, intramural"
+      ],
+      "options_ar": [
+        "ديناميكي خارج الجدار (Dynamic, extramural)",
+        "لاحركي (Adynamic)",
+        "ديناميكي داخل اللمعة (Dynamic, intraluminal)",
+        "ديناميكي داخل الجدار (Dynamic, intramural)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Obstruction from bands/adhesions outside the bowel wall, with peristalsis working against a mechanical obstruction, is ______ obstruction.",
+      "ar": "الانسداد الناجم عن أربطة/التصاقات (Bands/adhesions) خارج جدار الأمعاء، مع عمل التمعّج ضد انسداد ميكانيكي، هو انسداد ______.",
+      "options_en": [
+        "Dynamic, intraluminal",
+        "Adynamic",
+        "Dynamic, extramural",
+        "Dynamic, intramural"
+      ],
+      "options_ar": [
+        "ديناميكي داخل اللمعة (Dynamic, intraluminal)",
+        "لاحركي (Adynamic)",
+        "ديناميكي خارج الجدار (Dynamic, extramural)",
+        "ديناميكي داخل الجدار (Dynamic, intramural)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Intestinal obstruction is classified into two main types. Which pair is correct?",
+      "ar": "يُصنَّف انسداد الأمعاء إلى نوعين رئيسيين. أيّ زوج مما يلي صحيح؟",
+      "options_en": [
+        "Intramural and extramural",
+        "Intraluminal and intramural",
+        "Acute and chronic",
+        "Dynamic and adynamic"
+      ],
+      "options_ar": [
+        "داخل الجدار وخارج الجدار (Intramural and extramural)",
+        "داخل اللمعة وداخل الجدار (Intraluminal and intramural)",
+        "حاد ومزمن (Acute and chronic)",
+        "ديناميكي ولاحركي (Dynamic and adynamic)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In dynamic intestinal obstruction, if the obstruction is not relieved, what happens to proximal peristalsis over time?",
+      "ar": "في انسداد الأمعاء الديناميكي (Dynamic)، إذا لم يُرفع الانسداد، فماذا يحدث للتمعّج في الجزء القريب مع مرور الوقت؟",
+      "options_en": [
+        "Increases first, then weakens to flaccidity and paralysis",
+        "Remains unchanged",
+        "Decreases immediately, with no initial increase",
+        "Increases continuously"
+      ],
+      "options_ar": [
+        "يزداد أولاً، ثم يضعف إلى الارتخاء والشلل",
+        "يبقى دون تغيّر",
+        "ينقص فوراً دون زيادة أولية",
+        "يستمر في الازدياد"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which pair of causes act at the same site in dynamic intestinal obstruction?",
+      "ar": "أيّ زوج من الأسباب يعمل في الموقع نفسه في انسداد الأمعاء الديناميكي (Dynamic)؟",
+      "options_en": [
+        "Gallstone and stricture",
+        "Foreign body and bezoar",
+        "Intussusception and hernia",
+        "Volvulus and bands/adhesions"
+      ],
+      "options_ar": [
+        "حصاة مرارية (Gallstone) وتضيّق (Stricture)",
+        "جسم غريب (Foreign body) وبازهر (Bezoar)",
+        "انغلاف (Intussusception) وفتق (Hernia)",
+        "انفتال (Volvulus) وأربطة/التصاقات (Bands/adhesions)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which statement correctly contrasts dynamic and adynamic intestinal obstruction?",
+      "ar": "أيّ عبارة تقارن صحيحاً بين انسداد الأمعاء الديناميكي (Dynamic) واللاحركي (Adynamic)؟",
+      "options_en": [
+        "Dynamic has absent peristalsis; adynamic has increased peristalsis",
+        "Dynamic acts against a mechanical obstruction; adynamic has no mechanical obstruction and inadequate peristalsis",
+        "Dynamic has no mechanical obstruction; adynamic acts against a mechanical obstruction",
+        "Both types have a mechanical obstruction"
+      ],
+      "options_ar": [
+        "الديناميكي (Dynamic) فيه غياب التمعّج؛ واللاحركي (Adynamic) فيه زيادة التمعّج",
+        "الديناميكي (Dynamic): التمعّج ضد انسداد ميكانيكي؛ واللاحركي (Adynamic): لا انسداد ميكانيكي والتمعّج غائب أو غير كافٍ",
+        "الديناميكي (Dynamic) دون انسداد ميكانيكي؛ واللاحركي (Adynamic) يعمل ضد انسداد ميكانيكي",
+        "كلا النوعين فيه انسداد ميكانيكي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Of 10 dynamic causes, 4 are intramural. Intramural causes are ___ of the dynamic causes.",
+      "ar": "من بين 10 أسباب ديناميكية، 4 أسباب داخل الجدار (intramural). الأسباب داخل الجدار تمثّل ___ من الأسباب الديناميكية.",
+      "options_en": [
+        "1/5",
+        "2/5",
+        "1/2",
+        "3/5"
+      ],
+      "options_ar": [
+        "1/5",
+        "2/5",
+        "1/2",
+        "3/5"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "One patient has a gallstone in the bowel lumen; another has a volvulus in the bowel wall. How many different sites are involved?",
+      "ar": "مريض لديه حصاة مرارية في لمعة الأمعاء، وآخر لديه انفتال في جدار الأمعاء. كم موقعاً مختلفاً تشمل هاتان الحالتان؟",
+      "options_en": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "options_ar": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Shortly after a mechanical obstruction develops, what happens to peristalsis in the bowel proximal to the obstruction?",
+      "ar": "بعد فترة قصيرة من حدوث انسداد ميكانيكي، ماذا يحدث للتمعّج (peristalsis) في الأمعاء القريبة من الانسداد؟",
+      "options_en": [
+        "Remains absent",
+        "Decreases",
+        "Stops immediately",
+        "Increases"
+      ],
+      "options_ar": [
+        "يبقى غائباً",
+        "يقلّ",
+        "يتوقف فوراً",
+        "يزداد"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient has no mechanical obstruction and bowel peristalsis is absent. Which type of obstruction is this?",
+      "ar": "مريض ليس لديه انسداد ميكانيكي، والتمعّج (peristalsis) في الأمعاء غائب. ما نوع هذا الانسداد؟",
+      "options_en": [
+        "Intramural obstruction",
+        "Intraluminal obstruction",
+        "Adynamic obstruction",
+        "Dynamic obstruction"
+      ],
+      "options_ar": [
+        "انسداد داخل الجدار (Intramural)",
+        "انسداد داخل اللمعة (Intraluminal)",
+        "انسداد لاحركي (Adynamic)",
+        "انسداد ديناميكي (Dynamic)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has a dynamic intestinal obstruction. What happens to the bowel distal to the obstruction?",
+      "ar": "يعاني مريض من انسداد معوي ديناميكي (dynamic intestinal obstruction). ماذا يحدث للأمعاء الواقعة بعد الانسداد (distal)؟",
+      "options_en": [
+        "Normal peristalsis and absorption, then collapse",
+        "Dilatation with increased peristalsis",
+        "Immediate flaccidity and paralysis",
+        "Absent peristalsis and absorption from the start"
+      ],
+      "options_ar": [
+        "تمعّج (peristalsis) وامتصاص طبيعيان، ثم انخماص",
+        "تمدّد مع زيادة التمعّج (peristalsis)",
+        "ارتخاء وشلل فوريان",
+        "غياب التمعّج والامتصاص منذ البداية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which cause acts inside the bowel lumen in dynamic intestinal obstruction?",
+      "ar": "أيّ سبب يعمل داخل لمعة الأمعاء (intraluminal) في الانسداد المعوي الديناميكي (dynamic intestinal obstruction)؟",
+      "options_en": [
+        "Hernia",
+        "Paralytic ileus",
+        "Stricture",
+        "Faecal impaction"
+      ],
+      "options_ar": [
+        "فتق (Hernia)",
+        "العلوص الشللي (Paralytic ileus)",
+        "تضيّق (Stricture)",
+        "انحشار برازي (Faecal impaction)"
+      ],
+      "answer": 3
+    }
+  ]
+}

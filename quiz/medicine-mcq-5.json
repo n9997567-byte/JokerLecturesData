@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-5",
+  "questions": [
+    {
+      "en": "A 68-year-old man with heart failure needs general anesthesia. Which induction approach best helps keep blood pressure stable?",
+      "ar": "رجل عمره 68 سنة لديه قصور القلب ويحتاج تخديراً عاماً. ما طريقة بدء التخدير الأفضل للحفاظ على استقرار ضغط الدم؟",
+      "options_en": [
+        "Rapid induction causing hypotension",
+        "Gentle induction with etomidate",
+        "Induction with extra fluids",
+        "Induction allowing marked tachycardia"
+      ],
+      "options_ar": [
+        "بدء سريع يسبب انخفاض الضغط",
+        "بدء لطيف بالإيتوميدات (Etomidate)",
+        "بدء مع سوائل زائدة",
+        "بدء يسمح بتسارع قلب واضح"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During maintenance, a woman with heart failure develops tachycardia. Why is this especially harmful to her heart?",
+      "ar": "أثناء استمرار التخدير، أصيبت امرأة لديها قصور القلب بتسارع القلب. لماذا يضرّ هذا قلبها بشكل خاص؟",
+      "options_en": [
+        "It improves weak heart pump",
+        "It reduces myocardial oxygen demand",
+        "It increases myocardial oxygen demand",
+        "It prevents pulmonary edema"
+      ],
+      "options_ar": [
+        "يحسّن مضخة القلب الضعيفة",
+        "يقلل حاجة عضلة القلب للأوكسيجين",
+        "يزيد حاجة عضلة القلب للأوكسيجين",
+        "يمنع الوذمة الرئوية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with left heart failure receives extra fluids and becomes breathless. What complication is most likely?",
+      "ar": "مريض لديه قصور القلب الأيسر تلقى سوائل زائدة وأصبح لديه ضيق نفس. ما المضاعفة الأكثر احتمالاً؟",
+      "options_en": [
+        "Body swelling",
+        "Hypotension",
+        "Tachycardia",
+        "Pulmonary edema"
+      ],
+      "options_ar": [
+        "تورم الجسم",
+        "انخفاض ضغط الدم",
+        "تسارع القلب",
+        "الوذمة الرئوية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Before surgery, which key number should be checked in a patient with heart failure?",
+      "ar": "قبل العملية، ما الرقم الأساسي الذي يجب فحصه عند مريض لديه قصور القلب؟",
+      "options_en": [
+        "Heart rate value",
+        "Blood pressure value",
+        "Ejection fraction (EF)",
+        "Fluid volume given"
+      ],
+      "options_ar": [
+        "قيمة سرعة القلب",
+        "قيمة ضغط الدم",
+        "الكسر القذفي (EF)",
+        "حجم السوائل المعطاة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with heart failure becomes hypotensive after a usual anesthetic dose. What best explains this sensitivity?",
+      "ar": "أصيب مريض لديه قصور القلب بانخفاض ضغط الدم بعد جرعة تخدير معتادة. ما أفضل تفسير لهذه الحساسية؟",
+      "options_en": [
+        "Tachycardia increasing oxygen demand",
+        "Fluid overload causing pulmonary edema",
+        "Increased sensitivity to anesthetic drugs",
+        "Reduced sensitivity to anesthetic drugs"
+      ],
+      "options_ar": [
+        "تسارع قلب يزيد حاجة الأوكسيجين",
+        "فرط سوائل يسبب وذمة رئوية",
+        "حساسية عالية لأدوية التخدير",
+        "حساسية قليلة لأدوية التخدير"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 68-year-old man has breathlessness and crackles. Echocardiography shows ejection fraction (EF) 32%; what does this indicate?",
+      "ar": "رجل عمره 68 سنة لديه ضيق نفس وخراخر. أظهر تخطيط صدى القلب كسراً قذفياً (EF) بنسبة 32%؛ ماذا يعني ذلك؟",
+      "options_en": [
+        "Normal EF with strong pump",
+        "Low EF with weak pump",
+        "High EF above normal range",
+        "Mildly reduced EF range"
+      ],
+      "options_ar": [
+        "كسر قذفي طبيعي وضخ قوي",
+        "كسر قذفي منخفض وضخ ضعيف",
+        "كسر قذفي أعلى من الطبيعي",
+        "مدى الكسر القذفي المنخفض قليلاً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old woman has acute heart failure with breathlessness. She receives oxygen and diuretics, and blood pressure is acceptable; which drug may be added?",
+      "ar": "امرأة عمرها 60 سنة لديها قصور قلب حاد وضيق نفس. تتلقى الأوكسيجين ومدرّات البول وضغط دمها مقبول؛ أي دواء يمكن إضافته؟",
+      "options_en": [
+        "Nitroglycerin",
+        "Angiotensin receptor blocker",
+        "ACE inhibitor",
+        "Beta blocker"
+      ],
+      "options_ar": [
+        "النيتروغليسرين (Nitroglycerin)",
+        "حاصر مستقبلات الأنجيوتنسين (ARB)",
+        "مثبط الإنزيم المحوّل (ACE)",
+        "حاصر بيتا (Beta blocker)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which investigation most importantly measures ejection fraction (EF) in heart failure?",
+      "ar": "ما الفحص الأهم لقياس الكسر القذفي (EF) في قصور القلب؟",
+      "options_en": [
+        "BNP blood test",
+        "Electrocardiogram (ECG)",
+        "Chest X-ray",
+        "Echocardiography"
+      ],
+      "options_ar": [
+        "فحص (BNP) في الدم",
+        "تخطيط القلب الكهربائي (ECG)",
+        "صورة الصدر بالأشعة السينية",
+        "تخطيط صدى القلب (Echocardiography)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 72-year-old man with chronic heart failure has leg swelling and weight gain. Which advice helps limit fluid accumulation?",
+      "ar": "رجل عمره 72 سنة لديه قصور قلب مزمن وتورم في الساقين وزيادة وزن. أي نصيحة تساعد على تقليل تجمع السوائل؟",
+      "options_en": [
+        "High salt, fluid restriction",
+        "High salt, extra fluids",
+        "Low salt, extra fluids",
+        "Low salt, fluid restriction"
+      ],
+      "options_ar": [
+        "ملح كثير وتقييد السوائل",
+        "ملح كثير وسوائل إضافية",
+        "ملح قليل وسوائل إضافية",
+        "ملح قليل وتقييد السوائل"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 55-year-old woman has fatigue and breathlessness. Her ejection fraction (EF) is 45%; how is this classified?",
+      "ar": "امرأة عمرها 55 سنة لديها تعب وضيق نفس. الكسر القذفي (EF) لديها 45%؛ كيف يُصنّف؟",
+      "options_en": [
+        "Normal EF, 55–70%",
+        "Low EF below 40%",
+        "EF above 70%",
+        "Mildly reduced EF"
+      ],
+      "options_ar": [
+        "كسر قذفي طبيعي، 55–70%",
+        "كسر قذفي منخفض دون 40%",
+        "كسر قذفي فوق 70%",
+        "كسر قذفي منخفض قليلاً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man with heart failure develops tachycardia during maintenance. Why must tachycardia be avoided?",
+      "ar": "رجل عمره 68 سنة لديه قصور قلب (Heart Failure) وحدث لديه تسارع قلب أثناء التخدير. لماذا يجب تجنّب تسارع القلب؟",
+      "options_en": [
+        "Improves weak heart pumping",
+        "Decreases myocardial oxygen demand",
+        "Prevents pulmonary edema formation",
+        "Increases myocardial oxygen demand"
+      ],
+      "options_ar": [
+        "يحسّن ضخ القلب الضعيف",
+        "يقلّل حاجة عضلة القلب للأوكسيجين",
+        "يمنع حدوث الوذمة الرئوية",
+        "يزيد حاجة عضلة القلب للأوكسيجين"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 72-year-old woman with left heart failure receives extra fluids during surgery. Which complication is most likely?",
+      "ar": "امرأة عمرها 72 سنة لديها قصور القلب الأيسر وتلقّت سوائل زائدة أثناء العملية. ما المضاعفة الأكثر احتمالاً؟",
+      "options_en": [
+        "Tachycardia",
+        "Body swelling",
+        "Pulmonary edema",
+        "Hypotension"
+      ],
+      "options_ar": [
+        "تسارع القلب",
+        "تورّم الجسم",
+        "وذمة رئوية",
+        "انخفاض ضغط الدم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 65-year-old man with heart failure needs induction; he is sensitive to anesthetic drugs. Which approach best reduces hypotension risk?",
+      "ar": "رجل عمره 65 سنة لديه قصور قلب ويحتاج بدء التخدير، وهو حسّاس لأدوية التخدير. ما الطريقة الأفضل لتقليل خطر انخفاض ضغط الدم؟",
+      "options_en": [
+        "Ignore blood pressure changes",
+        "Gentle induction using etomidate",
+        "Large extra fluid load",
+        "Allow persistent tachycardia"
+      ],
+      "options_ar": [
+        "تجاهل تغيّرات ضغط الدم",
+        "بدء لطيف باستخدام الإيتوميدات (Etomidate)",
+        "حمل كبير من السوائل الزائدة",
+        "السماح باستمرار تسارع القلب"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Before surgery in heart failure, why is checking ejection fraction (EF) essential?",
+      "ar": "قبل العملية عند مريض قصور القلب، لماذا فحص الكسر القذفي (EF) ضروري؟",
+      "options_en": [
+        "Prevents tachycardia completely",
+        "Shows how weak pump is",
+        "Replaces blood pressure monitoring",
+        "Shows fluid overload amount"
+      ],
+      "options_ar": [
+        "يمنع تسارع القلب نهائياً",
+        "يبيّن مدى ضعف المضخة",
+        "يغني عن مراقبة ضغط الدم",
+        "يبيّن كمية فرط السوائل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 74-year-old man with heart failure and pulmonary edema is lying flat in recovery. Which position and action are needed?",
+      "ar": "رجل عمره 74 سنة لديه قصور قلب ووذمة رئوية وهو مستلقٍ في الإفاقة. ما الوضعية والإجراء اللازمان؟",
+      "options_en": [
+        "Lie flat; ignore underlying cause",
+        "Sit upright; allow tachycardia",
+        "Lie flat; give extra fluids",
+        "Sit upright; treat underlying cause"
+      ],
+      "options_ar": [
+        "إبقاؤه مستلقياً وتجاهل السبب الكامن",
+        "إجلاسه منتصباً والسماح بتسارع القلب",
+        "إبقاؤه مستلقياً وإعطاء سوائل زائدة",
+        "إجلاسه منتصباً وعلاج السبب الكامن"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 62-year-old woman has heart failure with ejection fraction 35%. What does this value indicate?",
+      "ar": "امرأة عمرها 62 سنة لديها قصور القلب والكسر القذفي (EF) لديها 35%. ماذا تدل هذه القيمة؟",
+      "options_en": [
+        "Weak pump, low EF",
+        "Filling problem only",
+        "Mildly reduced ejection fraction",
+        "Normal ejection fraction"
+      ],
+      "options_ar": [
+        "ضخ ضعيف، كسر قذفي منخفض",
+        "مشكلة امتلاء فقط",
+        "انخفاض طفيف في الكسر القذفي",
+        "كسر قذفي طبيعي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 75-year-old man has acute heart failure and acceptable blood pressure. Which drug is indicated acutely?",
+      "ar": "رجل عمره 75 سنة لديه قصور قلب حاد وضغط دمه مقبول. ما الدواء المناسب في العلاج الحاد؟",
+      "options_en": [
+        "Nitroglycerin",
+        "Beta blockers",
+        "ACE inhibitors",
+        "ARBs"
+      ],
+      "options_ar": [
+        "النيتروغليسرين (Nitroglycerin)",
+        "حاصرات بيتا",
+        "مثبطات الإنزيم المحوّل للأنجيوتنسين",
+        "حاصرات مستقبلات الأنجيوتنسين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old woman with suspected heart failure has fast, irregular heartbeat. Which investigation checks rhythm problems?",
+      "ar": "امرأة عمرها 58 سنة يُشتبه بقصور القلب لديها ولديها تسارع واضطراب في ضربات القلب. أيّ الفحوصات تقيّم اضطرابات النظم؟",
+      "options_en": [
+        "Echocardiography",
+        "ECG",
+        "Chest X-ray",
+        "BNP test"
+      ],
+      "options_ar": [
+        "تخطيط صدى القلب",
+        "تخطيط القلب الكهربائي (ECG)",
+        "صورة الصدر بالأشعة السينية",
+        "فحص BNP"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which pairing of heart failure side and feature is correct?",
+      "ar": "أيّ ربط بين جهة قصور القلب وعلامته صحيح؟",
+      "options_en": [
+        "Right-sided failure: cough and crackles",
+        "Right-sided failure: blood into lungs",
+        "Left-sided failure: blood throughout body",
+        "Left-sided failure: cough and crackles"
+      ],
+      "options_ar": [
+        "قصور القلب الأيمن: سعال وخراخر",
+        "قصور القلب الأيمن: الدم إلى الرئتين",
+        "قصور القلب الأيسر: الدم في الجسم",
+        "قصور القلب الأيسر: سعال وخراخر"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which statement best defines heart failure?",
+      "ar": "أيّ عبارة تعرّف قصور القلب بشكل أفضل؟",
+      "options_en": [
+        "Only valves are diseased",
+        "Heart has stopped completely",
+        "Heart pumps enough blood",
+        "Weak pumping or poor filling"
+      ],
+      "options_ar": [
+        "مرض الصمامات فقط",
+        "توقف القلب تماماً",
+        "يضخ القلب دماً كافياً",
+        "ضخ ضعيف أو امتلاء ضعيف"
+      ],
+      "answer": 3
+    }
+  ]
+}

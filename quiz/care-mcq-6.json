@@ -1,0 +1,430 @@
+{
+  "id": "care-mcq-6",
+  "questions": [
+    {
+      "en": "A 60-year-old man in ICU has respiratory failure with decreased PaO2 only. This is classified as which type of failure?",
+      "ar": "رجل عمره 60 سنة في العناية المركزة لديه فشل تنفسي مع نقص PaO2 فقط. كيف يُصنَّف هذا النوع من الفشل؟",
+      "options_en": [
+        "Hypercapnic lung failure",
+        "Hypercapnic pump failure",
+        "Hypoxemic lung failure",
+        "Hypoxemic pump failure"
+      ],
+      "options_ar": [
+        "فشل رئوي بفرط ثاني أكسيد الكربون",
+        "فشل مضخة بفرط ثاني أكسيد الكربون",
+        "فشل رئوي بنقص الأكسجة",
+        "فشل مضخة بنقص الأكسجة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 35-year-old woman with myasthenia gravis has weak respiratory muscles and respiratory failure. What is the main goal of mechanical ventilation?",
+      "ar": "امرأة عمرها 35 سنة لديها الوهن العضلي الوبيل (myasthenia gravis) وضعف عضلات التنفس وفشل تنفسي. ما الهدف الرئيسي من التهوية الميكانيكية؟",
+      "options_en": [
+        "Increase intra-abdominal pressure permanently",
+        "Replace cardiac output completely",
+        "Increase breathing work, strengthen muscles",
+        "Reduce breathing work, rest muscles"
+      ],
+      "options_ar": [
+        "زيادة ضغط البطن بشكل دائم",
+        "تعويض النتاج القلبي بالكامل",
+        "زيادة جهد التنفس وتقوية العضلات",
+        "تقليل جهد التنفس وإراحة العضلات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old woman with a tracheostomy tube cannot breathe adequately spontaneously. Mechanical ventilation will mainly do what?",
+      "ar": "امرأة عمرها 70 سنة لديها أنبوب فغر الرغامى (tracheostomy) ولا تتنفس تلقائياً بشكل كافٍ. ماذا تفعل التهوية الميكانيكية بشكل رئيسي؟",
+      "options_en": [
+        "Assist or replace spontaneous breathing",
+        "Assist or replace cardiac contraction",
+        "Increase work of breathing permanently",
+        "Prevent respiratory muscle recovery"
+      ],
+      "options_ar": [
+        "مساعدة التنفس التلقائي أو تعويضه",
+        "مساعدة انقباض القلب أو تعويضه",
+        "زيادة جهد التنفس بشكل دائم",
+        "منع تعافي عضلات التنفس"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man on positive-pressure ventilation receives PEEP of 20 cm H2O. What change in hepatic blood flow is expected?",
+      "ar": "رجل عمره 55 سنة على تهوية بالضغط الإيجابي ويتلقى PEEP مقداره 20 سم ماء. ما التغيّر المتوقع في تدفق دم الكبد؟",
+      "options_en": [
+        "Increased by 20%",
+        "Decreased by 20%",
+        "Increased by 32%",
+        "Decreased by 32%"
+      ],
+      "options_ar": [
+        "يزيد بنسبة 20%",
+        "ينقص بنسبة 20%",
+        "يزيد بنسبة 32%",
+        "ينقص بنسبة 32%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 65-year-old woman on positive-pressure ventilation with PEEP has raised CVP but falling cardiac output. What is the most likely mechanism?",
+      "ar": "امرأة عمرها 65 سنة على تهوية بالضغط الإيجابي مع PEEP، لديها ارتفاع CVP ونقص النتاج القلبي. ما الآلية الأكثر احتمالاً؟",
+      "options_en": [
+        "Decreased intrathoracic pressure increases venous return",
+        "Increased intrathoracic pressure reduces venous return",
+        "Increased venous return increases cardiac output",
+        "Decreased pleural pressure increases stroke volume"
+      ],
+      "options_ar": [
+        "نقص ضغط الصدر يزيد العود الوريدي",
+        "زيادة ضغط الصدر تنقص العود الوريدي",
+        "زيادة العود الوريدي تزيد النتاج القلبي",
+        "نقص ضغط الجنبة يزيد حجم الضربة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Ventilator settings regulating rate and depth are based on which patient factors?",
+      "ar": "على أي عوامل للمريض تعتمد إعدادات جهاز التهوية التي تنظّم المعدل والعمق؟",
+      "options_en": [
+        "Blood pressure, pulse, pain, appetite",
+        "Age, height, temperature, urine output",
+        "ABGs, weight, consciousness, muscle strength",
+        "Diagnosis, surgery type, ward, diet"
+      ],
+      "options_ar": [
+        "ضغط الدم، النبض، الألم، الشهية",
+        "العمر، الطول، الحرارة، إخراج البول",
+        "غازات الدم الشرياني، الوزن، الوعي، قوة العضلات",
+        "التشخيص، نوع الجراحة، القسم، الغذاء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During expiration, a patient's spontaneous effort starts the next ventilator breath. Which phase variable is this?",
+      "ar": "أثناء الزفير، يبدأ جهد المريض التلقائي نفس جهاز التهوية التالي. ما متغيّر المرحلة هذا؟",
+      "options_en": [
+        "Limit",
+        "Cycle",
+        "Baseline",
+        "Trigger"
+      ],
+      "options_ar": [
+        "الحدّ (Limit)",
+        "إنهاء النفس (Cycle)",
+        "خط الأساس (Baseline)",
+        "المُشغِّل (Trigger)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man breathes spontaneously on a ventilator with bias flow 10 L/min and flow trigger 2 L/min. What starts the next breath?",
+      "ar": "رجل عمره 45 سنة يتنفس تلقائياً على جهاز التهوية، مع تدفق أساسي (bias flow) 10 L/min ومحفّز تدفق 2 L/min. ما الذي يبدأ النفس التالي؟",
+      "options_en": [
+        "Diaphragmatic signal sensed directly",
+        "Flow moving into airway opening",
+        "Expiratory valve opening for expiration",
+        "Set tidal volume being reached"
+      ],
+      "options_ar": [
+        "استشعار إشارة الحجاب الحاجز مباشرة",
+        "تحرّك التدفق إلى فتحة المسلك الهوائي",
+        "فتح صمام الزفير لبدء الزفير",
+        "بلوغ الحجم المدّي المضبوط"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old woman on a ventilator generates −2 cmH2O inspiratory pressure sensed at the proximal endotracheal tube. Why does inspiration start?",
+      "ar": "امرأة عمرها 60 سنة على جهاز التهوية تولّد ضغط شهيق −2 cmH2O يُستشعر عند الطرف القريب للأنبوب الرغامي. لماذا يبدأ الشهيق؟",
+      "options_en": [
+        "Bias flow reaches 10 L/min",
+        "Set respiratory time has elapsed",
+        "Flow rate reaches cycling criterion",
+        "Ventilator senses negative pressure trigger"
+      ],
+      "options_ar": [
+        "يبلغ التدفق الأساسي 10 L/min",
+        "ينقضي زمن التنفس المضبوط",
+        "يبلغ معدل التدفق معيار التحوّل",
+        "يستشعر الجهاز محفّز الضغط السلبي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old man under neuromuscular blockade makes no breathing effort. How does the ventilator deliver his next breath?",
+      "ar": "رجل عمره 30 سنة تحت الإحصار العصبي العضلي ولا يبذل أي جهد تنفسي. كيف يعطي جهاز التهوية النفس التالي؟",
+      "options_en": [
+        "After set time, by rate",
+        "After sensing negative inspiratory pressure",
+        "After sensing diaphragmatic muscle signal",
+        "After flow enters airway opening"
+      ],
+      "options_ar": [
+        "بعد زمن مضبوط حسب المعدل",
+        "بعد استشعار ضغط شهيق سلبي",
+        "بعد استشعار إشارة عضلة الحجاب الحاجز",
+        "بعد دخول التدفق إلى فتحة المسلك الهوائي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "How does neural triggering reduce delay between the brain's breathing signal and ventilator flow delivery?",
+      "ar": "كيف يقلّل التحفيز العصبي (neural triggering) التأخير بين إشارة التنفس من الدماغ وتوصيل تدفق جهاز التهوية؟",
+      "options_en": [
+        "It senses expiratory limb pressure",
+        "It maintains bias flow continuously",
+        "It senses diaphragmatic muscle signals",
+        "It waits for set time"
+      ],
+      "options_ar": [
+        "يستشعر ضغط فرع الزفير",
+        "يحافظ على التدفق الأساسي باستمرار",
+        "يستشعر إشارات عضلة الحجاب الحاجز",
+        "ينتظر انقضاء الزمن المضبوط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During inspiration, pressure is the limit variable, inspiratory valve open, expiratory valve closed. Why does reaching that pressure not end inspiration?",
+      "ar": "أثناء الشهيق، الضغط هو متغير الحدّ (limit variable)، وصمام الشهيق مفتوح وصمام الزفير مغلق. لماذا لا ينهي بلوغ هذا الضغط الشهيق؟",
+      "options_en": [
+        "Inspiration continues until cycling criterion",
+        "Inspiration ends only by time",
+        "Limit pressure opens expiratory valve",
+        "Limit pressure closes inspiratory valve"
+      ],
+      "options_ar": [
+        "يستمر الشهيق حتى معيار التحوّل",
+        "ينتهي الشهيق بالزمن فقط",
+        "يفتح ضغط الحدّ صمام الزفير",
+        "يغلق ضغط الحدّ صمام الشهيق"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old woman receives pressure support ventilation. What causes changeover from inspiration to expiration?",
+      "ar": "امرأة عمرها 55 سنة تتلقى تهوية بدعم الضغط (pressure support). ما الذي يسبب التحوّل من الشهيق إلى الزفير؟",
+      "options_en": [
+        "Flow criterion opens expiratory valve",
+        "Negative pressure opens expiratory valve",
+        "Set volume opens expiratory valve",
+        "Set time opens expiratory valve"
+      ],
+      "options_ar": [
+        "معيار التدفق يفتح صمام الزفير",
+        "الضغط السلبي يفتح صمام الزفير",
+        "الحجم المضبوط يفتح صمام الزفير",
+        "الزمن المضبوط يفتح صمام الزفير"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man is switched from volume-controlled ventilation without pause to pressure-controlled ventilation. What now ends inspiration?",
+      "ar": "رجل عمره 40 سنة نُقل من تهوية التحكم بالحجم دون توقف إلى تهوية التحكم بالضغط. ما الذي ينهي الشهيق الآن؟",
+      "options_en": [
+        "Sensing negative inspiratory pressure",
+        "Reaching flow cycling criterion",
+        "Reaching set tidal volume",
+        "Reaching set inspiratory time"
+      ],
+      "options_ar": [
+        "استشعار ضغط الشهيق السلبي",
+        "بلوغ معيار تحوّل التدفق",
+        "بلوغ الحجم المدّي المضبوط",
+        "بلوغ زمن الشهيق المضبوط"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man in ICU receives positive-pressure ventilation with PEEP. His cardiac output and stroke volume fall; what mechanism best explains this?",
+      "ar": "رجل عمره 68 سنة في العناية المركزة يتلقى التهوية (ventilation) بالضغط الإيجابي مع PEEP. انخفض النتاج القلبي وحجم الضربة لديه؛ ما الآلية الأرجح؟",
+      "options_en": [
+        "Decreased alveolar pressure raising cardiac output",
+        "Increased intrathoracic pressure reducing venous return",
+        "Increased venous return raising stroke volume",
+        "Decreased intrathoracic pressure increasing venous return"
+      ],
+      "options_ar": [
+        "انخفاض ضغط الحويصلات ورفع النتاج القلبي",
+        "زيادة ضغط الصدر وتقليل العود الوريدي",
+        "زيادة العود الوريدي ورفع حجم الضربة",
+        "انخفاض ضغط الصدر وزيادة العود الوريدي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated patient is placed on PEEP of 20 cmH2O. What change in hepatic blood flow is expected?",
+      "ar": "مريض على التهوية وُضع على PEEP بمقدار 20 cmH2O. ما التغيّر المتوقع في تدفّق الدم الكبدي؟",
+      "options_en": [
+        "Increases by about 32%",
+        "Decreases by about 32%",
+        "Increases by about 20%",
+        "Decreases by about 20%"
+      ],
+      "options_ar": [
+        "يزداد بنحو 32%",
+        "ينخفض بنحو 32%",
+        "يزداد بنحو 20%",
+        "ينخفض بنحو 20%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated woman develops reduced cardiac output and falling urine output. Which renal sequence explains the falling output?",
+      "ar": "امرأة على التهوية انخفض لديها النتاج القلبي وقلّ إخراج البول. أي تسلسل كلوي يفسّر قلة الإخراج؟",
+      "options_en": [
+        "Reduced GFR, reduced filtration",
+        "Increased GFR, reduced filtration",
+        "Increased GFR, increased filtration",
+        "Reduced GFR, increased filtration"
+      ],
+      "options_ar": [
+        "انخفاض GFR وانخفاض الترشيح",
+        "زيادة GFR وانخفاض الترشيح",
+        "زيادة GFR وزيادة الترشيح",
+        "انخفاض GFR وزيادة الترشيح"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "After general anesthesia, a weak patient needs ventilatory support until recovery. Which patient factors should guide the ventilator settings?",
+      "ar": "بعد التخدير العام، يحتاج مريض ضعيف إلى دعم بالتهوية حتى التعافي. ما عوامل المريض التي توجّه إعدادات جهاز التهوية؟",
+      "options_en": [
+        "Age, height, temperature, pain score",
+        "ABGs, weight, consciousness, muscle strength",
+        "Blood pressure, pulse, temperature, urine output",
+        "Diagnosis, ward, ventilator type, tube size"
+      ],
+      "options_ar": [
+        "العمر، الطول، الحرارة، درجة الألم",
+        "غازات الدم الشرياني، الوزن، الوعي، قوة العضلات",
+        "ضغط الدم، النبض، الحرارة، إخراج البول",
+        "التشخيص، الجناح، نوع الجهاز، حجم الأنبوب"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old woman with pneumonia has respiratory failure with only PaO2 decreased. How is this failure classified?",
+      "ar": "امرأة عمرها 55 سنة مصابة بالتهاب رئوي ولديها فشل تنفسي مع انخفاض PaO2 فقط. كيف يُصنّف هذا الفشل؟",
+      "options_en": [
+        "Hypoxemic pump failure",
+        "Hypercapnic lung failure",
+        "Hypercapnic pump failure",
+        "Hypoxemic lung failure"
+      ],
+      "options_ar": [
+        "فشل المضخة (hypoxemic)",
+        "فشل الرئة (hypercapnic)",
+        "فشل المضخة (hypercapnic)",
+        "فشل الرئة (hypoxemic)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A spontaneously breathing patient starts each ventilator breath himself. Which phase variable describes this start?",
+      "ar": "مريض يتنفس تلقائياً يبدأ بنفسه كل نَفَس من جهاز التهوية. أي متغيّر طور يصف هذه البداية؟",
+      "options_en": [
+        "Trigger",
+        "Cycle",
+        "Limit",
+        "Baseline"
+      ],
+      "options_ar": [
+        "بدء النفس (trigger)",
+        "الدورة (cycle)",
+        "الحدّ (limit)",
+        "خط الأساس (baseline)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A man with myasthenia gravis has weak respiratory muscles and needs ventilation. What is the main goal of support?",
+      "ar": "رجل مصاب بالوهن العضلي الوبيل لديه ضعف عضلات التنفس ويحتاج إلى التهوية. ما الهدف الرئيسي من الدعم؟",
+      "options_en": [
+        "Increase breathing work, strengthen muscles",
+        "Increase intrathoracic pressure, reduce venous return",
+        "Reduce breathing work, rest muscles",
+        "Replace circulation, rest heart muscles"
+      ],
+      "options_ar": [
+        "زيادة جهد التنفس وتقوية العضلات",
+        "زيادة ضغط الصدر وتقليل العود الوريدي",
+        "تقليل جهد التنفس وإراحة العضلات",
+        "تعويض الدورة الدموية وإراحة القلب"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 38-year-old woman generates −2 cm H2O inspiratory pressure during ventilation. The ventilator senses this and starts inspiration; which triggering is used?",
+      "ar": "تولّد امرأة عمرها 38 سنة ضغطاً شهيقياً قدره −2 سم ماء أثناء التهوية. يحسّ جهاز التهوية به ويبدأ الشهيق؛ ما نوع التحفيز؟",
+      "options_en": [
+        "Flow triggering",
+        "Pressure triggering",
+        "Neural triggering",
+        "Time triggering"
+      ],
+      "options_ar": [
+        "التحفيز بالتدفق",
+        "التحفيز بالضغط",
+        "التحفيز العصبي",
+        "التحفيز بالوقت"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 52-year-old man breathes spontaneously with preferred flow triggering; bias flow is about 10 L/min. At what flow is the trigger usually kept?",
+      "ar": "يتنفس رجل عمره 52 سنة تلقائياً مع التحفيز المفضل بالتدفق، والتدفق الأساسي نحو 10 لتر/دقيقة. عند أي تدفق يُضبط التحفيز عادة؟",
+      "options_en": [
+        "3 L/min",
+        "10 L/min",
+        "2 L/min",
+        "1 L/min"
+      ],
+      "options_ar": [
+        "3 لتر/دقيقة",
+        "10 لتر/دقيقة",
+        "2 لتر/دقيقة",
+        "1 لتر/دقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man receiving a neuromuscular blocker has no spontaneous effort. The ventilator gives a time-triggered breath; what determines its timing?",
+      "ar": "رجل عمره 60 سنة يأخذ دواء للإحصار العصبي العضلي ولا يبذل جهداً تلقائياً. يعطي جهاز التهوية نَفَساً محفزاً بالوقت؛ ما الذي يحدد توقيته؟",
+      "options_en": [
+        "Negative inspiratory pressure",
+        "The set respiratory rate",
+        "Diaphragmatic muscle signals",
+        "Change in circuit flow"
+      ],
+      "options_ar": [
+        "الضغط الشهيقي السالب",
+        "معدل التنفس المضبوط",
+        "إشارات عضلة الحجاب الحاجز",
+        "تغيّر التدفق في الدائرة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Neural triggering senses diaphragmatic muscle signals from the brain's breath command. What is its main purpose?",
+      "ar": "يحسّ التحفيز العصبي إشارات عضلة الحجاب الحاجز الناتجة عن أمر التنفس من الدماغ. ما هدفه الرئيسي؟",
+      "options_en": [
+        "Sense negative inspiratory pressure",
+        "Maintain continuous bias flow",
+        "Minimise signal-to-flow delay",
+        "Deliver breath after set time"
+      ],
+      "options_ar": [
+        "حسّ الضغط الشهيقي السالب",
+        "الحفاظ على التدفق الأساسي",
+        "تقليل التأخير بين الإشارة والتدفق",
+        "إعطاء نَفَس بعد وقت محدد"
+      ],
+      "answer": 2
+    }
+  ]
+}

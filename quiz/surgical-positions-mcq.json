@@ -1,0 +1,515 @@
+{
+  "id": "surgical-positions-mcq",
+  "questions": [
+    {
+      "en": "A 29-year-old pregnant woman is supine for abdominal surgery and her blood pressure falls. What is the best next step?",
+      "ar": "امرأة حامل عمرها 29 سنة مستلقية على ظهرها (supine) لعملية في البطن، وانخفض ضغط دمها. ما أفضل خطوة تالية؟",
+      "options_en": [
+        "Avoid elbow compression",
+        "Left uterine displacement",
+        "Pad heels, sacrum and occiput",
+        "Maintain neutral head position"
+      ],
+      "options_ar": [
+        "تجنّب الضغط على المرفق",
+        "إزاحة الرحم إلى اليسار (left uterine displacement)",
+        "وضع وسائد تحت الكعبين والعجز ومؤخرة الرأس",
+        "الحفاظ على وضع محايد للرأس"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 54-year-old man is prone for spine surgery. His abdomen is compressed and ventilation is difficult. What is the best correction?",
+      "ar": "رجل عمره 54 سنة في وضع الانبطاح (prone) لعملية في العمود الفقري. بطنه مضغوط والتهوية صعبة. ما أفضل تصحيح؟",
+      "options_en": [
+        "Secure airway and IV lines before movement",
+        "Confirm capnography after turning",
+        "Use a head-up/ramped position",
+        "Keep abdomen free; support chest and pelvis"
+      ],
+      "options_ar": [
+        "تثبيت المسلك الهوائي والخطوط الوريدية قبل الحركة",
+        "تأكيد تخطيط ثاني أكسيد الكربون الزفيري (capnography) بعد القلب",
+        "استخدام وضع رفع الرأس (ramped)",
+        "ترك البطن حراً دون ضغط، ودعم الصدر والحوض"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 62-year-old man is supine for cardiac surgery, arms on padded armboards. What is the maximum arm abduction?",
+      "ar": "رجل عمره 62 سنة مستلقٍ على ظهره (supine) لعملية في القلب، وذراعاه على مساند مبطّنة. ما أقصى إبعاد للذراع (arm abduction)؟",
+      "options_en": [
+        "90°",
+        "150°",
+        "45°",
+        "120°"
+      ],
+      "options_ar": [
+        "90°",
+        "150°",
+        "45°",
+        "120°"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "After every position change, what must be rechecked?",
+      "ar": "بعد كل تغيير في وضع المريض، ما الذي يجب إعادة فحصه؟",
+      "options_en": [
+        "Airway, IV lines, monitoring cables and catheter",
+        "Mobility, neuropathy, obesity and vascular disease",
+        "ETT depth, ventilation, BP and limb perfusion",
+        "Occiput, heels, sacrum and elbows"
+      ],
+      "options_ar": [
+        "المسلك الهوائي، والخطوط الوريدية، وأسلاك المراقبة، والقسطرة",
+        "الحركة، واعتلال الأعصاب، والسمنة، وأمراض الأوعية",
+        "عمق الأنبوب الرغامي (endotracheal tube)، والتهوية، وضغط الدم، وتروية الأطراف",
+        "مؤخرة الرأس، والكعبان، والعجز، والمرفقان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man is in lateral decubitus for renal surgery. The axillary roll is directly in his axilla; where should it be moved?",
+      "ar": "رجل عمره 58 سنة في وضعية الاستلقاء الجانبي (lateral decubitus) لجراحة في الكلية. وُضعت لفافة الإبط مباشرة داخل إبطه؛ إلى أين يجب نقلها؟",
+      "options_en": [
+        "Under his thorax, below the axilla",
+        "Under his upper arm",
+        "Between his knees and ankles",
+        "Under his head and neck"
+      ],
+      "options_ar": [
+        "تحت صدره، أسفل الإبط",
+        "تحت ذراعه العلوية",
+        "بين ركبتيه وكاحليه",
+        "تحت رأسه ورقبته"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 46-year-old woman is in lithotomy for gynecologic surgery, with stirrup pressure on her fibular head. Which complication is most likely?",
+      "ar": "امرأة عمرها 46 سنة في وضعية رفع الساقين (lithotomy) لجراحة نسائية، ويضغط مسند الساق على رأس الشظية لديها. ما المضاعفة الأرجح؟",
+      "options_en": [
+        "Facial and airway edema",
+        "Common peroneal nerve injury",
+        "Deep vein thrombosis (DVT)",
+        "Compartment syndrome"
+      ],
+      "options_ar": [
+        "وذمة الوجه والمسلك الهوائي",
+        "إصابة العصب الشظوي المشترك (common peroneal nerve)",
+        "خثار الأوردة العميقة (DVT)",
+        "متلازمة الحيز العضلي (compartment syndrome)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 63-year-old man is head-down in Trendelenburg for laparoscopic pelvic surgery with pneumoperitoneum. He develops facial edema and rising airway pressures; what best explains this?",
+      "ar": "رجل عمره 63 سنة في وضعية ترندلنبرغ (Trendelenburg) ورأسه لأسفل لجراحة حوض بالمنظار مع نفخ البطن بالغاز (pneumoperitoneum). ظهرت لديه وذمة في الوجه وارتفعت ضغوط المسلك الهوائي؛ ما التفسير الأفضل؟",
+      "options_en": [
+        "Lateral position plus dependent-lung perfusion",
+        "Head-down tilt plus pneumoperitoneum",
+        "Head-up tilt plus reduced venous return",
+        "Leg elevation plus increased venous return"
+      ],
+      "options_ar": [
+        "الوضعية الجانبية مع تروية الرئة السفلى",
+        "إمالة الرأس لأسفل مع نفخ البطن بالغاز",
+        "إمالة الرأس لأعلى مع نقص العود الوريدي",
+        "رفع الساقين مع زيادة العود الوريدي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "In reverse Trendelenburg, why must arterial pressure be monitored closely?",
+      "ar": "في وضعية ترندلنبرغ العكسية (reverse Trendelenburg)، لماذا يجب مراقبة ضغط الدم الشرياني عن قرب؟",
+      "options_en": [
+        "Intracranial pressure rises",
+        "Respiratory compliance worsens",
+        "Central venous pressure rises",
+        "Venous return falls, causing hypotension"
+      ],
+      "options_ar": [
+        "يرتفع الضغط داخل الجمجمة",
+        "تسوء المطاوعة التنفسية",
+        "يرتفع الضغط الوريدي المركزي",
+        "ينقص العود الوريدي فيسبب انخفاض ضغط الدم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man is in the beach-chair position. The team watches for hypotension and cerebral hypoperfusion. Why is this position used despite these risks?",
+      "ar": "رجل عمره 68 سنة في وضعية الكرسي الشاطئي (Beach-Chair)، ويراقب الفريق انخفاض ضغط الدم ونقص تروية الدماغ. لماذا تُستخدم هذه الوضعية رغم هذه المخاطر؟",
+      "options_en": [
+        "Increased venous congestion and better surgical exposure",
+        "Increased cerebral perfusion and reduced surgical exposure",
+        "Reduced venous congestion and better surgical exposure",
+        "Reduced hypotension risk and increased venous pooling"
+      ],
+      "options_ar": [
+        "زيادة الاحتقان الوريدي وتحسين كشف موضع الجراحة",
+        "زيادة تروية الدماغ وتقليل كشف موضع الجراحة",
+        "تقليل الاحتقان الوريدي وتحسين كشف موضع الجراحة",
+        "تقليل خطر انخفاض ضغط الدم وزيادة تجمّع الدم في الأوردة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 59-year-old man is repositioned during surgery. Immediately afterwards, tidal volume falls, airway pressure rises and SpO₂ falls. Which complication should be excluded first?",
+      "ar": "رجل عمره 59 سنة غُيّرت وضعيته أثناء الجراحة. بعد ذلك مباشرة انخفض الحجم المدّي (Tidal Volume)، وارتفع ضغط المسلك الهوائي، وانخفض تشبّع الأوكسيجين (SpO₂). ما المضاعفة التي يجب استبعادها أولاً؟",
+      "options_en": [
+        "Airway edema",
+        "Impaired venous return",
+        "Endotracheal tube displacement or obstruction",
+        "Abdominal compression"
+      ],
+      "options_ar": [
+        "وذمة المسلك الهوائي",
+        "ضعف رجوع الدم الوريدي",
+        "انزياح الأنبوب الرغامي (Endotracheal Tube) أو انسداده",
+        "انضغاط البطن"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 52-year-old woman has a prolonged operation with her elbow compressed and kept flexed. Which nerve structure is most at risk?",
+      "ar": "امرأة عمرها 52 سنة في عملية طويلة، وكان مرفقها مضغوطاً ومثنياً طوال الوقت. ما البنية العصبية الأكثر عرضة للإصابة؟",
+      "options_en": [
+        "Ulnar nerve",
+        "Femoral nerve",
+        "Common peroneal nerve",
+        "Brachial plexus"
+      ],
+      "options_ar": [
+        "العصب الزندي (Ulnar Nerve)",
+        "العصب الفخذي (Femoral Nerve)",
+        "العصب الشظوي المشترك (Common Peroneal Nerve)",
+        "الضفيرة العضدية (Brachial Plexus)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "The jackknife position is prone with hips elevated and the table flexed. Which pair of risks fits this position?",
+      "ar": "وضعية جاكنايف (Jackknife) هي الانبطاح مع رفع الوركين وثني طاولة العمليات. ما زوج المخاطر المناسب لهذه الوضعية؟",
+      "options_en": [
+        "Rhabdomyolysis and compartment syndrome",
+        "Corneal abrasion and ischemic optic neuropathy",
+        "Impaired venous return and abdominal compression",
+        "Venous air embolism and cerebral hypoperfusion"
+      ],
+      "options_ar": [
+        "تكسّر العضلات (Rhabdomyolysis) ومتلازمة الحيز العضلي",
+        "خدش القرنية واعتلال العصب البصري الإقفاري",
+        "ضعف رجوع الدم الوريدي وانضغاط البطن",
+        "الانصمام الهوائي الوريدي ونقص تروية الدماغ"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 66-year-old man is in the beach-chair position. Arm-cuff MAP is 65 mmHg and his head is well above the cuff. How is pressure at brain level?",
+      "ar": "رجل عمره 66 سنة في وضعية كرسي الشاطئ (beach-chair). متوسط الضغط الشرياني (MAP) من كُفّة الذراع 65 mmHg، ورأسه أعلى بكثير من الكُفّة. كيف يكون الضغط عند مستوى الدماغ؟",
+      "options_en": [
+        "Equal to the cuff MAP",
+        "Higher than cuff MAP due to the hydrostatic gradient",
+        "Lower than cuff MAP due to the hydrostatic gradient",
+        "Unrelated to head height"
+      ],
+      "options_ar": [
+        "مساوٍ لضغط الكُفّة",
+        "أعلى من ضغط الكُفّة بسبب اختلاف مستوى الارتفاع",
+        "أقل من ضغط الكُفّة بسبب اختلاف مستوى الارتفاع",
+        "لا علاقة له بارتفاع الرأس"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman with pneumoperitoneum is tilted and develops venous congestion and edema. What should the team assess?",
+      "ar": "امرأة عمرها 45 سنة مع نفخ البطن بالغاز (pneumoperitoneum)، وهي مائلة وظهر لديها احتقان وريدي ووذمة. ما الذي يجب أن يقيّمه الفريق؟",
+      "options_en": [
+        "Ventilation/endotracheal tube (ETT), positioning, and tilt degree/duration",
+        "Eye pressure and axillary roll placement only",
+        "BP reference level and perfusion target only",
+        "Stirrup placement, padding, and duration only"
+      ],
+      "options_ar": [
+        "التهوية والأنبوب الرغامي (ETT)، والوضعية، ودرجة الميل ومدته",
+        "ضغط العين ووضع لفافة الإبط فقط",
+        "مستوى قياس ضغط الدم وهدف التروية فقط",
+        "وضع دعامات الساقين والحشو والمدة فقط"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which position is associated with risk of direct pressure on the eye?",
+      "ar": "أي وضعية ترتبط بخطر الضغط المباشر على العين؟",
+      "options_en": [
+        "Supine",
+        "Prone",
+        "Lithotomy",
+        "Lateral"
+      ],
+      "options_ar": [
+        "الاستلقاء على الظهر (supine)",
+        "الانبطاح على البطن (prone)",
+        "الاستلقاء مع رفع الساقين (lithotomy)",
+        "الاستلقاء على الجانب (lateral)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which measure helps prevent common peroneal nerve injury in lithotomy?",
+      "ar": "أي إجراء يساعد على منع إصابة العصب الشظوي المشترك (common peroneal nerve) في وضعية رفع الساقين (lithotomy)؟",
+      "options_en": [
+        "Placing stirrup pressure at the fibular head",
+        "Prolonging the lithotomy duration",
+        "Removing padding from the stirrups",
+        "Padding stirrups and minimizing duration"
+      ],
+      "options_ar": [
+        "وضع ضغط دعامات الساقين عند رأس عظم الشظية (fibular head)",
+        "إطالة مدة وضعية رفع الساقين",
+        "إزالة الحشو من دعامات الساقين",
+        "حشو دعامات الساقين وتقليل المدة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Why can positioning injury occur even after uneventful surgery under general anesthesia?",
+      "ar": "لماذا قد تحدث إصابة بسبب الوضعية حتى بعد عملية سليمة تحت التخدير العام؟",
+      "options_en": [
+        "Pain sensation remains fully protective",
+        "Patients can reposition themselves when uncomfortable",
+        "Protective reflexes and muscle tone are reduced",
+        "Protective reflexes and muscle tone are increased"
+      ],
+      "options_ar": [
+        "يبقى الإحساس بالألم وقائياً بشكل كامل",
+        "يستطيع المريض تغيير وضعيته عند عدم الراحة",
+        "تقلّ ردود الفعل الوقائية وتوتر العضلات",
+        "تزداد ردود الفعل الوقائية وتوتر العضلات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 52-year-old obese man is supine for abdominal surgery and develops atelectasis with falling oxygenation. Which measure should be considered?",
+      "ar": "رجل عمره 52 سنة يعاني من السمنة، وهو مستلقٍ على ظهره لعملية في البطن، وحدث لديه الانخماص الرئوي (atelectasis) مع تراجع الأكسجة. ما الإجراء الذي يجب التفكير فيه؟",
+      "options_en": [
+        "Padding the occiput and heels",
+        "Left uterine displacement",
+        "Head-up / ramped position",
+        "Avoiding elbow compression"
+      ],
+      "options_ar": [
+        "وضع حشوات تحت مؤخرة الرأس والكعبين",
+        "إزاحة الرحم نحو اليسار",
+        "وضعية رفع الرأس (ramped position)",
+        "تجنّب الضغط على المرفق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 74-year-old woman faces a long supine operation. Which sites need padding against pressure injury?",
+      "ar": "امرأة عمرها 74 سنة ستخضع لعملية طويلة وهي مستلقية على ظهرها. ما الأماكن التي تحتاج إلى حشوات للوقاية من إصابة الضغط؟",
+      "options_en": [
+        "Forehead, chest and knees",
+        "Shoulders, hips and ankles",
+        "Occiput, sacrum and heels",
+        "Neck, abdomen and thighs"
+      ],
+      "options_ar": [
+        "الجبهة والصدر والركبتان",
+        "الكتفان والوركان والكاحلان",
+        "مؤخرة الرأس والعجز والكعبان",
+        "الرقبة والبطن والفخذان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man is prone for spine surgery, with excessive traction on one arm. Which complication is most directly linked to this traction?",
+      "ar": "رجل عمره 58 سنة مستلقٍ على بطنه لعملية في العمود الفقري، مع شدّ زائد على إحدى ذراعيه. ما المضاعفة المرتبطة مباشرة بهذا الشدّ؟",
+      "options_en": [
+        "Postoperative visual loss",
+        "Pressure injury",
+        "Airway dislodgement",
+        "Brachial plexus injury"
+      ],
+      "options_ar": [
+        "فقدان البصر بعد العملية",
+        "إصابة بسبب الضغط",
+        "انزياح الأنبوب الرغامي من مكانه",
+        "إصابة الضفيرة العضدية (brachial plexus)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 61-year-old woman is in lithotomy for gynecologic surgery. At the end, her legs are lowered rapidly and her blood pressure falls. What is the most likely cause?",
+      "ar": "امرأة عمرها 61 سنة في وضعية الليثوتومي (lithotomy) لجراحة نسائية. في النهاية أُنزلت ساقاها بسرعة فانخفض ضغط دمها. ما السبب الأرجح؟",
+      "options_en": [
+        "Improved respiratory compliance",
+        "Increased venous return",
+        "Decreased venous return",
+        "Increased central venous pressure"
+      ],
+      "options_ar": [
+        "تحسّن المطاوعة التنفسية",
+        "ازدياد العود الوريدي (venous return)",
+        "انخفاض العود الوريدي (venous return)",
+        "ارتفاع الضغط الوريدي المركزي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old man is in lateral decubitus for thoracic surgery. Which lung often receives the greater share of perfusion?",
+      "ar": "رجل عمره 55 سنة في الاستلقاء الجانبي (lateral decubitus) لجراحة صدرية. أيّ رئة تتلقّى غالباً الحصّة الأكبر من التروية (perfusion)؟",
+      "options_en": [
+        "Dependent (lower) lung",
+        "Right lung, regardless of side",
+        "Left lung, regardless of side",
+        "Upper lung"
+      ],
+      "options_ar": [
+        "الرئة السفلى",
+        "الرئة اليمنى مهما كان الجانب",
+        "الرئة اليسرى مهما كان الجانب",
+        "الرئة العليا"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "What does head-down Trendelenburg do to central venous pressure and respiratory compliance?",
+      "ar": "ماذا تفعل وضعية ترندلنبرغ (Trendelenburg) مع إمالة الرأس إلى الأسفل بالضغط الوريدي المركزي والمطاوعة التنفسية (compliance)؟",
+      "options_en": [
+        "Decreases CVP and worsens compliance",
+        "Increases CVP and worsens compliance",
+        "Decreases CVP and improves compliance",
+        "Increases CVP and improves compliance"
+      ],
+      "options_ar": [
+        "تخفض الضغط الوريدي المركزي وتُضعف المطاوعة",
+        "ترفع الضغط الوريدي المركزي وتُضعف المطاوعة",
+        "تخفض الضغط الوريدي المركزي وتحسّن المطاوعة",
+        "ترفع الضغط الوريدي المركزي وتحسّن المطاوعة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 64-year-old woman is head-up in reverse Trendelenburg for upper abdominal surgery and begins sliding down the table. What is the best next step?",
+      "ar": "امرأة عمرها 64 سنة رأسها مرفوع في وضعية ترندلنبرغ العكسية (reverse Trendelenburg) لجراحة في أعلى البطن، وبدأت تنزلق على الطاولة. ما أفضل خطوة تالية؟",
+      "options_en": [
+        "Secure her safely and reassess position",
+        "Loosen supports and continue surgery",
+        "Turn her prone immediately",
+        "Increase head-up tilt and continue"
+      ],
+      "options_ar": [
+        "تثبيتها بأمان وإعادة تقييم الوضعية",
+        "إرخاء الدعامات ومتابعة الجراحة",
+        "قلبها فوراً على بطنها",
+        "زيادة إمالة الرأس إلى الأعلى والمتابعة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 47-year-old woman is positioned with excessive hip flexion and abduction. Which nerve is most at risk?",
+      "ar": "وُضعت امرأة عمرها 47 سنة مع ثني وتبعيد زائدين في الورك. ما العصب الأكثر عرضة للخطر؟",
+      "options_en": [
+        "Ulnar nerve",
+        "Brachial plexus",
+        "Common peroneal nerve",
+        "Femoral nerve"
+      ],
+      "options_ar": [
+        "العصب الزندي (ulnar nerve)",
+        "الضفيرة العضدية (brachial plexus)",
+        "العصب الشظوي المشترك (common peroneal nerve)",
+        "العصب الفخذي (femoral nerve)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 38-year-old man needs sacrococcygeal surgery. Which position is indicated?",
+      "ar": "يحتاج رجل عمره 38 سنة إلى جراحة في المنطقة العجزية العصعصية (sacrococcygeal). ما الوضعية المناسبة؟",
+      "options_en": [
+        "Steep Trendelenburg",
+        "Jackknife / Kraske",
+        "Flat prone",
+        "Beach-chair"
+      ],
+      "options_ar": [
+        "وضعية ترندلنبرغ الحادة (steep Trendelenburg)",
+        "وضعية جاك نايف / كراسكه (jackknife / Kraske)",
+        "وضعية الانبطاح المسطّحة (flat prone)",
+        "وضعية كرسي الشاطئ (beach-chair)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old man remains in a prolonged high-pressure position during surgery. Which complication is linked to this positioning?",
+      "ar": "بقي رجل عمره 60 سنة في وضعية ضغط عالٍ لفترة طويلة أثناء الجراحة. ما المضاعفة المرتبطة بهذه الوضعية؟",
+      "options_en": [
+        "Ulnar nerve injury",
+        "Airway edema",
+        "Rhabdomyolysis / compartment syndrome",
+        "Corneal abrasion"
+      ],
+      "options_ar": [
+        "إصابة العصب الزندي (ulnar nerve injury)",
+        "وذمة المسلك الهوائي (airway edema)",
+        "انحلال العضلات / متلازمة الحيز (rhabdomyolysis / compartment syndrome)",
+        "سحجة القرنية (corneal abrasion)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "In selected beach-chair procedures, which risk occurs besides hypotension and cerebral hypoperfusion?",
+      "ar": "في بعض عمليات وضعية كرسي الشاطئ (beach-chair)، ما الخطر الذي قد يحدث إضافة إلى انخفاض ضغط الدم ونقص تروية الدماغ؟",
+      "options_en": [
+        "Venous air embolism",
+        "Common peroneal nerve injury",
+        "Endotracheal tube obstruction",
+        "Pressure injury"
+      ],
+      "options_ar": [
+        "الانصمام الهوائي الوريدي (venous air embolism)",
+        "إصابة العصب الشظوي المشترك (common peroneal nerve injury)",
+        "انسداد الأنبوب الرغامي (endotracheal tube obstruction)",
+        "إصابة بسبب الضغط (pressure injury)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 57-year-old man is repositioned during surgery. Which monitor best confirms the airway immediately?",
+      "ar": "رجل عمره 57 سنة أُعيدت وضعيته أثناء الجراحة. ما أفضل وسيلة فورية للتأكد من المسلك الهوائي؟",
+      "options_en": [
+        "Temperature",
+        "Capnography",
+        "Urine output",
+        "ECG"
+      ],
+      "options_ar": [
+        "قياس الحرارة",
+        "تخطيط ثاني أكسيد الكربون الزفيري (capnography)",
+        "كمية البول",
+        "تخطيط القلب الكهربائي (ECG)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old woman is in the beach-chair position. Arm-cuff MAP is 65 mmHg and her head is well above the cuff. What is the best next step?",
+      "ar": "امرأة عمرها 70 سنة في وضعية كرسي الشاطئ (beach-chair). متوسط الضغط الشرياني (MAP) بكُفّة الذراع 65 mmHg ورأسها أعلى بكثير من الكُفّة. ما أفضل خطوة تالية؟",
+      "options_en": [
+        "Accept 65 mmHg as pressure at brain level",
+        "Rely on temperature monitoring alone",
+        "Evaluate BP reference level and individual perfusion target",
+        "Stop monitoring arterial pressure"
+      ],
+      "options_ar": [
+        "قبول 65 mmHg كضغط عند مستوى الدماغ",
+        "الاعتماد على مراقبة الحرارة فقط",
+        "تقييم مستوى مرجع قياس ضغط الدم وهدف التروية الخاص بالمريضة",
+        "إيقاف مراقبة الضغط الشرياني"
+      ],
+      "answer": 2
+    }
+  ]
+}

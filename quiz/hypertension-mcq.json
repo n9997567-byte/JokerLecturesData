@@ -1,0 +1,345 @@
+{
+  "id": "hypertension-mcq",
+  "questions": [
+    {
+      "en": "A patient has clinic BP 165/105 mmHg. How is this hypertension classified?",
+      "ar": "ضغط دم مريض في العيادة 165/105 mmHg. كيف يُصنَّف فرط ضغط الدم (hypertension) لديه؟",
+      "options_en": [
+        "Grade 2 (moderate)",
+        "Grade 3 (severe)",
+        "Grade 1 (mild)",
+        "High normal"
+      ],
+      "options_ar": [
+        "الدرجة 2 (متوسط)",
+        "الدرجة 3 (شديد)",
+        "الدرجة 1 (خفيف)",
+        "طبيعي مرتفع (high normal)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Essential hypertension is hypertension with ___ and accounts for ___ of cases.",
+      "ar": "فرط ضغط الدم الأساسي (essential hypertension) هو فرط ضغط دم ___ ويشكّل ___ من الحالات.",
+      "options_en": [
+        "no specific cause; about 5%",
+        "a specific disease; >95%",
+        "no specific cause; >95%",
+        "a specific disease; about 5%"
+      ],
+      "options_ar": [
+        "بدون سبب محدد؛ نحو 5%",
+        "بسبب مرض محدد؛ أكثر من 95%",
+        "بدون سبب محدد؛ أكثر من 95%",
+        "بسبب مرض محدد؛ نحو 5%"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient starts bendroflumethiazide 2.5 mg daily. When may its maximum BP-lowering effect be seen?",
+      "ar": "بدأ مريض بندروفلوميثيازيد (bendroflumethiazide) بجرعة 2.5 mg يومياً. متى قد يظهر أقصى تأثير له في خفض ضغط الدم؟",
+      "options_en": [
+        "Within 24 hours",
+        "Up to 1 month",
+        "Within 1 week",
+        "Within 3 days"
+      ],
+      "options_ar": [
+        "خلال 24 ساعة",
+        "حتى شهر واحد",
+        "خلال أسبوع واحد",
+        "خلال 3 أيام"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "What is the optimal clinic BP target for an 84-year-old patient?",
+      "ar": "ما هدف ضغط الدم الأمثل في العيادة لمريض عمره 84 سنة؟",
+      "options_en": [
+        "<160/100 mmHg",
+        "<150/90 mmHg",
+        "<140/90 mmHg",
+        "<120/80 mmHg"
+      ],
+      "options_ar": [
+        "<160/100 mmHg",
+        "<150/90 mmHg",
+        "<140/90 mmHg",
+        "<120/80 mmHg"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient has clinic BP 165/102 mmHg. This is classified as:",
+      "ar": "ضغط دم مريض في العيادة 165/102 مم زئبق. يُصنَّف هذا على أنه:",
+      "options_en": [
+        "Grade 2 (moderate) hypertension",
+        "Grade 1 (mild) hypertension",
+        "Grade 3 (severe) hypertension",
+        "High normal BP"
+      ],
+      "options_ar": [
+        "ارتفاع ضغط الدم من الدرجة 2 (متوسط)",
+        "ارتفاع ضغط الدم من الدرجة 1 (خفيف)",
+        "ارتفاع ضغط الدم من الدرجة 3 (شديد)",
+        "ضغط دم طبيعي مرتفع"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Essential hypertension is best defined as hypertension that:",
+      "ar": "يُعرَّف ارتفاع ضغط الدم الأساسي (essential hypertension) بأنه ارتفاع ضغط دم:",
+      "options_en": [
+        "Is secondary to renal disease; >95% of cases",
+        "Has no specific cause; about 5% of cases",
+        "Is secondary to a specific disease; about 5% of cases",
+        "Has no specific cause; >95% of cases"
+      ],
+      "options_ar": [
+        "يحدث بسبب مرض في الكلى؛ أكثر من 95% من الحالات",
+        "لا يوجد له سبب محدد؛ نحو 5% من الحالات",
+        "يحدث بسبب مرض محدد؛ نحو 5% من الحالات",
+        "لا يوجد له سبب محدد؛ أكثر من 95% من الحالات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient starts a thiazide for hypertension. Maximum BP-lowering effect may take up to:",
+      "ar": "بدأ مريض دواءً من الثيازيدات (thiazides) لارتفاع ضغط الدم. قد يحتاج التأثير الأقصى لخفض الضغط إلى:",
+      "options_en": [
+        "6 months",
+        "1 week",
+        "1 month",
+        "24 hours"
+      ],
+      "options_ar": [
+        "6 أشهر",
+        "أسبوع واحد",
+        "شهر واحد",
+        "24 ساعة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "An 84-year-old patient has hypertension. The clinic BP target is below:",
+      "ar": "مريض عمره 84 سنة لديه ارتفاع ضغط الدم. الهدف لضغط الدم في العيادة أقل من:",
+      "options_en": [
+        "120/80 mmHg",
+        "150/90 mmHg",
+        "140/90 mmHg",
+        "160/100 mmHg"
+      ],
+      "options_ar": [
+        "120/80 مم زئبق",
+        "150/90 مم زئبق",
+        "140/90 مم زئبق",
+        "160/100 مم زئبق"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "How many BP measurements are taken at each visit?",
+      "ar": "كم قياساً لضغط الدم (BP) يُؤخذ في كل زيارة؟",
+      "options_en": [
+        "One",
+        "Four",
+        "Two",
+        "Three"
+      ],
+      "options_ar": [
+        "قياس واحد",
+        "أربعة قياسات",
+        "قياسان",
+        "ثلاثة قياسات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has one diastolic BP reading today. What is the next step?",
+      "ar": "عند مريض قياس واحد لضغط الدم الانبساطي (diastolic BP) اليوم. ما الخطوة التالية؟",
+      "options_en": [
+        "Wait for the next visit to repeat it",
+        "End the visit now",
+        "Take a second reading at this visit",
+        "Record the systolic value only"
+      ],
+      "options_ar": [
+        "انتظار الزيارة التالية لتكراره",
+        "إنهاء الزيارة الآن",
+        "أخذ قياس ثانٍ في هذه الزيارة",
+        "تسجيل القيمة الانقباضية فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Two diastolic BP measurements at each visit help to:",
+      "ar": "يساعد أخذ قياسين لضغط الدم الانبساطي في كل زيارة على:",
+      "options_en": [
+        "Avoid repeating the measurement",
+        "Replace later visits",
+        "Measure systolic BP only",
+        "Confirm the reading before deciding"
+      ],
+      "options_ar": [
+        "تجنّب تكرار القياس",
+        "الاستغناء عن الزيارات التالية",
+        "قياس ضغط الدم الانقباضي فقط",
+        "تأكيد القياس قبل اتخاذ القرار"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "When measuring diastolic BP, all are appropriate EXCEPT:",
+      "ar": "عند قياس ضغط الدم الانبساطي، كل ما يلي صحيح ما عدا:",
+      "options_en": [
+        "Taking two measurements per visit",
+        "Recording both readings from the visit",
+        "Relying on one measurement only",
+        "Repeating the measurement at the same visit"
+      ],
+      "options_ar": [
+        "أخذ قياسين في كل زيارة",
+        "تسجيل القياسين من الزيارة",
+        "الاعتماد على قياس واحد فقط",
+        "تكرار القياس في الزيارة نفسها"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which of the following is NOT a cause of secondary hypertension?",
+      "ar": "أي مما يلي ليس سبباً لارتفاع ضغط الدم الثانوي (secondary hypertension)؟",
+      "options_en": [
+        "Coarctation of the aorta",
+        "Renal disease",
+        "Diabetes mellitus",
+        "Conn syndrome"
+      ],
+      "options_ar": [
+        "تضيّق الشريان الأورطي (coarctation of the aorta)",
+        "مرض الكلى (renal disease)",
+        "داء السكري (diabetes mellitus)",
+        "متلازمة كون (Conn syndrome)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A hypertensive patient develops organ damage. Which is NOT a complication of hypertension?",
+      "ar": "مريض لديه ارتفاع ضغط الدم وأصيب بضرر في الأعضاء. أي مما يلي ليس من مضاعفات ارتفاع ضغط الدم؟",
+      "options_en": [
+        "Aortic aneurysm",
+        "Stroke",
+        "Hypertensive retinopathy",
+        "Obesity"
+      ],
+      "options_ar": [
+        "تمدّد الشريان الأورطي (aortic aneurysm)",
+        "السكتة الدماغية (stroke)",
+        "اعتلال الشبكية بسبب ارتفاع ضغط الدم (hypertensive retinopathy)",
+        "السمنة (obesity)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Compared with thiazides, loop diuretics such as furosemide 40 mg daily:",
+      "ar": "مقارنةً بالثيازيدات (thiazides)، فإن مدرات البول العاملة على عروة هنلي (loop diuretics) مثل فوروسيميد (furosemide) 40 ملغ يومياً:",
+      "options_en": [
+        "Are more potent but offer few advantages",
+        "Are less potent but offer major advantages",
+        "Are less potent and offer few advantages",
+        "Are more potent and offer major advantages"
+      ],
+      "options_ar": [
+        "أقوى تأثيراً، لكن مزاياها قليلة",
+        "أقل قوةً، لكن مزاياها كبيرة",
+        "أقل قوةً، ومزاياها قليلة",
+        "أقوى تأثيراً، ومزاياها كبيرة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient with established hypertension restricts salt and exercises regularly. This may mainly:",
+      "ar": "مريض لديه ارتفاع ضغط الدم المؤكد (established hypertension) يقلّل الملح ويمارس الرياضة بانتظام. قد يساعد هذا أساساً على:",
+      "options_en": [
+        "Reduce the dose or number of drugs required",
+        "Have no effect on blood pressure",
+        "Remove the need for drug therapy",
+        "Increase the dose of drugs required"
+      ],
+      "options_ar": [
+        "تقليل جرعة الأدوية أو عددها المطلوب",
+        "عدم التأثير في ضغط الدم",
+        "إلغاء الحاجة إلى العلاج الدوائي",
+        "زيادة جرعة الأدوية المطلوبة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which set completes diastolic BP measurement at one visit?",
+      "ar": "أي مجموعة تُكمل قياس ضغط الدم الانبساطي (diastolic BP) في زيارة واحدة؟",
+      "options_en": [
+        "One systolic measurement",
+        "Two systolic measurements",
+        "Two diastolic measurements",
+        "One diastolic measurement"
+      ],
+      "options_ar": [
+        "قياس انقباضي واحد",
+        "قياسان انقباضيان",
+        "قياسان انبساطيان",
+        "قياس انبساطي واحد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient had two diastolic BP measurements last visit and one today. Today's assessment is:",
+      "ar": "أُخذ للمريض قياسان لضغط الدم الانبساطي (diastolic BP) في الزيارة الماضية وقياس واحد اليوم. تقييم اليوم:",
+      "options_en": [
+        "Incomplete; needs a second measurement today",
+        "Incomplete; needs two systolic measurements today",
+        "Complete; one suffices at follow-up",
+        "Complete; last visit counts for today"
+      ],
+      "options_ar": [
+        "غير مكتمل؛ يحتاج قياساً ثانياً اليوم",
+        "غير مكتمل؛ يحتاج قياسين انقباضيين اليوم",
+        "مكتمل؛ قياس واحد يكفي في المتابعة",
+        "مكتمل؛ الزيارة الماضية تكفي لليوم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Two diastolic BP measurements are required at ___.",
+      "ar": "يلزم قياسان لضغط الدم الانبساطي (diastolic BP) في ___.",
+      "options_en": [
+        "each visit",
+        "the first visit only",
+        "alternate visits",
+        "the last visit only"
+      ],
+      "options_ar": [
+        "كل زيارة",
+        "الزيارة الأولى فقط",
+        "زيارات متناوبة",
+        "الزيارة الأخيرة فقط"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All are correct practice EXCEPT:",
+      "ar": "كل ما يلي صحيح ما عدا:",
+      "options_en": [
+        "Repeating diastolic measurement at each visit",
+        "Taking two diastolic measurements at follow-up",
+        "Taking two diastolic measurements today",
+        "Replacing diastolic with systolic measurements"
+      ],
+      "options_ar": [
+        "تكرار قياس ضغط الدم الانبساطي في كل زيارة",
+        "أخذ قياسين انبساطيين في المتابعة",
+        "أخذ قياسين انبساطيين اليوم",
+        "استبدال القياس الانبساطي بالقياس الانقباضي"
+      ],
+      "answer": 3
+    }
+  ]
+}

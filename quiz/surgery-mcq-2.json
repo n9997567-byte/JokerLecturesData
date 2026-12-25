@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-2",
+  "questions": [
+    {
+      "en": "Which boundaries define the oral cavity?",
+      "ar": "أيّ الحدود تُعرّف تجويف الفم (Oral Cavity)؟",
+      "options_en": [
+        "Vermilion border of the lower lip – uvula",
+        "Skin–vermilion border of the lips – hard palate",
+        "Corner of the mouth – soft palate junction",
+        "Skin–vermilion border of the lips – soft palate junction"
+      ],
+      "options_ar": [
+        "حدود الشفة الحمراء للشفة السفلى – اللهاة",
+        "الحدود بين الجلد والشفة الحمراء (Skin–Vermilion border) للشفتين – الحنك الصلب (Hard palate)",
+        "زاوية الفم – ملتقى الحنك الرخو (Soft palate)",
+        "الحدود بين الجلد والشفة الحمراء (Skin–Vermilion border) للشفتين – ملتقى الحنك الرخو (Soft palate)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Cleft lip repair is commonly performed between ___ months of age, whereas cleft palate repair is frequently performed between ___ months.",
+      "ar": "يُجرى إصلاح الشفة المشقوقة (Cleft lip) عادةً بين عمر ___ شهراً، بينما يُجرى إصلاح الحنك المشقوق (Cleft palate) غالباً بين عمر ___ شهراً.",
+      "options_en": [
+        "3–6 and 6–18",
+        "6–18 and 3–6",
+        "0–3 and 3–6",
+        "3–6 and 18–24"
+      ],
+      "options_ar": [
+        "3–6 و 6–18",
+        "6–18 و 3–6",
+        "0–3 و 3–6",
+        "3–6 و 18–24"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "At 20 weeks of gestation, an ultrasound scan is performed. Which cleft abnormality cannot be diagnosed by this antenatal scan?",
+      "ar": "في الأسبوع العشرين من الحمل، يُجرى فحص بالموجات فوق الصوتية. أيّ تشوّه شقّي لا يمكن تشخيصه بهذا المسح قبل الولادة؟",
+      "options_en": [
+        "Cleft lip and palate",
+        "Isolated cleft palate",
+        "Bilateral cleft lip",
+        "Unilateral cleft lip"
+      ],
+      "options_ar": [
+        "الشفة المشقوقة والحنك المشقوق (Cleft lip and cleft palate)",
+        "الحنك المشقوق المعزول (Isolated cleft palate)",
+        "الشفة المشقوقة ثنائية الجانب (Bilateral cleft lip)",
+        "الشفة المشقوقة أحادية الجانب (Unilateral cleft lip)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "What is the incidence of cleft lip and palate in live births?",
+      "ar": "ما معدل حدوث الشفة المشقوقة والحنك المشقوق (Cleft lip and cleft palate) في الولادات الحية؟",
+      "options_en": [
+        "1:6000",
+        "1:1000",
+        "1:600",
+        "1:100"
+      ],
+      "options_ar": [
+        "1:6000",
+        "1:1000",
+        "1:600",
+        "1:100"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A newborn drools excessively and develops cyanotic episodes when attempting to feed. What is the most likely diagnosis?",
+      "ar": "مولود حديث يسيل لعابه بكثرة ويصاب بنوبات زرقة عند محاولة الرضاعة. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Oesophageal atresia",
+        "Weak lower oesophageal sphincter",
+        "Persistent tongue ulcer",
+        "Oesophageal foreign body"
+      ],
+      "options_ar": [
+        "رتق المريء (Oesophageal atresia)",
+        "ضعف المصرة المريئية السفلية (Weak lower oesophageal sphincter)",
+        "قرحة لسان مستمرة (Persistent tongue ulcer)",
+        "جسم غريب في المريء (Oesophageal foreign body)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Loss of lower oesophageal sphincter (LOS) function most increases the risk of which complication during induction of anesthesia?",
+      "ar": "فقدان وظيفة المصرة المريئية السفلية (Lower oesophageal sphincter - LOS) يزيد خطر أي مضاعفة أكثر أثناء بدء التخدير (Induction of anesthesia)؟",
+      "options_en": [
+        "Bronchospasm",
+        "Laryngospasm",
+        "Regurgitation and aspiration",
+        "Atelectasis"
+      ],
+      "options_ar": [
+        "تشنّج القصبات (Bronchospasm)",
+        "تشنّج الحنجرة (Laryngospasm)",
+        "القلس (Regurgitation) والاستنشاق الرئوي (Aspiration)",
+        "الانخماص الرئوي (Atelectasis)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "All of the following are persistent features of tongue cancer EXCEPT:",
+      "ar": "كل ما يلي من المظاهر المستمرة لسرطان اللسان (Tongue cancer) ما عدا:",
+      "options_en": [
+        "Drooling and cyanotic episodes on feeding",
+        "Bleeding from the tongue with no apparent cause",
+        "Persistent tongue ulcer",
+        "Persistent red or white patch"
+      ],
+      "options_ar": [
+        "سيلان اللعاب ونوبات زرقة عند محاولة الرضاعة (Drooling and cyanotic episodes on feeding)",
+        "نزف من اللسان دون سبب ظاهر (Bleeding from the tongue with no apparent cause)",
+        "قرحة لسان مستمرة (Persistent tongue ulcer)",
+        "بقعة حمراء أو بيضاء مستمرة (Persistent red or white patch)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "An infant with oesophageal atresia cannot feed safely. Repair is usually performed ___ after birth.",
+      "ar": "رضيع مصاب برتق المريء (Oesophageal atresia) لا يستطيع الرضاعة بأمان. يُجرى الإصلاح عادةً ___ بعد الولادة.",
+      "options_en": [
+        "After one year",
+        "A day or two",
+        "After six months",
+        "After one week"
+      ],
+      "options_ar": [
+        "بعد سنة واحدة (After one year)",
+        "بعد يوم أو يومين (A day or two)",
+        "بعد ستة أشهر (After six months)",
+        "بعد أسبوع واحد (After one week)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A maternity unit records 6,000 live births in one year. How many infants with cleft lip and palate are expected?",
+      "ar": "سجّلت وحدة ولادة 6,000 ولادة حيّة في سنة واحدة. كم عدد الرضّع المتوقَّع إصابتهم بالشفة المشقوقة والحنك المشقوق (Cleft lip and palate)؟",
+      "options_en": [
+        "60",
+        "6",
+        "10",
+        "1"
+      ],
+      "options_ar": [
+        "60",
+        "6",
+        "10",
+        "1"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "In 5,000 live births, the expected number of infants with isolated cleft palate is ___.",
+      "ar": "في 5,000 ولادة حيّة، يكون العدد المتوقَّع للرضّع المصابين بالحنك المشقوق المعزول (Isolated cleft palate) هو ___.",
+      "options_en": [
+        "10",
+        "2",
+        "1",
+        "5"
+      ],
+      "options_ar": [
+        "10",
+        "2",
+        "1",
+        "5"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 12-month-old infant with isolated cleft palate is scheduled for surgical repair. Which age range is the usual timing for cleft palate repair?",
+      "ar": "حُدِّد موعد لرضيع عمره 12 شهرًا مصاب بالحنك المشقوق المعزول (Isolated cleft palate) لإجراء الإصلاح الجراحي. ما الفئة العمرية المعتادة لتوقيت إصلاح الحنك المشقوق؟",
+      "options_en": [
+        "24 to 36 months",
+        "3 to 6 months",
+        "6 to 18 months",
+        "18 to 24 months"
+      ],
+      "options_ar": [
+        "من 24 إلى 36 شهرًا",
+        "من 3 إلى 6 أشهر",
+        "من 6 إلى 18 شهرًا",
+        "من 18 إلى 24 شهرًا"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A newborn with cleft lip and palate develops intermittent airway obstruction. How should the baby be nursed?",
+      "ar": "أصيب مولود جديد بالشفة المشقوقة والحنك المشقوق (Cleft lip and palate) بانسداد متقطّع في مجرى الهواء. كيف ينبغي تنويم الطفل؟",
+      "options_en": [
+        "Right lateral",
+        "Left lateral",
+        "Supine",
+        "Prone"
+      ],
+      "options_ar": [
+        "على الجانب الأيمن (Right lateral)",
+        "على الجانب الأيسر (Left lateral)",
+        "على الظهر (Supine)",
+        "على البطن (Prone)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "The oesophagus is approximately 25 cm long. What is its approximate distance from the upper incisors?",
+      "ar": "يبلغ طول المريء (oesophagus) نحو 25 سم. فما المسافة التقريبية من القواطع العلوية (upper incisors)؟",
+      "options_en": [
+        "20 cm",
+        "40 cm",
+        "30 cm",
+        "50 cm"
+      ],
+      "options_ar": [
+        "20 سم",
+        "40 سم",
+        "30 سم",
+        "50 سم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient swallows only with great effort but reports no pain. Which term describes this symptom?",
+      "ar": "يستطيع المريض البلع فقط بجهد كبير دون أن يشكو من ألم. ما المصطلح الذي يصف هذا العرض؟",
+      "options_en": [
+        "Odynophagia",
+        "Dysphagia",
+        "Reflux",
+        "Vomiting"
+      ],
+      "options_ar": [
+        "ألم البلع (Odynophagia)",
+        "عسر البلع (Dysphagia)",
+        "الارتجاع (Reflux)",
+        "التقيؤ (Vomiting)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which investigation is used to diagnose oesophageal motility disorders?",
+      "ar": "ما الفحص المستخدم لتشخيص اضطرابات حركة المريء (oesophagus)؟",
+      "options_en": [
+        "Manometry",
+        "Ultrasound scan",
+        "Endoscopy",
+        "Barium swallow"
+      ],
+      "options_ar": [
+        "قياس ضغط المريء (Manometry)",
+        "التصوير بالموجات فوق الصوتية (Ultrasound scan)",
+        "التنظير الداخلي (Endoscopy)",
+        "بلعة الباريوم (Barium swallow)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "An infant has oesophageal atresia with a distal tracheo-oesophageal fistula. When is surgical repair usually performed?",
+      "ar": "يعاني رضيع من رتق المريء (oesophageal atresia) مع ناسور رغامي مريئي سفلي (distal tracheo-oesophageal fistula). متى يُجرى الإصلاح الجراحي عادةً؟",
+      "options_en": [
+        "At birth",
+        "A day or two after birth",
+        "After one week",
+        "After one month"
+      ],
+      "options_ar": [
+        "عند الولادة",
+        "بعد يوم أو يومين من الولادة",
+        "بعد أسبوع واحد",
+        "بعد شهر واحد"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "An antenatal ultrasound scan after 18 weeks is normal. Which defect may still be present undetected?",
+      "ar": "فحص الموجات فوق الصوتية (ultrasound scan) قبل الولادة بعد الأسبوع 18 طبيعي. ما العيب الذي قد يكون موجوداً دون اكتشاف؟",
+      "options_en": [
+        "Isolated cleft palate",
+        "Cleft lip and palate",
+        "Bilateral cleft lip",
+        "Unilateral cleft lip"
+      ],
+      "options_ar": [
+        "الحنك المشقوق المعزول (isolated cleft palate)",
+        "الشفة المشقوقة والحنك المشقوق (cleft lip and palate)",
+        "الشفة المشقوقة ثنائية الجانب (bilateral cleft lip)",
+        "الشفة المشقوقة أحادية الجانب (unilateral cleft lip)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All of the following contribute to cleft lip and palate EXCEPT:",
+      "ar": "كل ما يلي يسهم في حدوث الشفة المشقوقة والحنك المشقوق (cleft lip and palate) ما عدا:",
+      "options_en": [
+        "Penicillin",
+        "Steroids",
+        "Phenytoin",
+        "Diazepam"
+      ],
+      "options_ar": [
+        "البنسلين (penicillin)",
+        "الستيرويدات (steroids)",
+        "الفينيتوين (phenytoin)",
+        "الديازيبام (diazepam)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 2-month-old infant with cleft lip is scheduled for repair. When should surgery be performed?",
+      "ar": "رضيع عمره شهران مصاب بالشفة المشقوقة (cleft lip) ومجدول لإصلاحها. متى يجب إجراء الجراحة؟",
+      "options_en": [
+        "After 18 months",
+        "At 6-18 months",
+        "At 3-6 months",
+        "Now, at 2 months"
+      ],
+      "options_ar": [
+        "بعد عمر 18 شهراً",
+        "في عمر 6-18 شهراً",
+        "في عمر 3-6 أشهر",
+        "الآن، في عمر شهرين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Intermittent airway obstruction in a baby with cleft lip and palate is managed by nursing the baby ___.",
+      "ar": "يُعالَج انسداد مجرى الهواء المتقطع (intermittent airway obstruction) لدى طفل مصاب بالشفة المشقوقة والحنك المشقوق (cleft lip and palate) بتنويم الطفل ___.",
+      "options_en": [
+        "Head-down",
+        "Left lateral",
+        "Prone",
+        "Supine"
+      ],
+      "options_ar": [
+        "ورأسه إلى الأسفل (head-down)",
+        "على الجانب الأيسر (left lateral)",
+        "على بطنه (prone)",
+        "على ظهره (supine)"
+      ],
+      "answer": 2
+    }
+  ]
+}

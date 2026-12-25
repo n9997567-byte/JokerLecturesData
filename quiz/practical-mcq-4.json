@@ -1,0 +1,260 @@
+{
+  "id": "practical-mcq-4",
+  "questions": [
+    {
+      "en": "A 50-year-old man under general anesthesia has a 1.5°C core temperature fall within 25 minutes of induction. What is the most likely cause?",
+      "ar": "رجل عمره 50 سنة تحت التخدير العام انخفضت حرارته المركزية 1.5°م خلال 25 دقيقة من بدء التخدير. ما السبب الأرجح؟",
+      "options_en": [
+        "Increased posterior hypothalamic heat production",
+        "Peripheral vasodilatation and heat redistribution",
+        "Haemolysis of red blood cells",
+        "Peripheral vasoconstriction and heat retention"
+      ],
+      "options_ar": [
+        "زيادة إنتاج الحرارة في الوطاء الخلفي",
+        "توسّع الأوعية المحيطية وإعادة توزيع الحرارة",
+        "انحلال كريات الدم الحمراء",
+        "تضيّق الأوعية المحيطية واحتباس الحرارة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 34-year-old woman needs warmed blood during surgery. To avoid significant haemolysis and osmotic impairment of red cells, at what temperature should blood reach her?",
+      "ar": "امرأة عمرها 34 سنة تحتاج دماً مدفّأً أثناء العملية. لتجنّب انحلال الدم والخلل الأسموزي لكريات الدم الحمراء، بأي درجة حرارة يجب أن يصلها الدم؟",
+      "options_en": [
+        "37°C",
+        "41°C",
+        "35°C",
+        "39°C"
+      ],
+      "options_ar": [
+        "37°م",
+        "41°م",
+        "35°م",
+        "39°م"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "During setup of a dry heat warmer, the primed PVC bag is sandwiched between plates. Why must the door remain closed?",
+      "ar": "أثناء تجهيز مدفئ الحرارة الجافة، يوضع كيس PVC المجهّز بالسائل بين اللوحين. لماذا يجب إبقاء الباب مغلقاً؟",
+      "options_en": [
+        "PVC bag causes red-cell haemolysis",
+        "Bag swells, preventing door closure",
+        "Bag cools, stopping blood flow",
+        "Plates stop heating both sides"
+      ],
+      "options_ar": [
+        "يسبب كيس PVC انحلال الكريات",
+        "ينتفخ الكيس فيمنع إغلاق الباب",
+        "يبرد الكيس فيوقف تدفق الدم",
+        "يتوقف تسخين اللوحين من الجانبين"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient's core temperature stays 36.5–37.5°C despite environmental change, while skin temperature varies. Where is the central regulating mechanism?",
+      "ar": "تبقى حرارة مريض المركزية 36.5–37.5°م رغم تغيّر البيئة، بينما تتغيّر حرارة جلده. أين توجد آلية التنظيم المركزية؟",
+      "options_en": [
+        "Peripheral skin of body",
+        "Deep tissues of body",
+        "Anterior hypothalamus of brain",
+        "Posterior hypothalamus of brain"
+      ],
+      "options_ar": [
+        "جلد الجسم المحيطي",
+        "الأنسجة العميقة في الجسم",
+        "الوطاء الأمامي في الدماغ",
+        "الوطاء الخلفي في الدماغ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old woman in recovery receives a slow blood transfusion through an inline fluid warmer. Why is this device suitable here?",
+      "ar": "امرأة عمرها 70 سنة في غرفة الإفاقة تتلقى نقل دم بطيء عبر مدفئ السوائل المضمّن في الخط (inline fluid warmer). لماذا يناسب هذا الجهاز حالتها؟",
+      "options_en": [
+        "Effective without any infusion set",
+        "Effective for slow infusion rates",
+        "Effective only outside recovery rooms",
+        "Effective only for rapid infusion rates"
+      ],
+      "options_ar": [
+        "فعال من دون مجموعة تسريب",
+        "فعال لمعدلات التسريب البطيئة",
+        "فعال فقط خارج غرف الإفاقة",
+        "فعال فقط لمعدلات التسريب السريعة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old man in theatre receives intravenous fluids through an inline fluid warmer. Where should the device be placed?",
+      "ar": "رجل عمره 55 سنة في غرفة العمليات يتلقى سوائل وريدية عبر مدفئ السوائل المضمّن في الخط (inline fluid warmer). أين يجب وضع الجهاز؟",
+      "options_en": [
+        "Only beside the fluid bag",
+        "As far from patient as possible",
+        "Only outside the operating theatre",
+        "As near the patient as possible"
+      ],
+      "options_ar": [
+        "بجانب كيس السوائل فقط",
+        "بعيداً عن المريض قدر الإمكان",
+        "خارج غرفة العمليات فقط",
+        "قريباً من المريض قدر الإمكان"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Where is an inline fluid warmer particularly useful for slow blood transfusions?",
+      "ar": "أين يفيد مدفئ السوائل المضمّن في الخط (inline fluid warmer) خصوصاً لنقل الدم البطيء؟",
+      "options_en": [
+        "Wards only, never operating theatres",
+        "Operating theatres only, never recovery",
+        "Recovery rooms only, never wards",
+        "Theatres, recovery rooms and wards"
+      ],
+      "options_ar": [
+        "الردهات فقط دون غرف العمليات",
+        "غرف العمليات فقط دون الإفاقة",
+        "غرف الإفاقة فقط دون الردهات",
+        "غرف العمليات والإفاقة والردهات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 62-year-old woman undergoes surgery with an inline fluid warmer in use. Which warming method may accompany it intraoperatively?",
+      "ar": "امرأة عمرها 62 سنة تخضع لعملية جراحية مع استخدام مدفئ السوائل المضمّن في الخط (inline fluid warmer). ما طريقة التدفئة التي قد ترافقه أثناء العملية؟",
+      "options_en": [
+        "Still air warming",
+        "Cold air warming",
+        "Room air warming only",
+        "Forced air warming"
+      ],
+      "options_ar": [
+        "التدفئة بالهواء الساكن",
+        "التدفئة بالهواء البارد",
+        "تدفئة هواء الغرفة فقط",
+        "التدفئة بالهواء القسري"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man is 25 minutes into general anesthesia and his core temperature has fallen 1.5°C. What is the main mechanism?",
+      "ar": "رجل عمره 60 سنة، بعد 25 دقيقة من التخدير العام انخفضت حرارته المركزية 1.5°م. ما الآلية الرئيسية؟",
+      "options_en": [
+        "Peripheral vasoconstriction and heat retention",
+        "Peripheral vasodilatation and heat redistribution",
+        "Peripheral vasodilatation without heat redistribution",
+        "Peripheral vasoconstriction with heat redistribution"
+      ],
+      "options_ar": [
+        "تضيّق الأوعية المحيطية واحتجاز الحرارة",
+        "توسّع الأوعية المحيطية وإعادة توزيع الحرارة",
+        "توسّع الأوعية المحيطية دون إعادة التوزيع",
+        "تضيّق الأوعية المحيطية مع إعادة التوزيع"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old woman receives warmed blood during surgery to avoid significant haemolysis. What delivery temperature should be aimed for?",
+      "ar": "امرأة عمرها 45 سنة تتلقى دماً مدفّأً أثناء العملية لتجنّب انحلال دم مهم. ما درجة حرارة الإيصال المستهدفة؟",
+      "options_en": [
+        "36.5°C",
+        "37°C",
+        "37.5°C",
+        "35°C"
+      ],
+      "options_ar": [
+        "36.5°م",
+        "37°م",
+        "37.5°م",
+        "35°م"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Core temperature, from deep tissues, is normally maintained in which range and by which centre?",
+      "ar": "تُحفظ حرارة الجسم المركزية، أي حرارة الأنسجة العميقة، ضمن أي نطاق وبأي مركز؟",
+      "options_en": [
+        "36.5–37.5°C, anterior hypothalamus",
+        "36.5–37.5°C, posterior hypothalamus",
+        "37.5–38.5°C, posterior hypothalamus",
+        "35.5–36.5°C, posterior hypothalamus"
+      ],
+      "options_ar": [
+        "36.5–37.5°م، الوطاء الأمامي",
+        "36.5–37.5°م، الوطاء الخلفي",
+        "37.5–38.5°م، الوطاء الخلفي",
+        "35.5–36.5°م، الوطاء الخلفي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A technician primes the channelled PVC bag between the two plates of a dry heat warmer, then opens the door. What problem is expected?",
+      "ar": "جهّز فنّي كيس PVC ذا القنوات بين لوحي مدفّئ الحرارة الجافة ثم فتح الباب. ما المشكلة المتوقعة؟",
+      "options_en": [
+        "Swollen bag prevents door closure",
+        "Swollen bag improves door closure",
+        "Cooled bag prevents door closure",
+        "Shrunken bag prevents door closure"
+      ],
+      "options_ar": [
+        "ينتفخ الكيس فيمنع إغلاق الباب",
+        "ينتفخ الكيس فيحسّن إغلاق الباب",
+        "يبرد الكيس فيمنع إغلاق الباب",
+        "ينكمش الكيس فيمنع إغلاق الباب"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man needs large, rapid intravenous therapy during surgery. Which setup delivers warm fluid quickly?",
+      "ar": "رجل عمره 40 سنة يحتاج علاجاً وريدياً كبيراً وسريعاً أثناء الجراحة. أي إعداد يوصل السائل الدافئ بسرعة؟",
+      "options_en": [
+        "Pressurized 300 mmHg; countercurrent 40°C",
+        "Pressurized 40 mmHg; countercurrent 42°C",
+        "Pressurized 300 mmHg; countercurrent 37°C",
+        "Pressurized 300 mmHg; countercurrent 42°C"
+      ],
+      "options_ar": [
+        "ضغط 300 ملم زئبق؛ تدوير معاكس 40°م",
+        "ضغط 40 ملم زئبق؛ تدوير معاكس 42°م",
+        "ضغط 300 ملم زئبق؛ تدوير معاكس 37°م",
+        "ضغط 300 ملم زئبق؛ تدوير معاكس 42°م"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old woman receives intravenous fluid through coaxial tubing extending to her cannula. Why does this extension preserve fluid warmth?",
+      "ar": "امرأة عمرها 60 سنة تتلقى سائلاً وريدياً بأنبوب محوري (coaxial) يمتد حتى القنية. لماذا يحافظ هذا الامتداد على دفء السائل؟",
+      "options_en": [
+        "It pressurizes fluid to 300 mmHg",
+        "It heats water to 42°C",
+        "It mixes fluid with heated water",
+        "It reduces heat loss at room temperature"
+      ],
+      "options_ar": [
+        "يضغط السائل إلى 300 ملم زئبق",
+        "يسخّن الماء إلى 42°م",
+        "يخلط السائل بالماء المسخّن",
+        "يقلل فقدان الحرارة عند حرارة الغرفة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In a coaxial warmer, how is intravenous fluid warmed without contacting circulating water?",
+      "ar": "في المدفئ المحوري (coaxial)، كيف يُدفَّأ السائل الوريدي دون ملامسة ماء التدوير؟",
+      "options_en": [
+        "Heated water mixes with intravenous fluid",
+        "Heated 40°C water fills inner tubing",
+        "Intravenous fluid circulates through outer tubing",
+        "Heated 40°C water surrounds inner tubing"
+      ],
+      "options_ar": [
+        "الماء المسخّن يختلط بالسائل الوريدي",
+        "ماء مسخّن 40°م يملأ الأنبوب الداخلي",
+        "السائل الوريدي يدور في الأنبوب الخارجي",
+        "ماء مسخّن 40°م يحيط بالأنبوب الداخلي"
+      ],
+      "answer": 3
+    }
+  ]
+}

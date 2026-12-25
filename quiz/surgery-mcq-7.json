@@ -1,0 +1,515 @@
+{
+  "id": "surgery-mcq-7",
+  "questions": [
+    {
+      "en": "A 24-year-old man has blunt trauma to the left upper abdomen. Which splenic injury should be considered first?",
+      "ar": "رجل عمره 24 سنة تعرّض لرضّ غير نافذ في أعلى البطن الأيسر. ما إصابة الطحال التي يجب التفكير بها أولاً؟",
+      "options_en": [
+        "Splenic rupture",
+        "Splenomegaly",
+        "Accessory spleen",
+        "Splenic agenesis"
+      ],
+      "options_ar": [
+        "تمزّق الطحال",
+        "تضخّم الطحال",
+        "طحال إضافي",
+        "عدم تكوّن الطحال"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which weight range is normal for an adult spleen?",
+      "ar": "ما مجال الوزن الطبيعي لطحال البالغ؟",
+      "options_en": [
+        "75–250 g",
+        "10–30 g",
+        "300–450 g",
+        "40–70 g"
+      ],
+      "options_ar": [
+        "75–250 غراماً",
+        "10–30 غراماً",
+        "300–450 غراماً",
+        "40–70 غراماً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Red cells have particulate inclusions removed in the spleen, then return repaired to circulation. Which function is this?",
+      "ar": "تُزال الشوائب الجسيمية من كريات الدم الحمراء في الطحال، ثم تعود مُصلَحة إلى الدوران. ما هذه الوظيفة؟",
+      "options_en": [
+        "Immune function",
+        "Filtering",
+        "Pitting",
+        "Reservoir function"
+      ],
+      "options_ar": [
+        "الوظيفة المناعية",
+        "الترشيح",
+        "التنقية (pitting)",
+        "وظيفة الخزن"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A plain radiograph incidentally shows multiple areas of splenic calcification. Which diagnosis does this pattern suggest?",
+      "ar": "أظهرت صورة شعاعية بسيطة بالصدفة مناطق متعددة من تكلس الطحال. ما التشخيص الذي يقترحه هذا النمط؟",
+      "options_en": [
+        "Old splenic infarct",
+        "Splenic tuberculosis",
+        "Splenic artery aneurysm",
+        "Hydatid disease"
+      ],
+      "options_ar": [
+        "احتشاء طحالي قديم",
+        "سلّ الطحال",
+        "أمّ دم الشريان الطحالي",
+        "الداء العداري"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A child with congenital heart disease has no spleen. In what percentage of such children is splenic agenesis present?",
+      "ar": "طفل مصاب بمرض قلب خلقي وليس لديه طحال. ما نسبة وجود عدم تكوّن الطحال (splenic agenesis) لدى هؤلاء الأطفال؟",
+      "options_en": [
+        "30%",
+        "10%",
+        "80%",
+        "50%"
+      ],
+      "options_ar": [
+        "30٪",
+        "10٪",
+        "80٪",
+        "50٪"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient's disease persists after splenectomy. Which missed structure most likely explains this?",
+      "ar": "استمر مرض مريض بعد استئصال الطحال. ما البنية التي فاتت على الأرجح وتفسّر ذلك؟",
+      "options_en": [
+        "Left hemidiaphragm",
+        "Tail of pancreas",
+        "Gastric fundus",
+        "Accessory spleen (splenunculus)"
+      ],
+      "options_ar": [
+        "الحجاب الحاجز الأيسر",
+        "ذيل البنكرياس",
+        "قاع المعدة",
+        "طحال إضافي (splenunculus)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "An adult with splenomegaly is suspected to have leukaemia. Which examination establishes the diagnosis?",
+      "ar": "يُشتبه بإصابة بالغ لديه تضخّم طحال بابيضاض الدم (leukaemia). ما الفحص الذي يثبت التشخيص؟",
+      "options_en": [
+        "Plain abdominal radiograph",
+        "Blood or marrow film",
+        "Platelet count alone",
+        "Splenic calcification pattern"
+      ],
+      "options_ar": [
+        "صورة بطن شعاعية بسيطة",
+        "مسحة دم أو نخاع",
+        "عدد الصفيحات وحده",
+        "نمط تكلس الطحال"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 32-year-old woman has purpuric patches, epistaxis, and a low platelet count. Which mechanism causes her platelet loss?",
+      "ar": "امرأة عمرها 32 سنة لديها بقع فرفرية ورعاف ونقص صفيحات. ما آلية فقدان الصفيحات لديها؟",
+      "options_en": [
+        "Antibodies against platelet membrane glycoproteins",
+        "Antibodies against red-cell membrane glycoproteins",
+        "Loss of red-cell reservoir function",
+        "Failure of specific IgM production"
+      ],
+      "options_ar": [
+        "أجسام مضادة لبروتينات غشاء الصفيحات السكرية",
+        "أجسام مضادة لبروتينات غشاء الكريات الحمراء",
+        "فقدان وظيفة خزن الكريات الحمراء",
+        "فشل إنتاج IgM النوعي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 28-year-old woman has menorrhagia and prolonged bleeding from minor wounds. Coagulation is normal, platelets are reduced, and marrow megakaryocytes are plentiful; why does she bleed?",
+      "ar": "امرأة عمرها 28 سنة لديها غزارة طمث ونزف طويل من جروح صغيرة. التخثر طبيعي والصفيحات منخفضة وصانعات الصفيحات بالنخاع وفيرة؛ لماذا تنزف؟",
+      "options_en": [
+        "Abnormal coagulation factor function",
+        "Reduced circulating platelet number",
+        "Excess spherocytic red cells",
+        "Absent marrow megakaryocytes"
+      ],
+      "options_ar": [
+        "خلل عمل عوامل التخثر",
+        "انخفاض عدد الصفيحات بالدم",
+        "زيادة الكريات الحمر الكروية",
+        "غياب صانعات الصفيحات بالنخاع"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 35-year-old man with low platelets relapses twice during corticosteroid therapy. Why is splenectomy now usually recommended?",
+      "ar": "رجل عمره 35 سنة لديه انخفاض بالصفيحات وانتكس مرتين أثناء العلاج بالكورتيكوستيرويدات. لماذا يُنصح عادة باستئصال الطحال الآن؟",
+      "options_en": [
+        "Spontaneous regression in childhood",
+        "Repeated relapse despite corticosteroids",
+        "Absent splenomegaly and jaundice",
+        "Normal platelet count recovery"
+      ],
+      "options_ar": [
+        "تراجع تلقائي في الطفولة",
+        "انتكاس متكرر رغم الكورتيكوستيرويدات",
+        "غياب تضخم الطحال واليرقان",
+        "عودة عدد الصفيحات طبيعياً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 4-year-old with hereditary spherocytosis has mild jaundice, anaemia, splenomegaly and gallstones. Why delay splenectomy until age six?",
+      "ar": "طفل عمره 4 سنوات لديه كثرة الكريات الكروية الوراثية (hereditary spherocytosis) ويرقان خفيف وفقر دم وتضخم طحال وحصيات مرارة. لماذا يُؤجَّل استئصال الطحال لعمر ست سنوات؟",
+      "options_en": [
+        "Avoid long-term corticosteroid complications",
+        "Allow gallstones to disappear spontaneously",
+        "Reduce post-splenectomy infection risk",
+        "Prevent spherocytic red cells forming"
+      ],
+      "options_ar": [
+        "تجنّب مضاعفات الكورتيكوستيرويدات الطويلة",
+        "السماح باختفاء حصيات المرارة تلقائياً",
+        "تقليل خطر العدوى بعد الاستئصال",
+        "منع تكوّن الكريات الحمر الكروية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "How is hereditary spherocytosis inherited, and which red-cell form characterizes it?",
+      "ar": "كيف تُورَث كثرة الكريات الكروية الوراثية، وما شكل الكريات الحمر المميز لها؟",
+      "options_en": [
+        "Autosomal dominant; normal red cells",
+        "Autosomal recessive; absent red cells",
+        "Autosomal dominant; spherocytic red cells",
+        "Autosomal recessive; spherocytic red cells"
+      ],
+      "options_ar": [
+        "سائدة جسدية؛ كريات حمر طبيعية",
+        "متنحية جسدية؛ غياب الكريات الحمر",
+        "سائدة جسدية؛ كريات حمر كروية",
+        "متنحية جسدية؛ كريات حمر كروية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old taking alpha-methyldopa develops anaemia from acquired autoimmune haemolytic anaemia. What mechanism directly causes the anaemia?",
+      "ar": "مريض عمره 50 سنة يأخذ ألفا-ميثيلدوبا (alpha-methyldopa) وأصيب بفقر دم انحلالي مناعي ذاتي مكتسب. ما الآلية المباشرة لفقر الدم؟",
+      "options_en": [
+        "Defective haemoglobin peptide-chain synthesis",
+        "Reduced platelet production in marrow",
+        "Reduced red-cell survival",
+        "Crystallisation of haemoglobin S"
+      ],
+      "options_ar": [
+        "خلل تصنيع سلاسل الببتيد بالهيموغلوبين",
+        "انخفاض إنتاج الصفيحات بالنخاع",
+        "قِصَر بقاء الكريات الحمر",
+        "تبلور الهيموغلوبين S"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "When should splenectomy be considered in acquired autoimmune haemolytic anaemia despite its acute self-limiting course?",
+      "ar": "متى يُنظر في استئصال الطحال بفقر الدم الانحلالي المناعي الذاتي المكتسب رغم مساره الحاد المحدود ذاتياً؟",
+      "options_en": [
+        "Platelet count remains low",
+        "Frequent blood transfusion required",
+        "Corticosteroids ineffective or contraindicated",
+        "Age under six years"
+      ],
+      "options_ar": [
+        "بقاء عدد الصفيحات منخفضاً",
+        "الحاجة المتكررة لنقل الدم",
+        "الكورتيكوستيرويدات غير فعالة أو ممنوعة",
+        "العمر أقل من ست سنوات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 10-month-old with thalassaemia major has chronic anaemia, jaundice, splenomegaly and retarded growth. What underlying defect causes this?",
+      "ar": "رضيع عمره 10 أشهر لديه ثلاسيميا كبرى (thalassaemia major) وفقر دم مزمن ويرقان وتضخم طحال وتأخر نمو. ما الخلل الأساسي المسبب؟",
+      "options_en": [
+        "Defective haemoglobin peptide-chain synthesis",
+        "Autosomal dominant spherocytic cells",
+        "Plentiful marrow megakaryocytes present",
+        "HbS crystallisation at low oxygen"
+      ],
+      "options_ar": [
+        "خلل تصنيع سلاسل ببتيد الهيموغلوبين",
+        "كريات كروية بوراثة سائدة جسدية",
+        "وفرة صانعات الصفيحات في النخاع",
+        "تبلور HbS عند انخفاض الأوكسيجين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 22-year-old with sickle cell disease has falling blood oxygen tension during induction. Why is this especially hazardous?",
+      "ar": "مريض عمره 22 سنة لديه فقر الدم المنجلي (sickle cell disease) وانخفض توتر الأوكسيجين بالدم أثناء بدء التخدير. لماذا هذا خطير خصوصاً؟",
+      "options_en": [
+        "Marrow megakaryocytes disappear",
+        "Platelet count falls sharply",
+        "Haemoglobin peptide synthesis stops",
+        "Haemoglobin S crystallises"
+      ],
+      "options_ar": [
+        "تختفي صانعات الصفيحات من النخاع",
+        "ينخفض عدد الصفيحات كثيراً",
+        "يتوقف تصنيع ببتيد الهيموغلوبين",
+        "يتبلور الهيموغلوبين S"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 34-year-old woman with ulcerative colitis presents during a flare-up. Which treatment is the mainstay for this flare-up?",
+      "ar": "امرأة عمرها 34 سنة لديها التهاب القولون التقرّحي (ulcerative colitis) وجاءت أثناء نوبة تفاقم. ما العلاج الأساسي لهذه النوبة؟",
+      "options_en": [
+        "Corticosteroids",
+        "5-aminosalicylic acid derivatives",
+        "Azathioprine",
+        "Cyclosporine"
+      ],
+      "options_ar": [
+        "الكورتيكوستيرويدات",
+        "مشتقات حمض 5-أمينوساليسيليك",
+        "أزاثيوبرين",
+        "سيكلوسبورين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man with ulcerative colitis stays in remission only on substantial corticosteroid doses. Which drugs can maintain remission as steroid-sparing agents?",
+      "ar": "رجل عمره 45 سنة لديه التهاب القولون التقرّحي، ويبقى في هدأة فقط بجرعات كبيرة من الكورتيكوستيرويدات. أي أدوية تحافظ على الهدأة وتقلّل الحاجة للستيرويدات؟",
+      "options_en": [
+        "Topical corticosteroids alone",
+        "5-ASA derivatives alone",
+        "Higher corticosteroid doses",
+        "Azathioprine or cyclosporine"
+      ],
+      "options_ar": [
+        "كورتيكوستيرويدات موضعية فقط",
+        "مشتقات 5-ASA فقط",
+        "جرعات أعلى من الكورتيكوستيرويدات",
+        "أزاثيوبرين أو سيكلوسبورين"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "How can 5-aminosalicylic acid (5-ASA) derivatives be given in ulcerative colitis?",
+      "ar": "كيف يمكن إعطاء مشتقات حمض 5-أمينوساليسيليك (5-ASA) في التهاب القولون التقرّحي؟",
+      "options_en": [
+        "Rectally only",
+        "Systemically only",
+        "Rectally or systemically",
+        "Neither rectally nor systemically"
+      ],
+      "options_ar": [
+        "عبر المستقيم فقط",
+        "جهازياً فقط",
+        "عبر المستقيم أو جهازياً",
+        "لا عبر المستقيم ولا جهازياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 29-year-old man has severe, fulminating ulcerative colitis failing to respond to medical therapy. What is the indicated next step?",
+      "ar": "رجل عمره 29 سنة لديه التهاب قولون تقرّحي شديد وسريع التدهور لا يستجيب للعلاج الطبي. ما الخطوة التالية المناسبة؟",
+      "options_en": [
+        "Add topical corticosteroids only",
+        "Continue same medical therapy",
+        "Add 5-ASA derivatives only",
+        "Surgery"
+      ],
+      "options_ar": [
+        "إضافة كورتيكوستيرويدات موضعية فقط",
+        "الاستمرار بالعلاج الطبي نفسه",
+        "إضافة مشتقات 5-ASA فقط",
+        "الجراحة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 58-year-old woman with chronic ulcerative colitis develops neoplastic change. Which management is indicated?",
+      "ar": "امرأة عمرها 58 سنة لديها التهاب قولون تقرّحي مزمن وظهر لديها تغيّر ورمي. ما التدبير المناسب؟",
+      "options_en": [
+        "Azathioprine to maintain remission",
+        "Topical 5-ASA only",
+        "Corticosteroids for flare-up",
+        "Surgery"
+      ],
+      "options_ar": [
+        "أزاثيوبرين للحفاظ على الهدأة",
+        "مشتقات 5-ASA موضعية فقط",
+        "كورتيكوستيرويدات لنوبة التفاقم",
+        "الجراحة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 26-year-old woman has rectal bleeding, tenesmus and mucous discharge; ulcerative colitis is suspected. Why send stool for microbiological analysis?",
+      "ar": "امرأة عمرها 26 سنة لديها نزف مستقيمي وزحير (tenesmus) وإفراز مخاطي، ويُشتبه بالتهاب القولون التقرّحي. لماذا يُرسل البراز للتحليل الميكروبيولوجي؟",
+      "options_en": [
+        "Detect neoplastic change",
+        "Confirm crypt abscesses",
+        "Exclude infective colitides",
+        "Assess electrolyte disturbance"
+      ],
+      "options_ar": [
+        "كشف التغيّر الورمي",
+        "تأكيد خراجات الخبايا",
+        "استبعاد التهابات القولون المعدية",
+        "تقييم اضطراب الشوارد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 31-year-old man has focal chronic inflammation through all intestinal wall layers, with non-caseating giant cell granuloma. What is the diagnosis?",
+      "ar": "رجل عمره 31 سنة لديه التهاب مزمن بؤري يشمل كل طبقات جدار الأمعاء، مع ورم حبيبي بخلايا عملاقة غير متجبّن. ما التشخيص؟",
+      "options_en": [
+        "Ulcerative colitis",
+        "Acute appendicitis",
+        "Crohn's disease",
+        "Infective colitis"
+      ],
+      "options_ar": [
+        "التهاب القولون التقرّحي",
+        "التهاب الزائدة الحاد",
+        "داء كرون",
+        "التهاب القولون المعدي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which site is most commonly involved in Crohn's disease, in 60% of cases?",
+      "ar": "ما الموقع الأكثر إصابة في داء كرون (Crohn's disease)، في 60% من الحالات؟",
+      "options_en": [
+        "Appendix",
+        "Rectum",
+        "Colon",
+        "Terminal ileum"
+      ],
+      "options_ar": [
+        "الزائدة الدودية",
+        "المستقيم",
+        "القولون",
+        "اللفائفي الطرفي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old woman is scheduled for elective splenectomy and vaccination. Which vaccine is repeated every ten years, unlike pneumococcal and meningococcus C vaccines every five years?",
+      "ar": "امرأة عمرها 45 سنة مقرر لها استئصال طحال اختياري (splenectomy) وتلقي اللقاحات. أي لقاح يُكرَّر كل عشر سنوات، بخلاف لقاحي المكورات الرئوية والمكورات السحائية C كل خمس سنوات؟",
+      "options_en": [
+        "Neisseria meningitidis",
+        "Escherichia coli",
+        "Streptococcus pneumoniae",
+        "Haemophilus influenzae type B"
+      ],
+      "options_ar": [
+        "النيسرية السحائية",
+        "الإشريكية القولونية",
+        "المكورة الرئوية",
+        "المستدمية النزلية نوع B"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A healthy 30-year-old man has 1000 mL of ileal contents entering his caecum daily. About how much is normally excreted as faeces, after colonic water absorption?",
+      "ar": "رجل سليم عمره 30 سنة يدخل إلى أعوره 1000 مل من محتويات اللفائفي يومياً. كم يُطرح تقريباً مع البراز بعد امتصاص القولون للماء؟",
+      "options_en": [
+        "750–850 mL daily",
+        "150–250 mL daily",
+        "500–600 mL daily",
+        "950–1000 mL daily"
+      ],
+      "options_ar": [
+        "750–850 مل يومياً",
+        "150–250 مل يومياً",
+        "500–600 مل يومياً",
+        "950–1000 مل يومياً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During surgery, small bowel from duodenojejunal flexure to ileocaecal valve measures 600 cm; large bowel measures 1.5 m. How are these lengths interpreted?",
+      "ar": "أثناء الجراحة، طول الأمعاء الدقيقة من الثنية الاثناعشرية الصائمية إلى الصمام اللفائفي الأعوري 600 سم، وطول الأمعاء الغليظة 1.5 م. كيف تُفسَّر هذه الأطوال؟",
+      "options_en": [
+        "Large bowel abnormally long",
+        "Small bowel abnormally short",
+        "Both within expected lengths",
+        "Both outside expected lengths"
+      ],
+      "options_ar": [
+        "الأمعاء الغليظة طويلة بشكل غير طبيعي",
+        "الأمعاء الدقيقة قصيرة بشكل غير طبيعي",
+        "كلاهما ضمن الطول المتوقع",
+        "كلاهما خارج الطول المتوقع"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 22-year-old woman develops a sickling crisis after hypoxia during general anaesthesia, with splenic microinfarcts from increased viscosity. Which treatment may help the crisis?",
+      "ar": "امرأة عمرها 22 سنة أصيبت بأزمة منجلية بعد نقص الأكسجة (hypoxia) أثناء التخدير العام، مع احتشاءات طحالية دقيقة بسبب زيادة اللزوجة. أي علاج قد يساعد في الأزمة؟",
+      "options_en": [
+        "Vaccination against Hib",
+        "Platelet transfusion alone",
+        "Adequate hydration and partial exchange transfusion",
+        "Penicillin prophylaxis alone"
+      ],
+      "options_ar": [
+        "لقاح ضد Hib",
+        "نقل صفائح فقط",
+        "سوائل كافية ونقل تبادلي جزئي",
+        "وقاية بالبنسلين فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old man after splenectomy needs intravenous prophylaxis against septicaemia but is allergic to penicillin and cephalosporins. Which antibiotic is suitable?",
+      "ar": "رجل عمره 50 سنة بعد استئصال الطحال يحتاج وقاية وريدية من تسمم الدم، لكنه حساس للبنسلين والسيفالوسبورينات. أي مضاد حيوي مناسب؟",
+      "options_en": [
+        "Ceftriaxone",
+        "Chloramphenicol",
+        "Penicillin",
+        "Cefotaxime"
+      ],
+      "options_ar": [
+        "سيفترياكسون",
+        "كلورامفينيكول",
+        "بنسلين",
+        "سيفوتاكسيم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 35-year-old man loses his terminal ileum, while his jejunum remains the main site for most digestion and absorption. Which nutrient absorption is principally impaired?",
+      "ar": "رجل عمره 35 سنة فقد اللفائفي الانتهائي (terminal ileum)، وبقي الصائم الموقع الرئيسي لمعظم الهضم والامتصاص. امتصاص أي عنصر غذائي يتأثر أساساً؟",
+      "options_en": [
+        "Vitamin B12",
+        "Fat",
+        "Iron",
+        "Folate"
+      ],
+      "options_ar": [
+        "فيتامين B12",
+        "الدهون",
+        "الحديد",
+        "الفولات"
+      ],
+      "answer": 0
+    }
+  ]
+}

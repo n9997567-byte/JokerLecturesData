@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-3",
+  "questions": [
+    {
+      "en": "A 58-year-old man has burning epigastric pain worsening after meals. His ulcer is on the lesser curvature; which type and acid pattern fit?",
+      "ar": "رجل عمره 58 سنة عنده ألم شرسوفي حارق يزداد بعد الوجبات. القرحة في الانحناء الصغير للمعدة؛ أي نوع ونمط حمض يناسب؟",
+      "options_en": [
+        "Duodenal ulcer, high acid",
+        "Gastric ulcer, high acid",
+        "Gastric ulcer, normal/low acid",
+        "Duodenal ulcer, normal/low acid"
+      ],
+      "options_ar": [
+        "قرحة الاثني عشر، حمض مرتفع",
+        "قرحة معدة، حمض مرتفع",
+        "قرحة معدة، حمض طبيعي/منخفض",
+        "قرحة الاثني عشر، حمض طبيعي/منخفض"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "How does Helicobacter pylori promote peptic ulceration?",
+      "ar": "كيف تساعد الملوية البوابية (Helicobacter pylori) على حدوث القرحة الهضمية؟",
+      "options_en": [
+        "Prevents erosion by reducing gastrin",
+        "Decreases gastrin, strengthens mucosal barrier",
+        "Lowers acid secretion, improves mucosal defense",
+        "Damages mucosal barrier, increases gastrin"
+      ],
+      "options_ar": [
+        "تمنع التآكل عن طريق تقليل الغاسترين",
+        "تقلل الغاسترين وتقوي الحاجز المخاطي",
+        "تخفض إفراز الحمض وتحسن الدفاع المخاطي",
+        "تتلف الحاجز المخاطي وتزيد الغاسترين"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 65-year-old woman with peptic ulcer develops hematemesis and melena. Which complication is this, and how common is it?",
+      "ar": "امرأة عمرها 65 سنة عندها قرحة هضمية، ثم حدث قيء دموي وبراز زفتي. ما المضاعفة، وما مدى شيوعها؟",
+      "options_en": [
+        "Hemorrhage, the most common complication",
+        "Malignant transformation, most common complication",
+        "Perforation, the most common complication",
+        "Gastric outlet obstruction, most common complication"
+      ],
+      "options_ar": [
+        "النزف، المضاعفة الأكثر شيوعاً",
+        "التحول الخبيث، المضاعفة الأكثر شيوعاً",
+        "الانثقاب، المضاعفة الأكثر شيوعاً",
+        "انسداد مخرج المعدة، المضاعفة الأكثر شيوعاً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Endoscopy shows a gastric ulcer in a 62-year-old man. What is the main indication for biopsy?",
+      "ar": "أظهر التنظير الداخلي قرحة معدة عند رجل عمره 62 سنة. ما الهدف الرئيسي من أخذ الخزعة؟",
+      "options_en": [
+        "Diagnose gastric outlet obstruction",
+        "Exclude malignancy",
+        "Measure acid secretion",
+        "Confirm lesser curvature location"
+      ],
+      "options_ar": [
+        "تشخيص انسداد مخرج المعدة",
+        "استبعاد الخباثة",
+        "قياس إفراز الحمض",
+        "تأكيد موقع الانحناء الصغير"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old woman with duodenal ulcer tests positive for H. pylori. Which regimen eradicates H. pylori?",
+      "ar": "امرأة عمرها 45 سنة عندها قرحة اثني عشر وفحص الملوية البوابية إيجابي. أي علاج يقضي على الملوية البوابية؟",
+      "options_en": [
+        "PPI + amoxicillin + metronidazole",
+        "PPI + clarithromycin + amoxicillin",
+        "H₂ blocker + clarithromycin + amoxicillin",
+        "H₂ blocker + amoxicillin + metronidazole"
+      ],
+      "options_ar": [
+        "PPI + أموكسيسيلين + ميترونيدازول",
+        "PPI + كلاريثروميسين + أموكسيسيلين",
+        "حاصر H₂ + كلاريثروميسين + أموكسيسيلين",
+        "حاصر H₂ + أموكسيسيلين + ميترونيدازول"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old man has burning epigastric pain that decreases with food and high gastric acid secretion. What is the most likely diagnosis?",
+      "ar": "رجل عمره 45 سنة لديه ألم شرسوفي حارق يخف مع الطعام وإفراز حمض معدة مرتفع. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Gastric outlet obstruction",
+        "Duodenal ulcer",
+        "Gastric ulcer",
+        "Perforation with peritonitis"
+      ],
+      "options_ar": [
+        "انسداد مخرج المعدة",
+        "قرحة الاثني عشر",
+        "قرحة المعدة",
+        "انثقاب مع التهاب الصفاق"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old woman has a lesser-curvature gastric ulcer, with pain increasing after food. During endoscopy, why is biopsy taken?",
+      "ar": "امرأة عمرها 60 سنة لديها قرحة في الانحناء الصغير للمعدة، ويزداد الألم بعد الطعام. أثناء التنظير الداخلي (endoscopy)، لماذا تؤخذ الخزعة؟",
+      "options_en": [
+        "Detect gastric outlet obstruction",
+        "Reduce acid secretion",
+        "Eradicate H. pylori",
+        "Exclude malignancy"
+      ],
+      "options_ar": [
+        "كشف انسداد مخرج المعدة",
+        "تقليل إفراز الحمض",
+        "القضاء على الملوية البوابية",
+        "استبعاد الخباثة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 38-year-old man with duodenal ulcer has a positive stool antigen test for H. pylori. Which regimen eradicates the infection?",
+      "ar": "رجل عمره 38 سنة لديه قرحة اثني عشر واختبار مستضد الملوية البوابية (H. pylori) في البراز إيجابي. أي علاج يقضي على العدوى؟",
+      "options_en": [
+        "H₂ blocker plus clarithromycin only",
+        "PPI plus clarithromycin plus amoxicillin",
+        "PPI plus amoxicillin only",
+        "Clarithromycin plus amoxicillin only"
+      ],
+      "options_ar": [
+        "حاصر H₂ مع كلاريثروميسين فقط",
+        "مثبط مضخة البروتون مع كلاريثروميسين مع أموكسيسيلين",
+        "مثبط مضخة البروتون مع أموكسيسيلين فقط",
+        "كلاريثروميسين مع أموكسيسيلين فقط"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "H. pylori damages the mucosal barrier. Which additional change promotes ulceration?",
+      "ar": "تُتلف الملوية البوابية (H. pylori) الحاجز المخاطي. أي تغيّر إضافي يساعد على حدوث القرحة؟",
+      "options_en": [
+        "Increased gastrin secretion",
+        "Decreased gastric acid secretion",
+        "Decreased gastrin secretion",
+        "Improved mucosal defense"
+      ],
+      "options_ar": [
+        "زيادة إفراز الغاسترين",
+        "نقص إفراز حمض المعدة",
+        "نقص إفراز الغاسترين",
+        "تحسّن الدفاع المخاطي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man taking NSAIDs presents with hematemesis and melena. Which most common ulcer complication is this?",
+      "ar": "رجل عمره 55 سنة يتناول مضادات الالتهاب غير الستيرويدية (NSAIDs) ولديه قيء دموي وبراز زفتي. ما المضاعفة الأكثر شيوعاً للقرحة هنا؟",
+      "options_en": [
+        "Hemorrhage",
+        "Malignant transformation",
+        "Perforation",
+        "Gastric outlet obstruction"
+      ],
+      "options_ar": [
+        "النزف",
+        "التحوّل الخبيث",
+        "الانثقاب",
+        "انسداد مخرج المعدة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 32-year-old man has pain relieved by meals, returning 2–3 hours later at night. Which ulcer type and acid pattern fit best?",
+      "ar": "رجل عمره 32 سنة عنده ألم يخف مع الوجبات ويرجع بعد 2–3 ساعات ليلاً. أي نوع قرحة ونمط حمض يناسبه أكثر؟",
+      "options_en": [
+        "Duodenal ulcer, low acid secretion",
+        "Duodenal ulcer, high acid secretion",
+        "Gastric ulcer, high acid secretion",
+        "Gastric ulcer, low acid secretion"
+      ],
+      "options_ar": [
+        "قرحة الاثني عشر، إفراز حمض منخفض",
+        "قرحة الاثني عشر، إفراز حمض مرتفع",
+        "قرحة المعدة، إفراز حمض مرتفع",
+        "قرحة المعدة، إفراز حمض منخفض"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old woman has an obstruction needing pyloroplasty. Why is rapid sequence induction (RSI) chosen?",
+      "ar": "امرأة عمرها 55 سنة عندها انسداد وتحتاج رأب البواب (pyloroplasty). لماذا يُختار بدء التخدير السريع المتتابع (RSI)؟",
+      "options_en": [
+        "To increase gastric acid secretion",
+        "To reduce aspiration risk during induction",
+        "To avoid correcting hypovolemia",
+        "To replace continuing anti-ulcer drugs"
+      ],
+      "options_ar": [
+        "لزيادة إفراز حمض المعدة",
+        "لتقليل خطر الاستنشاق الرئوي أثناء بدء التخدير",
+        "لتجنّب تصحيح نقص حجم الدم",
+        "لاستبدال الاستمرار بأدوية القرحة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient receives sucralfate instead of a proton pump inhibitor. How does sucralfate help the ulcer heal?",
+      "ar": "مريض يأخذ السوكرالفات (sucralfate) بدل مثبط مضخة البروتون. كيف يساعد السوكرالفات على شفاء القرحة؟",
+      "options_en": [
+        "Protects the gastric mucosa",
+        "Removes the antrum surgically",
+        "Reduces gastric acid secretion",
+        "Oversews a perforation site"
+      ],
+      "options_ar": [
+        "يحمي الغشاء المخاطي للمعدة",
+        "يستأصل الغار جراحياً",
+        "يقلل إفراز حمض المعدة",
+        "يخيط موضع الانثقاب"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why should NSAIDs be avoided postoperatively in a patient with peptic ulcer disease?",
+      "ar": "لماذا يجب تجنّب مضادات الالتهاب غير الستيرويدية (NSAIDs) بعد العملية عند مريض القرحة الهضمية؟",
+      "options_en": [
+        "They reduce gastric acid secretion",
+        "They protect the gastric mucosa",
+        "They prevent stress-ulcer formation",
+        "They are a main cause of ulcers"
+      ],
+      "options_ar": [
+        "لأنها تقلل إفراز الحمض",
+        "لأنها تحمي الغشاء المخاطي",
+        "لأنها تمنع تكوّن قرحة الشدة",
+        "لأنها من الأسباب الرئيسية للقرحة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 35-year-old man has an uncomplicated H. pylori duodenal ulcer. Which is the main treatment?",
+      "ar": "رجل عمره 35 سنة عنده قرحة اثني عشر بسبب الملوية البوابية (H. pylori) وبدون مضاعفات. ما العلاج الرئيسي؟",
+      "options_en": [
+        "Pyloroplasty for obstruction",
+        "Triple therapy",
+        "Vagotomy with antrectomy",
+        "Oversewing of a perforation"
+      ],
+      "options_ar": [
+        "رأب البواب عند الانسداد",
+        "العلاج الثلاثي",
+        "قطع المبهم مع استئصال الغار",
+        "خياطة موضع الانثقاب"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 48-year-old man with peptic ulcer takes sucralfate. What is its main action?",
+      "ar": "رجل عمره 48 سنة مصاب بقرحة هضمية يأخذ سوكرالفات (sucralfate). ما عمله الرئيسي؟",
+      "options_en": [
+        "Reduces acid secretion",
+        "Protects the mucosa",
+        "Eradicates H. pylori",
+        "Prevents malignant transformation"
+      ],
+      "options_ar": [
+        "يقلل إفراز الحمض",
+        "يحمي الغشاء المخاطي",
+        "يقضي على الملوية البوابية",
+        "يمنع التحوّل الخبيث"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 32-year-old woman with duodenal ulcer needs postoperative pain treatment. Which drug group should be avoided?",
+      "ar": "امرأة عمرها 32 سنة مصابة بقرحة الاثني عشر وتحتاج علاجاً للألم بعد العملية. أي مجموعة أدوية يجب تجنّبها؟",
+      "options_en": [
+        "NSAIDs",
+        "H2 receptor blockers",
+        "Proton pump inhibitors",
+        "Mucosal protectors"
+      ],
+      "options_ar": [
+        "مضادات الالتهاب غير الستيرويدية",
+        "حاصرات مستقبلات الهيستامين H2",
+        "مثبطات مضخة البروتون",
+        "أدوية حماية الغشاء المخاطي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old man is at risk of stress ulcer after surgery. Which drug is given for stress-ulcer prophylaxis?",
+      "ar": "رجل عمره 70 سنة معرّض لقرحة الشدة بعد العملية. أي دواء يُعطى للوقاية منها؟",
+      "options_en": [
+        "Sucralfate",
+        "H2 receptor blocker",
+        "Proton pump inhibitor (PPI)",
+        "Misoprostol"
+      ],
+      "options_ar": [
+        "سوكرالفات (sucralfate)",
+        "حاصر مستقبلات الهيستامين H2",
+        "مثبط مضخة البروتون (PPI)",
+        "ميزوبروستول (misoprostol)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "What is the main treatment for peptic ulcer disease?",
+      "ar": "ما العلاج الرئيسي لمرض القرحة الهضمية؟",
+      "options_en": [
+        "Partial gastrectomy",
+        "Triple therapy",
+        "Pyloroplasty",
+        "Vagotomy with antrectomy"
+      ],
+      "options_ar": [
+        "استئصال جزئي للمعدة",
+        "العلاج الثلاثي",
+        "رأب البواب",
+        "قطع العصب المبهم واستئصال الغار"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During anesthesia care, what should happen to anti-ulcer drugs?",
+      "ar": "أثناء رعاية التخدير، ماذا يجب أن يحدث للأدوية المضادة للقرحة؟",
+      "options_en": [
+        "Stop them before surgery",
+        "Replace them with NSAIDs",
+        "Continue them",
+        "Start them only after surgery"
+      ],
+      "options_ar": [
+        "إيقافها قبل العملية",
+        "استبدالها بمضادات الالتهاب غير الستيرويدية",
+        "الاستمرار بها",
+        "البدء بها بعد العملية فقط"
+      ],
+      "answer": 2
+    }
+  ]
+}

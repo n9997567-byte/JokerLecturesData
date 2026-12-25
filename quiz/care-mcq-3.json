@@ -1,0 +1,515 @@
+{
+  "id": "care-mcq-3",
+  "questions": [
+    {
+      "en": "A 60-year-old man in ICU is intubated with an endotracheal tube during serious illness. Mechanical ventilation is started mainly to do what?",
+      "ar": "رجل عمره 60 سنة في العناية المركزة، أُجري له التنبيب بالأنبوب الرغامي أثناء مرض شديد. بدأت التهوية الآلية أساساً لفعل ماذا؟",
+      "options_en": [
+        "Increase respiratory muscle work",
+        "Prevent carbon dioxide removal",
+        "Assist or replace spontaneous breathing",
+        "Replace heart and lung function"
+      ],
+      "options_ar": [
+        "زيادة جهد عضلات التنفس",
+        "منع إزالة ثاني أكسيد الكربون",
+        "مساعدة التنفس التلقائي أو استبداله",
+        "استبدال وظيفة القلب والرئتين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman has respiratory failure with decreased PaO₂ only. Which type is this?",
+      "ar": "امرأة عمرها 55 سنة لديها فشل تنفسي مع انخفاض PaO₂ فقط. ما نوع هذا الفشل؟",
+      "options_en": [
+        "Hypoxemic lung failure",
+        "Physiologic dead space",
+        "Pulmonary embolism",
+        "Hypercapnic pump failure"
+      ],
+      "options_ar": [
+        "فشل رئوي ناقص الأكسجة",
+        "الحيّز الميّت الفيزيولوجي",
+        "الانصمام الرئوي",
+        "فشل المضخة فرط ثاني أكسيد الكربون"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man has respiratory failure, decreased PaO₂, and increased PaCO₂. Which type is this?",
+      "ar": "رجل عمره 68 سنة لديه فشل تنفسي، وانخفاض PaO₂، وارتفاع PaCO₂. ما نوع هذا الفشل؟",
+      "options_en": [
+        "Shunt",
+        "Hypoxemic lung failure",
+        "Hypercapnic pump failure",
+        "Physiologic dead space"
+      ],
+      "options_ar": [
+        "التحويلة",
+        "فشل رئوي ناقص الأكسجة",
+        "فشل المضخة فرط ثاني أكسيد الكربون",
+        "الحيّز الميّت الفيزيولوجي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old woman has a poorly ventilated alveolus producing poorly oxygenated blood and decreased oxygenation. What is this called?",
+      "ar": "امرأة عمرها 50 سنة لديها حويصلة هوائية ضعيفة التهوية تنتج دماً ضعيف الأكسجة ونقص الأكسجة. ماذا يسمى هذا؟",
+      "options_en": [
+        "Physiologic dead space",
+        "Pulmonary embolism",
+        "Shunt",
+        "High V̇/Q̇ ratio"
+      ],
+      "options_ar": [
+        "الحيّز الميّت الفيزيولوجي",
+        "الانصمام الرئوي",
+        "التحويلة",
+        "ارتفاع نسبة التهوية إلى التروية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 72-year-old man has an alveolus with no blood flow. Which concept does this represent?",
+      "ar": "رجل عمره 72 سنة لديه حويصلة هوائية بلا تدفق دموي. أي مفهوم يمثل هذا؟",
+      "options_en": [
+        "Physiologic dead space",
+        "Hypercapnic pump failure",
+        "Hypoxemic lung failure",
+        "Shunt"
+      ],
+      "options_ar": [
+        "الحيّز الميّت الفيزيولوجي",
+        "فشل المضخة فرط ثاني أكسيد الكربون",
+        "فشل رئوي ناقص الأكسجة",
+        "التحويلة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old man has pericardial tamponade reducing right ventricular stroke volume. His lung perfusion problem will cause what V̇/Q̇ change?",
+      "ar": "رجل عمره 70 سنة لديه الاندحاس التاموري الذي يقلل حجم ضربة البطين الأيمن. مشكلة تروية الرئة لديه ستسبب أي تغير في نسبة التهوية إلى التروية؟",
+      "options_en": [
+        "Absent V̇/Q̇ ratio",
+        "Decreased V̇/Q̇ ratio",
+        "Increased V̇/Q̇ ratio",
+        "Reversed V̇/Q̇ ratio"
+      ],
+      "options_ar": [
+        "غياب نسبة التهوية إلى التروية",
+        "انخفاض نسبة التهوية إلى التروية",
+        "ارتفاع نسبة التهوية إلى التروية",
+        "انعكاس نسبة التهوية إلى التروية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "What is the main goal of mechanical ventilation?",
+      "ar": "ما الهدف الرئيس من التهوية الآلية؟",
+      "options_en": [
+        "Increase work of breathing",
+        "Remove endotracheal tube immediately",
+        "Reduce work; muscles rest, recover",
+        "Replace spontaneous breathing permanently"
+      ],
+      "options_ar": [
+        "زيادة جهد التنفس",
+        "إزالة الأنبوب الرغامي فوراً",
+        "تقليل الجهد؛ ترتاح العضلات وتتعافى",
+        "استبدال التنفس التلقائي نهائياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 63-year-old woman's heart and lungs cannot provide adequate tissue oxygenation or remove carbon dioxide. Which indication for mechanical ventilation is present?",
+      "ar": "قلب امرأة عمرها 63 سنة ورئتاها لا يوفران الأكسجة الكافية للأنسجة أو إزالة ثاني أكسيد الكربون. ما استطباب التهوية الآلية الموجود؟",
+      "options_en": [
+        "Respiratory failure",
+        "Pericardial tamponade",
+        "Pulmonary embolism",
+        "Physiologic dead space"
+      ],
+      "options_ar": [
+        "الفشل التنفسي",
+        "الاندحاس التاموري",
+        "الانصمام الرئوي",
+        "الحيّز الميّت الفيزيولوجي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man breathes spontaneously in the ICU. At the beginning of inspiration, his normal pleural pressure is about:",
+      "ar": "رجل عمره 45 سنة يتنفس تلقائياً في العناية المركزة. في بداية الشهيق، يكون ضغطه الجنبي (pleural pressure) الطبيعي نحو:",
+      "options_en": [
+        "-7.5 cm water",
+        "+7.5 cm water",
+        "+5 cm water",
+        "-5 cm water"
+      ],
+      "options_ar": [
+        "-7.5 سم ماء",
+        "+7.5 سم ماء",
+        "+5 سم ماء",
+        "-5 سم ماء"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman takes a normal inspiration as her chest cage expands and pulls her lungs outward. Her pleural pressure becomes about:",
+      "ar": "امرأة عمرها 30 سنة تأخذ شهيقاً طبيعياً بينما يتوسع قفصها الصدري ويشدّ رئتيها إلى الخارج. يصبح ضغطها الجنبي نحو:",
+      "options_en": [
+        "+5 cm water",
+        "+7.5 cm water",
+        "-7.5 cm water",
+        "-5 cm water"
+      ],
+      "options_ar": [
+        "+5 سم ماء",
+        "+7.5 سم ماء",
+        "-7.5 سم ماء",
+        "-5 سم ماء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old woman in recovery moves air in and out between the atmosphere and her alveoli. This component of respiration is:",
+      "ar": "امرأة عمرها 70 سنة في الإفاقة، ويتحرك الهواء دخولاً وخروجاً بين الغلاف الجوي وحويصلاتها الهوائية. هذا المكوّن من التنفس هو:",
+      "options_en": [
+        "Regulation of ventilation",
+        "Pulmonary ventilation",
+        "Diffusion",
+        "Gas transport in blood"
+      ],
+      "options_ar": [
+        "تنظيم التهوية",
+        "التهوية الرئوية",
+        "الانتشار",
+        "نقل الغازات في الدم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old man's blood carries oxygen to his tissue cells and carbon dioxide away from them. This component of respiration is:",
+      "ar": "رجل عمره 55 سنة، يحمل دمه الأوكسيجين إلى خلايا أنسجته وثاني أكسيد الكربون بعيداً عنها. هذا المكوّن من التنفس هو:",
+      "options_en": [
+        "Diffusion",
+        "Pulmonary ventilation",
+        "Gas transport in blood",
+        "Regulation of ventilation"
+      ],
+      "options_ar": [
+        "الانتشار",
+        "التهوية الرئوية",
+        "نقل الغازات في الدم",
+        "تنظيم التهوية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Diffusion of oxygen and carbon dioxide occurs between which two sites?",
+      "ar": "يحدث انتشار الأوكسيجين وثاني أكسيد الكربون بين أيّ موقعين؟",
+      "options_en": [
+        "Alveoli and blood",
+        "Lung and chest-wall pleurae",
+        "Blood and tissue cells",
+        "Atmosphere and alveoli"
+      ],
+      "options_ar": [
+        "الحويصلات الهوائية والدم",
+        "غشاءا الجنب الرئوي والجداري",
+        "الدم وخلايا الأنسجة",
+        "الغلاف الجوي والحويصلات الهوائية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man inspires as his diaphragm moves downward. This movement mainly does what to his chest cavity?",
+      "ar": "رجل عمره 40 سنة يأخذ شهيقاً بينما يتحرك حجابه الحاجز إلى الأسفل. ماذا تفعل هذه الحركة أساساً بتجويف صدره؟",
+      "options_en": [
+        "Widens chest cavity front-to-back",
+        "Shortens the chest cavity",
+        "Lengthens the chest cavity",
+        "Narrows chest cavity front-to-back"
+      ],
+      "options_ar": [
+        "يوسّع تجويف الصدر أمامياً-خلفياً",
+        "يقصّر تجويف الصدر",
+        "يطيل تجويف الصدر",
+        "يضيّق تجويف الصدر أمامياً-خلفياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which movement increases the anteroposterior diameter of the chest cavity?",
+      "ar": "أيّ حركة تزيد القطر الأمامي الخلفي لتجويف الصدر؟",
+      "options_en": [
+        "Rib depression",
+        "Diaphragm moving downward",
+        "Rib elevation",
+        "Diaphragm moving upward"
+      ],
+      "options_ar": [
+        "خفض الأضلاع",
+        "تحرك الحجاب الحاجز لأسفل",
+        "رفع الأضلاع",
+        "تحرك الحجاب الحاجز لأعلى"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Fluid between the lung and chest-wall pleurae has slight negative pressure at rest. What is this pressure's main function?",
+      "ar": "للسائل بين غشاءي الجنب الرئوي والجداري ضغط سالب خفيف عند الراحة. ما وظيفة هذا الضغط أساساً؟",
+      "options_en": [
+        "Push lungs closed",
+        "Move air into alveoli",
+        "Carry gases in blood",
+        "Hold lungs open at rest"
+      ],
+      "options_ar": [
+        "دفع الرئتين نحو الإغلاق",
+        "تحريك الهواء إلى الحويصلات الهوائية",
+        "حمل الغازات في الدم",
+        "إبقاء الرئتين مفتوحتين عند الراحة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "At the start of inspiration, what keeps the lungs open at their resting level?",
+      "ar": "في بداية الشهيق (inspiration)، ما الذي يبقي الرئتين مفتوحتين عند مستوى الراحة؟",
+      "options_en": [
+        "Pleural pressure averaging −7.5 cmH2O",
+        "Alveolar pressure of about +1 cmH2O",
+        "Positive pressure inside the pleural space",
+        "Pleural suction of about −5 cmH2O"
+      ],
+      "options_ar": [
+        "الضغط الجنبي متوسطه −7.5 سم ماء",
+        "الضغط السنخي نحو +1 سم ماء",
+        "ضغط موجب داخل الفراغ الجنبي",
+        "الشفط الجنبي نحو −5 سم ماء"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man breathes quietly and his chest cage expands during inspiration. What happens to his pleural pressure?",
+      "ar": "رجل عمره 45 سنة يتنفس بهدوء ويتوسع قفصه الصدري أثناء الشهيق. ماذا يحدث لضغطه الجنبي (pleural pressure)؟",
+      "options_en": [
+        "Falls to −1 cmH2O inside alveoli",
+        "Averages −7.5 cmH2O, pulling lungs outward",
+        "Rises to +1 cmH2O, forcing air out",
+        "Stays −5 cmH2O, holding resting level"
+      ],
+      "options_ar": [
+        "ينخفض −1 سم ماء داخل الحويصلات",
+        "متوسطه −7.5 سم ماء ويسحب الرئتين للخارج",
+        "يرتفع +1 سم ماء ويدفع الهواء خارجاً",
+        "يبقى −5 سم ماء عند مستوى الراحة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old woman inspires 0.5 liter in 2 seconds, then expires it over 2–3 seconds. Which alveolar-pressure sequence explains this?",
+      "ar": "امرأة عمرها 60 سنة تُدخل 0.5 لتر خلال ثانيتين ثم تُخرجه خلال 2–3 ثوانٍ. أي تسلسل للضغط السنخي (alveolar pressure) يفسر هذا؟",
+      "options_en": [
+        "+1 cmH2O inspiration, then −1 expiration",
+        "−5 cmH2O inspiration, then −7.5 expiration",
+        "−1 cmH2O inspiration, then +1 expiration",
+        "−7.5 cmH2O inspiration, then −5 expiration"
+      ],
+      "options_ar": [
+        "+1 سم ماء شهيقاً ثم −1 زفيراً",
+        "−5 سم ماء شهيقاً ثم −7.5 زفيراً",
+        "−1 سم ماء شهيقاً ثم +1 زفيراً",
+        "−7.5 سم ماء شهيقاً ثم −5 زفيراً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which process is defined by movement of gas molecules across a membrane?",
+      "ar": "أي عملية تُعرَّف بحركة جزيئات الغاز عبر غشاء (membrane)؟",
+      "options_en": [
+        "Quiet expiration",
+        "Quiet inspiration",
+        "Respiration",
+        "Alveolar ventilation"
+      ],
+      "options_ar": [
+        "الزفير الهادئ (quiet expiration)",
+        "الشهيق الهادئ (quiet inspiration)",
+        "التنفس (respiration)",
+        "التهوية السنخية (alveolar ventilation)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 30-year-old man in recovery transfers oxygen from lungs to bloodstream and carbon dioxide from bloodstream to alveoli. What is this called?",
+      "ar": "رجل عمره 30 سنة في الإفاقة ينقل الأوكسيجين من الرئتين إلى مجرى الدم وثاني أكسيد الكربون من مجرى الدم إلى الحويصلات. ماذا يُسمى هذا؟",
+      "options_en": [
+        "External respiration",
+        "Internal respiration",
+        "Alveolar ventilation",
+        "Quiet expiration"
+      ],
+      "options_ar": [
+        "التنفس الخارجي (External respiration)",
+        "التنفس الداخلي (Internal respiration)",
+        "التهوية السنخية (alveolar ventilation)",
+        "الزفير الهادئ (quiet expiration)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 25-year-old woman's cells release carbon dioxide into the blood and take oxygen from the blood. Which process is this?",
+      "ar": "تطلق خلايا امرأة عمرها 25 سنة ثاني أكسيد الكربون إلى الدم وتأخذ الأوكسيجين من الدم. أي عملية هذه؟",
+      "options_en": [
+        "Quiet inspiration",
+        "Internal respiration",
+        "External respiration",
+        "Alveolar ventilation"
+      ],
+      "options_ar": [
+        "الشهيق الهادئ (quiet inspiration)",
+        "التنفس الداخلي (Internal respiration)",
+        "التنفس الخارجي (External respiration)",
+        "التهوية السنخية (alveolar ventilation)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 50-year-old ventilated man needs continual renewal of air near pulmonary blood. What is the rate of new air reaching gas-exchange areas called?",
+      "ar": "رجل عمره 50 سنة على التهوية (ventilation) يحتاج إلى تجديد مستمر للهواء قرب الدم الرئوي. ماذا يُسمى معدل وصول الهواء الجديد إلى مناطق تبادل الغازات؟",
+      "options_en": [
+        "Internal respiration",
+        "Pleural suction",
+        "External respiration",
+        "Alveolar ventilation"
+      ],
+      "options_ar": [
+        "التنفس الداخلي (Internal respiration)",
+        "الشفط الجنبي (pleural suction)",
+        "التنفس الخارجي (External respiration)",
+        "التهوية السنخية (alveolar ventilation)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "When comparing airway generations in the Weibel model, which features are specified for each generation?",
+      "ar": "عند مقارنة أجيال المجرى الهوائي في نموذج وايبل (Weibel)، ما الخصائص المحددة لكل جيل؟",
+      "options_en": [
+        "Alveolar pressure, pleural pressure, expiration time",
+        "Oxygen direction, carbon dioxide direction, membrane",
+        "Diameter, length, number, total cross-sectional area",
+        "Fresh-air rate, pulmonary blood, alveolar renewal"
+      ],
+      "options_ar": [
+        "الضغط السنخي، الضغط الجنبي، وقت الزفير",
+        "اتجاه الأوكسيجين، اتجاه ثاني أكسيد الكربون، الغشاء",
+        "القطر، الطول، العدد، المساحة المقطعية الكلية",
+        "معدل الهواء الجديد، الدم الرئوي، التجديد السنخي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman with pneumonia develops hypoxemia during maintenance of anesthesia. Which ventilation-perfusion change best explains it?",
+      "ar": "امرأة عمرها 55 سنة لديها التهاب رئوي، وظهر لديها نقص أوكسيجين الدم أثناء استمرار التخدير. ما تغيّر نسبة التهوية إلى التروية (V/Q) الأرجح؟",
+      "options_en": [
+        "High V/Q ratio from poor ventilation",
+        "Low V/Q ratio from excess ventilation",
+        "Normal V/Q ratio despite hypoxemia",
+        "Low V/Q ratio from poor ventilation"
+      ],
+      "options_ar": [
+        "ارتفاع النسبة بسبب ضعف التهوية",
+        "انخفاض النسبة بسبب زيادة التهوية",
+        "نسبة طبيعية رغم نقص أوكسيجين الدم",
+        "انخفاض النسبة بسبب ضعف التهوية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old obese woman develops hypoxemia with a low V/Q ratio during anesthesia. Which obesity-linked change contributes?",
+      "ar": "امرأة عمرها 45 سنة لديها سمنة، وظهر لديها نقص أوكسيجين الدم مع انخفاض نسبة التهوية إلى التروية أثناء التخدير. ما التغيّر المرتبط بالسمنة الذي يساهم في ذلك؟",
+      "options_en": [
+        "Increased closing capacity",
+        "Foreign body aspiration",
+        "Upper airway obstruction",
+        "One-lung ventilation"
+      ],
+      "options_ar": [
+        "زيادة السعة الإغلاقية",
+        "الاستنشاق الرئوي لجسم غريب",
+        "انسداد المجرى الهوائي العلوي",
+        "تهوية رئة واحدة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old woman develops reduced alveolar ventilation after morphine in recovery. What is the mechanism?",
+      "ar": "امرأة عمرها 70 سنة قلّت لديها التهوية السنخية بعد المورفين في الإفاقة. ما الآلية؟",
+      "options_en": [
+        "Airway mucosal inflammation",
+        "Respiratory center inhibition",
+        "Pleural effusion formation",
+        "Peripheral nervous system dysfunction"
+      ],
+      "options_ar": [
+        "التهاب مخاطية المجرى الهوائي",
+        "تثبيط مركز التنفس",
+        "تكوّن انصباب جنبي",
+        "خلل الجهاز العصبي المحيطي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 38-year-old man with Guillain-Barré syndrome develops disturbed alveolar ventilation. How is this cause classified?",
+      "ar": "رجل عمره 38 سنة لديه متلازمة غيلان-باريه (Guillain-Barré)، واضطربت لديه التهوية السنخية. كيف يُصنَّف هذا السبب؟",
+      "options_en": [
+        "Extrapulmonary, peripheral nervous system",
+        "Pulmonary, airway obstruction",
+        "Extrapulmonary, central nervous system",
+        "Pulmonary, pleural cause"
+      ],
+      "options_ar": [
+        "خارج رئوي، جهاز عصبي محيطي",
+        "رئوي، انسداد المجرى الهوائي",
+        "خارج رئوي، جهاز عصبي مركزي",
+        "رئوي، سبب جنبي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 72-year-old man with emphysema has hypoxemia and disturbed alveolar ventilation. Which pairing of site and V/Q ratio is correct?",
+      "ar": "رجل عمره 72 سنة لديه نفاخ رئوي (emphysema)، ولديه نقص أوكسيجين الدم واضطراب التهوية السنخية. ما الاقتران الصحيح لمكان السبب ونسبة التهوية إلى التروية؟",
+      "options_en": [
+        "Central nervous system; low V/Q ratio",
+        "Pleura; low V/Q ratio",
+        "Peripheral nervous system; low V/Q ratio",
+        "Lung parenchyma; low V/Q ratio"
+      ],
+      "options_ar": [
+        "الجهاز العصبي المركزي؛ نسبة منخفضة",
+        "الجنب؛ نسبة منخفضة",
+        "الجهاز العصبي المحيطي؛ نسبة منخفضة",
+        "متن الرئة؛ نسبة منخفضة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Moving from trachea (generation 0) to bronchi (generation 1), which quantitative change occurs?",
+      "ar": "عند الانتقال من الرغامى (الجيل 0) إلى القصبات (الجيل 1)، ما التغيّر الكمي الحاصل؟",
+      "options_en": [
+        "Number 1→2; length 12.0→1.3",
+        "Number 1→16; diameter 1.80→0.45",
+        "Number 2→1; diameter 1.22→1.80",
+        "Number 1→2; diameter 1.80→1.22"
+      ],
+      "options_ar": [
+        "العدد 1→2؛ الطول 12.0→1.3",
+        "العدد 1→16؛ القطر 1.80→0.45",
+        "العدد 2→1؛ القطر 1.22→1.80",
+        "العدد 1→2؛ القطر 1.80→1.22"
+      ],
+      "answer": 3
+    }
+  ]
+}

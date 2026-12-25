@@ -1,0 +1,515 @@
+{
+  "id": "care-mcq-7",
+  "questions": [
+    {
+      "en": "A 45-year-old man in recovery has heart rate 118 beats/minute. How is this interpreted?",
+      "ar": "رجل عمره 45 سنة في الإفاقة، نبضه 118 نبضة/دقيقة. كيف يُفسَّر هذا؟",
+      "options_en": [
+        "Below normal adult range",
+        "Equal to respiratory rate",
+        "Above normal adult range",
+        "Within normal adult range"
+      ],
+      "options_ar": [
+        "أقل من المعدل الطبيعي للبالغين",
+        "مساوٍ لمعدل التنفس",
+        "أعلى من المعدل الطبيعي للبالغين",
+        "ضمن المعدل الطبيعي للبالغين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old woman in ICU breathes 24 times/minute. Which normal respiratory-rate range makes this high?",
+      "ar": "امرأة عمرها 60 سنة في العناية المركزة تتنفس 24 مرة/دقيقة. ما المعدل الطبيعي الذي يجعل هذا مرتفعاً؟",
+      "options_en": [
+        "60–100 breaths/minute",
+        "6–10 breaths/minute",
+        "12–20 breaths/minute",
+        "24–30 breaths/minute"
+      ],
+      "options_ar": [
+        "60–100 مرة/دقيقة",
+        "6–10 مرات/دقيقة",
+        "12–20 مرة/دقيقة",
+        "24–30 مرة/دقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 50-year-old man in PACU has blood pressure 128/78 mmHg. How are both values interpreted?",
+      "ar": "رجل عمره 50 سنة في وحدة الإفاقة، ضغط دمه 128/78 ملم زئبق. كيف تُفسَّر القيمتان؟",
+      "options_en": [
+        "Systolic normal, diastolic high",
+        "Systolic high, diastolic normal",
+        "Both below normal ranges",
+        "Both within normal ranges"
+      ],
+      "options_ar": [
+        "الانقباضي طبيعي والانبساطي مرتفع",
+        "الانقباضي مرتفع والانبساطي طبيعي",
+        "كلاهما أقل من المعدل الطبيعي",
+        "كلاهما ضمن المعدل الطبيعي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old woman on a ventilator has oxygen saturation 88%. What does this most likely indicate?",
+      "ar": "امرأة عمرها 70 سنة على جهاز التهوية، تشبّع الأوكسيجين 88%. على ماذا يدلّ هذا غالباً؟",
+      "options_en": [
+        "Heart rate is too slow",
+        "Blood pressure is too high",
+        "Body may lack enough oxygen",
+        "Saturation is normally expected"
+      ],
+      "options_ar": [
+        "نبض القلب بطيء جداً",
+        "ضغط الدم مرتفع جداً",
+        "قد ينقص الجسم أوكسيجين كافٍ",
+        "التشبّع ضمن المتوقع طبيعياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A trained athlete in recovery has resting heart rate 52 beats/minute. Which interpretation is appropriate?",
+      "ar": "رياضي مدرّب في الإفاقة نبضه وقت الراحة 52 نبضة/دقيقة. ما التفسير المناسب؟",
+      "options_en": [
+        "Always means low oxygen",
+        "Equals normal respiratory rate",
+        "Means blood pressure high",
+        "Can occur in active people"
+      ],
+      "options_ar": [
+        "يعني دائماً قلة الأوكسيجين",
+        "يساوي معدل التنفس الطبيعي",
+        "يعني ارتفاع ضغط الدم",
+        "قد يحدث لدى الأشخاص النشيطين"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient in ICU needs mechanical ventilation to assist breathing. Through which tubes can the ventilator assist?",
+      "ar": "مريض في العناية المركزة يحتاج التهوية الميكانيكية لمساعدة التنفس. عبر أي أنابيب يساعد جهاز التهوية؟",
+      "options_en": [
+        "Suction catheter or drain",
+        "Intravenous line or drain",
+        "Nasogastric or feeding tube",
+        "Endotracheal or tracheostomy tube"
+      ],
+      "options_ar": [
+        "قسطرة الشفط أو المصرف",
+        "الخط الوريدي أو المصرف",
+        "الأنبوب الأنفي المعدي أو التغذية",
+        "الأنبوب الرغامي أو أنبوب القصبة الهوائية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A monitor alarms with flashing color after a vital sign changes sharply. What should the caregiver do first?",
+      "ar": "يُطلق جهاز المراقبة إنذاراً بلون وامض بعد تغيّر حاد في علامة حيوية. ما أول إجراء لمقدّم الرعاية؟",
+      "options_en": [
+        "Remove all monitoring leads",
+        "Wait for routine rounds",
+        "Silence alarm and ignore it",
+        "Check the patient promptly"
+      ],
+      "options_ar": [
+        "إزالة كل أسلاك المراقبة",
+        "انتظار الجولة الروتينية",
+        "كتم الإنذار وتجاهله",
+        "فحص المريض فوراً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient needs close observation and nursing care beyond a general ward, but not ICU-level critical care. Which unit fits?",
+      "ar": "مريض يحتاج مراقبة قريبة ورعاية تمريضية تتجاوز الجناح العام، دون رعاية حرجة بمستوى العناية المركزة. أي وحدة تناسبه؟",
+      "options_en": [
+        "Post-Anesthesia Care Unit (PACU)",
+        "General ward only",
+        "Neurological intensive care unit",
+        "High Dependency Unit (HDU)"
+      ],
+      "options_ar": [
+        "وحدة رعاية ما بعد التخدير (PACU)",
+        "الجناح العام فقط",
+        "العناية المركزة العصبية",
+        "وحدة الاعتماد العالي (HDU)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A critically ill postoperative patient needs intensive care medicine in a special hospital department. Which unit provides this care?",
+      "ar": "مريض بحالة حرجة بعد العملية يحتاج طب العناية المركزة في قسم خاص بالمستشفى. ما الوحدة التي تقدم هذه الرعاية؟",
+      "options_en": [
+        "Outpatient clinic",
+        "Intensive care unit (ICU)",
+        "Emergency waiting area",
+        "General surgical ward"
+      ],
+      "options_ar": [
+        "عيادة خارجية",
+        "وحدة العناية المركزة (ICU)",
+        "منطقة انتظار الطوارئ",
+        "ردهة جراحية عامة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Harvey Cushing reduced brain-surgery mortality from eight in ten patients to what rate?",
+      "ar": "خفّض هارفي كوشينغ وفيات جراحة الدماغ من ثمانية من كل عشرة مرضى إلى أي نسبة؟",
+      "options_en": [
+        "28%",
+        "18%",
+        "48%",
+        "8%"
+      ],
+      "options_ar": [
+        "28%",
+        "18%",
+        "48%",
+        "8%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Before antibiotics, a brain-surgery patient faces bacterial infection risk during operation. Which practice did Cushing use to protect the wound?",
+      "ar": "قبل المضادات الحيوية، يواجه مريض جراحة الدماغ خطر عدوى بكتيرية أثناء العملية. ما الممارسة التي استخدمها كوشينغ لحماية الجرح؟",
+      "options_en": [
+        "Gloves, mask, strict cleanliness",
+        "No gloves or mask",
+        "Delaying wound cleaning",
+        "Leaving wound uncleaned"
+      ],
+      "options_ar": [
+        "قفازات وقناع ونظافة صارمة",
+        "ترك القفازات والقناع",
+        "تأخير تنظيف الجرح عمداً",
+        "ترك الجرح دون تنظيف"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Cushing used strict observation and records postoperatively. He also introduced first widespread use of which pair?",
+      "ar": "استخدم كوشينغ الملاحظة الصارمة والسجلات بعد العملية. كما أدخل أول استخدام واسع لأي زوج؟",
+      "options_en": [
+        "Gloves and mask use",
+        "X-rays and blood-pressure monitoring",
+        "Wound cleaning and dressings",
+        "Strict observation and records"
+      ],
+      "options_ar": [
+        "القفازات والقناع أثناء العملية",
+        "الأشعة السينية ومراقبة ضغط الدم",
+        "تنظيف الجرح وتغيير الضماد",
+        "الملاحظة الصارمة وحفظ السجلات"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A Copenhagen polio patient in 1952 has respiratory muscle paralysis and bulbar palsy. What subsequently develops?",
+      "ar": "مريض شلل أطفال في كوبنهاغن عام 1952 لديه شلل عضلات التنفس وشلل بصلي. ماذا يحدث بعد ذلك؟",
+      "options_en": [
+        "High blood pressure and fever",
+        "Respiratory failure and pooled secretions",
+        "Wound infection and bleeding",
+        "Improved ventilation and clear airway"
+      ],
+      "options_ar": [
+        "ارتفاع ضغط الدم والحمى",
+        "فشل التنفس وتجمّع الإفرازات",
+        "التهاب الجرح والنزيف",
+        "تحسّن التهوية وخلوّ المسلك الهوائي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Hundreds of Copenhagen polio patients needed breathing support in 1952. How many respirators did Blegdam Hospital have?",
+      "ar": "احتاج مئات مرضى شلل الأطفال في كوبنهاغن دعم التنفس عام 1952. كم جهاز تنفس كان لدى مستشفى بليغدام؟",
+      "options_en": [
+        "Six tank and one cuirass",
+        "One tank and sixteen cuirass",
+        "One tank and six cuirass",
+        "Ten tank and six cuirass"
+      ],
+      "options_ar": [
+        "ستة خزانية وواحد صدري",
+        "واحد خزاني وستة عشر صدرياً",
+        "واحد خزاني وستة صدرية",
+        "عشرة خزانية وستة صدرية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A polio patient has respiratory failure with bulbar involvement. What was the historical mortality rate?",
+      "ar": "مريض شلل أطفال لديه فشل تنفس مع إصابة بصلية. ما نسبة الوفيات تاريخياً؟",
+      "options_en": [
+        "25–30%",
+        "8–10%",
+        "45–50%",
+        "85–90%"
+      ],
+      "options_ar": [
+        "25–30%",
+        "8–10%",
+        "45–50%",
+        "85–90%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In August 1952, Copenhagen polio patients could not breathe unaided. What was the only available breathing treatment?",
+      "ar": "في آب 1952، لم يستطع مرضى شلل الأطفال في كوبنهاغن التنفس دون مساعدة. ما علاج التنفس الوحيد المتوفر؟",
+      "options_en": [
+        "Open-heart surgery",
+        "Antibiotic therapy alone",
+        "Blood-pressure monitoring",
+        "Mechanical respirator, the iron lung"
+      ],
+      "options_ar": [
+        "جراحة القلب المفتوح",
+        "المضادات الحيوية وحدها",
+        "مراقبة ضغط الدم",
+        "جهاز تنفس ميكانيكي: الرئة الحديدية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man in ICU has alveolar hypoventilation with rising ETCO2. What happens to his PaCO2 and blood pH?",
+      "ar": "رجل عمره 60 سنة في العناية المركزة لديه نقص تهوية سنخي وارتفاع ETCO2. ماذا يحدث لـ PaCO2 ودرجة حموضة الدم؟",
+      "options_en": [
+        "PaCO2 rises, pH rises",
+        "PaCO2 rises, pH falls",
+        "PaCO2 falls, pH rises",
+        "PaCO2 falls, pH falls"
+      ],
+      "options_ar": [
+        "يرتفع PaCO2 ويرتفع pH",
+        "يرتفع PaCO2 وينخفض pH",
+        "ينخفض PaCO2 ويرتفع pH",
+        "ينخفض PaCO2 وينخفض pH"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old woman is intubated, but capnography detects no CO2. What is the most likely explanation?",
+      "ar": "امرأة عمرها 45 سنة تم تنبيبها، لكن تخطيط ثاني أكسيد الكربون الزفيري لا يكشف أي CO2. ما التفسير الأرجح؟",
+      "options_en": [
+        "Ventilation is very efficient",
+        "Tube incorrectly in esophagus",
+        "Tube correctly in trachea",
+        "Tissue CO2 production increased"
+      ],
+      "options_ar": [
+        "التهوية فعّالة جداً",
+        "الأنبوب خطأً في المريء",
+        "الأنبوب بشكل صحيح في الرغامى",
+        "زاد إنتاج الأنسجة لـ CO2"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old ventilated man has a PaCO2–ETCO2 difference exceeding 7 mmHg and widening. Which problem does this indicate?",
+      "ar": "رجل عمره 70 سنة على جهاز التهوية، والفرق بين PaCO2 وETCO2 عنده يتجاوز 7 mmHg ويزداد. ما المشكلة التي يشير إليها؟",
+      "options_en": [
+        "Increased dead space ventilation",
+        "Improved ventilation efficiency",
+        "Decreased dead space ventilation",
+        "Reduced tissue CO2 production"
+      ],
+      "options_ar": [
+        "زيادة تهوية الحيّز الميّت",
+        "تحسّن كفاءة التهوية",
+        "نقص تهوية الحيّز الميّت",
+        "نقص إنتاج الأنسجة لـ CO2"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 30-year-old woman with metabolic acidosis breathes deeply and rapidly, lowering ETCO2. Why is she hyperventilating?",
+      "ar": "امرأة عمرها 30 سنة لديها حماض استقلابي وتتنفس بعمق وسرعة مع انخفاض ETCO2. لماذا تفرط في التهوية؟",
+      "options_en": [
+        "To compensate by blowing off CO2",
+        "To raise PaCO2 further",
+        "To increase dead space ventilation",
+        "To confirm endotracheal tube placement"
+      ],
+      "options_ar": [
+        "للتعويض بطرد CO2",
+        "لرفع PaCO2 أكثر",
+        "لزيادة تهوية الحيّز الميّت",
+        "لتأكيد مكان الأنبوب الرغامي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man is moved in recovery and a monitor alarm sounds; a sensor is loose. What is the likely problem?",
+      "ar": "رجل عمره 55 سنة تم تحريكه في الإفاقة فصدر إنذار من جهاز المراقبة، وأحد الحساسات مرتخٍ. ما المشكلة الأرجح؟",
+      "options_en": [
+        "Metabolic acidosis with compensation",
+        "Increased dead space ventilation",
+        "Tube placed in esophagus",
+        "Sensor receiving no information"
+      ],
+      "options_ar": [
+        "حماض استقلابي مع تعويض",
+        "زيادة تهوية الحيّز الميّت",
+        "الأنبوب موضوع في المريء",
+        "الحساس لا يستلم معلومات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Capnography directly reflects lung CO2 elimination. What does it indirectly reflect?",
+      "ar": "يعكس تخطيط ثاني أكسيد الكربون الزفيري مباشرة طرح الرئتين لـ CO2. ماذا يعكس بصورة غير مباشرة؟",
+      "options_en": [
+        "Endotracheal tube cuff pressure",
+        "Tissue CO2 production and circulatory transport",
+        "Inhaled oxygen concentration only",
+        "Arterial pH measured directly"
+      ],
+      "options_ar": [
+        "ضغط كُفّة الأنبوب الرغامي",
+        "إنتاج الأنسجة لـ CO2 ونقله بالدورة الدموية",
+        "تركيز الأوكسيجين المستنشق فقط",
+        "قياس pH الشرياني مباشرة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A ventilated ICU patient has high ETCO2 from hypoventilation. Which adjustment helps maintain appropriate PaCO2?",
+      "ar": "مريض في العناية المركزة على جهاز التهوية لديه ETCO2 مرتفع بسبب نقص التهوية. ما التعديل الذي يساعد على ضبط PaCO2؟",
+      "options_en": [
+        "Stop continuous ETCO2 monitoring",
+        "Increase dead space ventilation",
+        "Increase respiratory rate or tidal volume",
+        "Decrease respiratory rate or tidal volume"
+      ],
+      "options_ar": [
+        "إيقاف مراقبة ETCO2 المستمرة",
+        "زيادة تهوية الحيّز الميّت",
+        "زيادة معدل التنفس أو الحجم المدّي",
+        "إنقاص معدل التنفس أو الحجم المدّي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "An ICU patient develops respiratory insufficiency. Which monitoring can detect it earlier than pulse oximetry?",
+      "ar": "مريض في العناية المركزة بدأ لديه قصور تنفسي. أي مراقبة يمكن أن تكشفه أبكر من قياس التأكسج النبضي؟",
+      "options_en": [
+        "Assessment of dead space ventilation",
+        "Continuous CO2 monitoring",
+        "Checking endotracheal tube placement",
+        "Pulse oximetry monitoring"
+      ],
+      "options_ar": [
+        "تقييم تهوية الحيّز الميّت",
+        "مراقبة CO2 المستمرة",
+        "فحص مكان الأنبوب الرغامي",
+        "مراقبة قياس التأكسج النبضي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Professor Lassen had too few respirators for all polio victims. Why did he consult Copenhagen anaesthetist Dr Ibsen?",
+      "ar": "لم يكن لدى البروفيسور لاسن أجهزة تنفس كافية لكل مرضى شلل الأطفال. لماذا استشار طبيب التخدير في كوبنهاغن الدكتور إبسن؟",
+      "options_en": [
+        "Iron lungs were available for everyone",
+        "Tracheostomy alone had greatly improved outcomes",
+        "End-of-life care only was required",
+        "Positive-pressure ventilation might solve shortage"
+      ],
+      "options_ar": [
+        "الرئة الحديدية كانت متاحة للجميع",
+        "فغر الرغامى وحده حسّن النتائج كثيراً",
+        "رعاية نهاية الحياة فقط كانت مطلوبة",
+        "التهوية بضغط إيجابي قد تحل النقص"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 12-year-old girl with polio, respiratory failure and bulbar palsy receives a cuffed tracheostomy tube just below the larynx. Why did this succeed when tracheostomy alone had little benefit?",
+      "ar": "فتاة عمرها 12 سنة مصابة بشلل الأطفال وفشل تنفسي وشلل بصلي، وُضع لها أنبوب فغر رغامي مع الكُفّة أسفل الحنجرة مباشرة. لماذا نجح هذا بينما كان الفغر وحده قليل الفائدة؟",
+      "options_en": [
+        "Manual positive-pressure ventilation was delivered",
+        "No nurse was needed afterward",
+        "The tube cured polio infection",
+        "Bulbar palsy disappeared immediately afterward"
+      ],
+      "options_ar": [
+        "قُدّمت التهوية اليدوية بضغط إيجابي",
+        "لم تعد الممرضة لازمة بعدها",
+        "الأنبوب شفى عدوى شلل الأطفال",
+        "اختفى الشلل البصلي فوراً بعدها"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "In December 1953, why did Ibsen place polio patients needing manual ventilation in a dedicated ward, each with their own nurse?",
+      "ar": "في ديسمبر 1953، لماذا وضع إبسن مرضى شلل الأطفال المحتاجين إلى تهوية يدوية في جناح مخصص، ولكل مريض ممرضته الخاصة؟",
+      "options_en": [
+        "Tracheostomy was no longer ever needed",
+        "Positive-pressure ventilation could be stopped",
+        "Continuous individual care became possible",
+        "Patients recovered without life support"
+      ],
+      "options_ar": [
+        "لم يعد فغر الرغامى لازماً أبداً",
+        "أمكن إيقاف التهوية بضغط إيجابي",
+        "أصبحت الرعاية الفردية المستمرة ممكنة",
+        "تعافى المرضى دون دعم الحياة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A man rapidly deteriorates on a ward after very invasive surgery and faces high complication risk. Why is immediate intensive care appropriate?",
+      "ar": "رجل تدهورت حالته بسرعة في الجناح بعد جراحة تداخلية كبيرة، وهو معرض لخطر مضاعفات عالٍ. لماذا تناسبه العناية المركزة فوراً؟",
+      "options_en": [
+        "It excludes resuscitation and recovery care",
+        "It provides life support, invasive monitoring",
+        "It treats only congenital heart defects",
+        "It provides routine ward-level observation"
+      ],
+      "options_ar": [
+        "تستبعد الإنعاش ورعاية التعافي",
+        "توفر دعم الحياة والمراقبة التداخلية",
+        "تعالج عيوب القلب الخلقية فقط",
+        "توفر ملاحظة روتينية بمستوى الجناح"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A newborn who has not left hospital since birth has prematurity complications and congenital diaphragmatic hernia. Which unit should care for this baby?",
+      "ar": "حديث ولادة لم يغادر المستشفى منذ الولادة لديه مضاعفات الخداج وفتق حجابي خلقي. أي وحدة يجب أن ترعاه؟",
+      "options_en": [
+        "Coronary care unit (CCU)",
+        "Neurological intensive care unit (NeuroICU)",
+        "Neonatal intensive care unit (NICU)",
+        "Pediatric intensive care unit (PICU)"
+      ],
+      "options_ar": [
+        "وحدة العناية التاجية (CCU)",
+        "وحدة العناية المركزة العصبية (NeuroICU)",
+        "وحدة العناية المركزة لحديثي الولادة (NICU)",
+        "وحدة العناية المركزة للأطفال (PICU)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A child with life-threatening diabetic ketoacidosis needs intensive care. Which unit is intended for this patient?",
+      "ar": "طفل مصاب بحماض كيتوني سكري مهدد للحياة يحتاج إلى عناية مركزة. أي وحدة مخصصة لهذا المريض؟",
+      "options_en": [
+        "Pediatric unit for life-threatening conditions",
+        "Cardiac unit for myocardial infarction",
+        "Neurological unit for brain tumors",
+        "Neonatal unit before leaving hospital"
+      ],
+      "options_ar": [
+        "وحدة أطفال للحالات المهددة للحياة",
+        "وحدة قلب لاحتشاء عضلة القلب",
+        "وحدة عصبية لأورام الدماغ",
+        "وحدة حديثي ولادة قبل مغادرة المستشفى"
+      ],
+      "answer": 0
+    }
+  ]
+}

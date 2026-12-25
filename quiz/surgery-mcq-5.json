@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-5",
+  "questions": [
+    {
+      "en": "What is peritonitis?",
+      "ar": "ما هو التهاب الصفاق (Peritonitis)؟",
+      "options_en": [
+        "Inflammation of the bowel wall",
+        "Inflammation of the pericardium",
+        "Inflammation of the pleura",
+        "Inflammation of the peritoneum, localized or generalized"
+      ],
+      "options_ar": [
+        "التهاب جدار الأمعاء",
+        "التهاب التامور (Pericardium)",
+        "التهاب الجنبة (Pleura)",
+        "التهاب الصفاق، موضَّعاً أو معمَّماً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In health, the peritoneum provides ______ of the viscera.",
+      "ar": "في الصحة، يوفّر الصفاق ______ للأحشاء.",
+      "options_en": [
+        "Lubrication",
+        "Pain perception",
+        "Fibrinolytic activity",
+        "Inflammatory response"
+      ],
+      "options_ar": [
+        "التزييت",
+        "الإحساس بالألم",
+        "النشاط الحالّ للفبرين",
+        "الاستجابة الالتهابية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient develops peritonitis after bile leaks into the abdomen. What type of cause is this?",
+      "ar": "مريض أصيب بالتهاب الصفاق (Peritonitis) بعد تسرّب الصفراء إلى البطن. ما نوع هذا السبب؟",
+      "options_en": [
+        "Chemical",
+        "Bacterial",
+        "Allergic",
+        "Ischaemic"
+      ],
+      "options_ar": [
+        "كيميائي",
+        "جرثومي",
+        "تحسسي",
+        "إقفاري"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All of the following are clinical features of peritonitis EXCEPT:",
+      "ar": "كلُّ ما يلي من المظاهر السريرية لالتهاب الصفاق (Peritonitis) ما عدا:",
+      "options_en": [
+        "Tenderness with guarding, rigidity and rebound",
+        "Septic shock with SIRS and MODS in late stages",
+        "Increased bowel sounds",
+        "Abdominal pain worse on movement, coughing and deep respiration"
+      ],
+      "options_ar": [
+        "إيلام مع تصلّب دفاعي وصلابة وألم ارتدادي",
+        "صدمة إنتانية مع متلازمة الاستجابة الالتهابية الجهازية (SIRS) ومتلازمة الخلل الوظيفي متعدد الأعضاء (MODS) في المراحل المتأخرة",
+        "زيادة أصوات الأمعاء",
+        "ألم بطني يزداد مع الحركة والسعال والتنفس العميق"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with a hernia develops pain, tenderness, and skin colour changes. What do these findings imply?",
+      "ar": "لدى مريض مصاب بفتق ألم وإيلام عند اللمس وتغيّرات في لون الجلد. ماذا تعني هذه العلامات؟",
+      "options_en": [
+        "No risk of strangulation",
+        "Risk only if the hernia becomes larger",
+        "High risk of strangulation",
+        "Low risk of strangulation"
+      ],
+      "options_ar": [
+        "لا خطر للاختناق (strangulation)",
+        "خطر فقط إذا كبر الفتق",
+        "خطر عالٍ للاختناق (strangulation)",
+        "خطر منخفض للاختناق (strangulation)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "All of the following are features of femoral hernia EXCEPT:",
+      "ar": "كل ما يلي من سمات الفتق الفخذي (femoral hernia) ما عدا:",
+      "options_en": [
+        "Fifty per cent present as an emergency",
+        "Easily missed on examination",
+        "More common than inguinal hernia",
+        "More common in females than in males"
+      ],
+      "options_ar": [
+        "خمسون بالمئة (50%) من الحالات تظهر كحالة طارئة",
+        "يسهل تفويته عند الفحص",
+        "أكثر شيوعاً من الفتق الأربي (inguinal hernia)",
+        "أكثر شيوعاً لدى الإناث منه لدى الذكور"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which hernia should always be repaired?",
+      "ar": "أي فتق يجب إصلاحه دائماً؟",
+      "options_en": [
+        "Incisional hernia",
+        "Femoral hernia",
+        "Epigastric hernia",
+        "Inguinal hernia"
+      ],
+      "options_ar": [
+        "الفتق الجراحي (incisional hernia)",
+        "الفتق الفخذي (femoral hernia)",
+        "الفتق الشرسوفي (epigastric hernia)",
+        "الفتق الأربي (inguinal hernia)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Small hernias can be ______ than large hernias.",
+      "ar": "يمكن أن تكون الفتوق الصغيرة ______ من الفتوق الكبيرة.",
+      "options_en": [
+        "Less dangerous",
+        "Always harmless",
+        "More dangerous",
+        "Less likely to strangulate"
+      ],
+      "options_ar": [
+        "أقل خطورة",
+        "غير ضارّة أبداً",
+        "أكثر خطورة",
+        "أقل احتمالاً للاختناق (strangulation)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with diffuse peritonitis is receiving intravenous fluids. Which intervention allows accurate measurement of urine output?",
+      "ar": "مريض مصاب بالتهاب الصفاق المنتشر (diffuse peritonitis) يتلقّى سوائل وريدية. أيّ تدخّل يسمح بقياس إخراج البول بدقّة؟",
+      "options_en": [
+        "Nasogastric drainage tube",
+        "ECG",
+        "Urine dipstix",
+        "Urinary catheter"
+      ],
+      "options_ar": [
+        "أنبوب تصريف أنفي معدي (nasogastric drainage tube)",
+        "تخطيط القلب (ECG)",
+        "شريط فحص البول (urine dipstix)",
+        "قسطار بولي (urinary catheter)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Before correction of fluid and electrolyte imbalance in peritonitis, a baseline ______ is obtained for treatment.",
+      "ar": "قبل تصحيح اختلال السوائل والكهارل في التهاب الصفاق (peritonitis)، يُؤخذ قياس أساسي لـ ______ للعلاج.",
+      "options_en": [
+        "U&E",
+        "Serum amylase",
+        "White cell count (WCC)",
+        "Urine dipstix"
+      ],
+      "options_ar": [
+        "اليوريا والكهارل (U&E)",
+        "الأميليز في المصل (serum amylase)",
+        "تعداد خلايا الدم البيضاء (WCC)",
+        "شريط فحص البول (urine dipstix)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient with severe abdominal pain is suspected to have a perforated viscus. Which radiograph demonstrates free subdiaphragmatic gas?",
+      "ar": "مريض يعاني ألماً بطنياً شديداً ويُشتبه في انثقاب أحد الأحشاء. أيّ صورة شعاعية تُظهر الغاز الحرّ تحت الحجاب الحاجز؟",
+      "options_en": [
+        "Supine chest radiograph",
+        "Erect abdominal radiograph",
+        "Erect chest radiograph",
+        "Supine abdominal radiograph"
+      ],
+      "options_ar": [
+        "صورة صدر بالأشعة السينية بوضعية الاستلقاء (supine chest radiograph)",
+        "صورة بطن بالأشعة السينية بوضعية الوقوف (erect abdominal radiograph)",
+        "صورة صدر بالأشعة السينية بوضعية الوقوف (erect chest radiograph)",
+        "صورة بطن بالأشعة السينية بوضعية الاستلقاء (supine abdominal radiograph)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "All of the following are diagnostic aids for peritonitis EXCEPT:",
+      "ar": "كلّ ما يلي من وسائل التشخيص المساعدة في التهاب الصفاق (peritonitis) ما عدا:",
+      "options_en": [
+        "Nasogastric drainage tube",
+        "Urine dipstix",
+        "Serum amylase estimation",
+        "Supine abdominal radiograph"
+      ],
+      "options_ar": [
+        "أنبوب تصريف أنفي معدي (nasogastric drainage tube)",
+        "شريط فحص البول (urine dipstix)",
+        "قياس الأميليز في المصل (serum amylase estimation)",
+        "صورة البطن بالأشعة السينية بوضعية الاستلقاء (supine abdominal radiograph)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Minute ventilation is the product of tidal volume and which of the following?",
+      "ar": "التهوية الدقيقة (minute ventilation) هي حاصل ضرب الحجم المدّي (tidal volume) في أي مما يلي؟",
+      "options_en": [
+        "Peak inspiratory pressure",
+        "Dead space volume",
+        "Airway resistance",
+        "Respiratory rate"
+      ],
+      "options_ar": [
+        "ضغط الشهيق الأقصى (peak inspiratory pressure)",
+        "حجم الحيّز الميّت (dead space volume)",
+        "مقاومة المسلك الهوائي (airway resistance)",
+        "معدل التنفس (respiratory rate)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Preoxygenation with 100% oxygen for 3 minutes before induction of anesthesia is performed mainly to increase ______.",
+      "ar": "تُجرى الأكسجة المسبقة (preoxygenation) بالأكسجين 100% لمدة 3 دقائق قبل بدء التخدير (induction of anesthesia) أساساً لزيادة ______.",
+      "options_en": [
+        "Lung compliance",
+        "Heart rate",
+        "Oxygen reserve in the lungs",
+        "Carbon dioxide elimination"
+      ],
+      "options_ar": [
+        "مطاوعة الرئة (lung compliance)",
+        "معدل ضربات القلب (heart rate)",
+        "مخزون الأكسجين في الرئتين (oxygen reserve)",
+        "التخلص من ثاني أكسيد الكربون (carbon dioxide elimination)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which phase of the capnography waveform represents the alveolar plateau?",
+      "ar": "أي طور من أطوار موجة تخطيط ثاني أكسيد الكربون الزفيري (capnography) يمثل الهضبة السنخية؟",
+      "options_en": [
+        "Phase II",
+        "Phase IV",
+        "Phase III",
+        "Phase I"
+      ],
+      "options_ar": [
+        "الطور الثاني (Phase II)",
+        "الطور الرابع (Phase IV)",
+        "الطور الثالث (Phase III)",
+        "الطور الأول (Phase I)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "After intubation, the endotracheal tube cuff pressure is 45 cmH2O. All of the following can result from this pressure EXCEPT:",
+      "ar": "بعد التنبيب (intubation)، ضغط الكُفّة (cuff) في الأنبوب الرغامي (endotracheal tube) هو 45 سم ماء. كل مما يلي يمكن أن ينتج عن هذا الضغط ما عدا:",
+      "options_en": [
+        "Tracheal stenosis",
+        "Postoperative sore throat",
+        "Tracheal mucosal ischaemia",
+        "Aspiration of gastric contents"
+      ],
+      "options_ar": [
+        "تضيّق الرغامي (tracheal stenosis)",
+        "ألم الحلق بعد العملية (postoperative sore throat)",
+        "إقفار مخاطية الرغامي (tracheal mucosal ischaemia)",
+        "الاستنشاق الرئوي (aspiration) لمحتويات المعدة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient with suspected hernia has no swelling while lying down. What should be done next to avoid missing an occult hernia?",
+      "ar": "مريض يُشتبه بإصابته بفتق (hernia) ولا يظهر لديه أي تورّم وهو مستلقٍ. ما الذي يجب فعله بعد ذلك لتجنّب تفويت فتق خفي (occult hernia)؟",
+      "options_en": [
+        "Ask him to cough only while lying down",
+        "Examine standing and ask him to cough",
+        "Examine standing without asking him to cough",
+        "Examine only while lying down"
+      ],
+      "options_ar": [
+        "طلب منه أن يسعل وهو مستلقٍ فقط",
+        "فحصه واقفاً وطلب منه أن يسعل",
+        "فحصه واقفاً دون أن يُطلب منه أن يسعل",
+        "فحصه مستلقياً فقط"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "All of the following weaken the abdominal wall and can cause a hernia EXCEPT:",
+      "ar": "كل مما يلي يُضعف جدار البطن ويمكن أن يسبب فتقاً (hernia) ما عدا:",
+      "options_en": [
+        "Weakness due to ageing and pregnancy",
+        "Sharp and blunt trauma",
+        "Genetic weakness of collagen",
+        "Decreased intra-abdominal pressure"
+      ],
+      "options_ar": [
+        "ضعف بسبب التقدم بالعمر والحمل",
+        "رضوض حادة وكليلة",
+        "ضعف وراثي في الكولاجين (collagen)",
+        "انخفاض الضغط داخل البطن"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "For a suspected incisional hernia, the most appropriate investigation is ______.",
+      "ar": "في حالة الاشتباه بفتق جراحي (incisional hernia)، الاستقصاء الأنسب هو ______.",
+      "options_en": [
+        "Plain X-ray",
+        "MRI scan",
+        "CT scan",
+        "Ultrasound scan"
+      ],
+      "options_ar": [
+        "الأشعة السينية البسيطة (plain X-ray)",
+        "التصوير بالرنين المغناطيسي (MRI scan)",
+        "التصوير المقطعي المحوسب (CT scan)",
+        "التصوير بالموجات فوق الصوتية (ultrasound scan)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "An athlete presents with groin pain and suspected hernia. Which investigation is most useful?",
+      "ar": "رياضي يعاني من ألم المغبن (sportsman's groin) ويُشتبه بإصابته بفتق (hernia). ما الاستقصاء الأكثر فائدة؟",
+      "options_en": [
+        "CT scan",
+        "MRI scan",
+        "Contrast radiology",
+        "Plain X-ray"
+      ],
+      "options_ar": [
+        "التصوير المقطعي المحوسب (CT scan)",
+        "التصوير بالرنين المغناطيسي (MRI scan)",
+        "التصوير الظليل (contrast radiology)",
+        "الأشعة السينية البسيطة (plain X-ray)"
+      ],
+      "answer": 1
+    }
+  ]
+}

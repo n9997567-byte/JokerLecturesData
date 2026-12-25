@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-1",
+  "questions": [
+    {
+      "en": "What is the alimentary canal?",
+      "ar": "ما القناة الهضمية (alimentary canal)؟",
+      "options_en": [
+        "Mucous membrane tube lined with muscle, mostly covered by peritoneum",
+        "Peritoneum tube lined with muscle, mostly covered by mucous membrane",
+        "Muscle tube lined with peritoneum, mostly covered by mucous membrane",
+        "Muscle tube lined with mucous membrane, mostly covered by peritoneum"
+      ],
+      "options_ar": [
+        "أنبوب من الغشاء المخاطي مبطّن بالعضلات، ومغطّى بالصفاق (peritoneum) في معظمه",
+        "أنبوب من الصفاق (peritoneum) مبطّن بالعضلات، ومغطّى بغشاء مخاطي في معظمه",
+        "أنبوب عضلي مبطّن بالصفاق (peritoneum)، ومغطّى بغشاء مخاطي في معظمه",
+        "أنبوب عضلي مبطّن بغشاء مخاطي، ومغطّى بالصفاق (peritoneum) في معظمه"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "All of the following are components of the mucous membrane of the alimentary tube EXCEPT:",
+      "ar": "كل ما يلي من مكونات الغشاء المخاطي للأنبوب الهضمي (alimentary tube) ما عدا:",
+      "options_en": [
+        "Epithelium",
+        "Peritoneum",
+        "Muscularis mucosae",
+        "Lamina propria"
+      ],
+      "options_ar": [
+        "الظهارة (epithelium)",
+        "الصفاق (peritoneum)",
+        "العضلة المخاطية (muscularis mucosae)",
+        "الصفيحة المخصوصة (lamina propria)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "The abdomen is divided into ___ regions, and the muscular wall of the alimentary canal, from the upper end of the oesophagus to the lower end of the rectum, is in ___ separate layers.",
+      "ar": "يُقسَّم البطن إلى ___ مناطق، ويتكوّن الجدار العضلي للقناة الهضمية (alimentary canal)، من الطرف العلوي للمريء (oesophagus) إلى الطرف السفلي للمستقيم (rectum)، من ___ طبقات منفصلة.",
+      "options_en": [
+        "Nine regions; three layers",
+        "Six regions; two layers",
+        "Nine regions; two layers",
+        "Six regions; three layers"
+      ],
+      "options_ar": [
+        "تسع مناطق؛ ثلاث طبقات",
+        "ست مناطق؛ طبقتان",
+        "تسع مناطق؛ طبقتان",
+        "ست مناطق؛ ثلاث طبقات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During abdominal surgery, a segment of gut is found plastered down to the posterior abdominal wall and does not swing free on a mesentery. Which segment is this?",
+      "ar": "أثناء جراحة في البطن، وُجد جزء من الأمعاء ملتصقاً بالجدار البطني الخلفي، ولا يتأرجح حراً على المساريقا (mesentery). ما هذا الجزء؟",
+      "options_en": [
+        "Duodenum",
+        "Stomach",
+        "Small intestine",
+        "Oesophagus"
+      ],
+      "options_ar": [
+        "الاثنا عشر (duodenum)",
+        "المعدة (stomach)",
+        "الأمعاء الدقيقة (small intestine)",
+        "المريء (oesophagus)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which patient is at greatest risk of acute ascending bacterial sialadenitis?",
+      "ar": "أي مريض هو الأكثر عرضة لخطر التهاب الغدة اللعابية البكتيري الصاعد الحاد؟",
+      "options_en": [
+        "Dehydrated young adult after minor surgery",
+        "Hydrated elderly patient after major surgery",
+        "Well-hydrated child after minor surgery",
+        "Dehydrated elderly patient after major surgery"
+      ],
+      "options_ar": [
+        "شاب بالغ مصاب بالجفاف بعد جراحة صغرى",
+        "مريض مسنّ دون جفاف بعد جراحة كبرى",
+        "طفل دون جفاف بعد جراحة صغرى",
+        "مريض مسنّ مصاب بالجفاف بعد جراحة كبرى"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A child with painful parotid swelling later develops pain and swelling of a testis. Which complication of mumps is this?",
+      "ar": "طفل لديه تورم نكفي مؤلم، ثم ظهر لديه لاحقاً ألم وتورم في الخصية. ما مضاعفة النكاف (mumps) هذه؟",
+      "options_en": [
+        "Pancreatitis",
+        "Parotid swelling",
+        "Orchitis",
+        "Oophoritis"
+      ],
+      "options_ar": [
+        "التهاب البنكرياس (pancreatitis)",
+        "التورم النكفي",
+        "التهاب الخصية (orchitis)",
+        "التهاب المبيض (oophoritis)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "In mumps, symptoms resolve within ______, and treatment is ______.",
+      "ar": "في النكاف (mumps)، تزول الأعراض خلال ______، والعلاج هو ______.",
+      "options_en": [
+        "5-10 days; regular paracetamol and adequate oral fluids",
+        "1-2 days; regular paracetamol and adequate oral fluids",
+        "5-10 days; occasional paracetamol and restricted oral fluids",
+        "3-4 weeks; regular paracetamol and adequate oral fluids"
+      ],
+      "options_ar": [
+        "5-10 أيام؛ باراسيتامول منتظم وسوائل فموية كافية",
+        "1-2 أيام؛ باراسيتامول منتظم وسوائل فموية كافية",
+        "5-10 أيام؛ باراسيتامول عند الحاجة وتقييد السوائل الفموية",
+        "3-4 أسابيع؛ باراسيتامول منتظم وسوائل فموية كافية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All of the following are features of acute ascending bacterial sialadenitis EXCEPT:",
+      "ar": "كل ما يلي من سمات التهاب الغدة اللعابية البكتيري الصاعد الحاد ما عدا:",
+      "options_en": [
+        "Pyrexia",
+        "Nausea",
+        "Tender, painful parotid swelling",
+        "Generalised malaise"
+      ],
+      "options_ar": [
+        "حمى (pyrexia)",
+        "الغثيان (nausea)",
+        "تورم نكفي مؤلم عند اللمس",
+        "توعك عام"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A student counts salivary glands in a model: 4 main glands and approximately 450 minor glands. What is the approximate total?",
+      "ar": "يعدّ طالب الغدد اللعابية في نموذج: 4 غدد لعابية رئيسة و450 غدة لعابية صغيرة تقريبًا. ما العدد الكلي التقريبي؟",
+      "options_en": [
+        "458",
+        "454",
+        "450",
+        "446"
+      ],
+      "options_ar": [
+        "458",
+        "454",
+        "450",
+        "446"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Of the 4 main salivary glands, 2 are submandibular glands. What fraction are submandibular?",
+      "ar": "من الغدد اللعابية الرئيسة الأربع، غدتان تحت الفك (submandibular). ما الكسر الذي تمثله الغدد تحت الفك؟",
+      "options_en": [
+        "1/2",
+        "3/4",
+        "2/3",
+        "1/4"
+      ],
+      "options_ar": [
+        "النصف",
+        "ثلاثة أرباع",
+        "الثلثان",
+        "الربع"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Approximately 450 minor salivary glands are in the oral mucosa at all of the following sites EXCEPT:",
+      "ar": "توجد نحو 450 غدة لعابية صغيرة في مخاطية جوف الفم في جميع المواقع التالية ما عدا:",
+      "options_en": [
+        "Lips",
+        "Cheeks",
+        "Palate",
+        "Nasal mucosa"
+      ],
+      "options_ar": [
+        "الشفتان",
+        "الخدان",
+        "الحنك",
+        "مخاطية الأنف"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "During abdominal surgery, a patient needs access to the perineum. Which position should be used?",
+      "ar": "أثناء جراحة البطن، يحتاج المريض إلى الوصول إلى العجان. أي وضعية يجب استخدامها؟",
+      "options_en": [
+        "Prone",
+        "Legs-up",
+        "Supine",
+        "Lateral"
+      ],
+      "options_ar": [
+        "الاستلقاء على البطن",
+        "وضعية رفع الساقين",
+        "الاستلقاء على الظهر (supine)",
+        "الوضعية الجانبية (lateral)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "The parotid gland is the most common site for salivary tumours; ___ of parotid tumours are benign.",
+      "ar": "الغدة النكفية هي أكثر مواقع أورام الغدد اللعابية شيوعاً؛ و___ من أورام الغدة النكفية حميدة.",
+      "options_en": [
+        "10–20%",
+        "50–60%",
+        "80–90%",
+        "30–40%"
+      ],
+      "options_ar": [
+        "10–20٪",
+        "50–60٪",
+        "80–90٪",
+        "30–40٪"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with a right parotid tumour has swelling of the right soft palate, and MRI shows a large tumour occupying the parapharyngeal space. Which lobe is involved?",
+      "ar": "مريض لديه ورم في الغدة النكفية اليمنى مع تورّم في الحنك الرخو الأيمن، ويُظهر التصوير بالرنين المغناطيسي (MRI) ورماً كبيراً يشغل الحيّز جانب البلعوم. أيّ فصّ مصاب؟",
+      "options_en": [
+        "Superficial lobe",
+        "Deep lobe",
+        "Lower pole",
+        "Upper pole"
+      ],
+      "options_ar": [
+        "الفص السطحي (superficial lobe)",
+        "الفص العميق (deep lobe)",
+        "القطب السفلي (lower pole)",
+        "القطب العلوي (upper pole)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which procedure is performed when histology shows clear evidence of a high-grade malignant parotid tumour?",
+      "ar": "ما الإجراء الذي يُجرى عند وجود دليل نسيجي واضح على ورم خبيث عالٍ الدرجة في الغدة النكفية؟",
+      "options_en": [
+        "Subtotal parotidectomy",
+        "Total parotidectomy",
+        "Radical parotidectomy",
+        "Superficial parotidectomy"
+      ],
+      "options_ar": [
+        "الاستئصال النكفي الجزئي (subtotal parotidectomy)",
+        "الاستئصال النكفي الكلي (total parotidectomy)",
+        "الاستئصال النكفي الجذري (radical parotidectomy)",
+        "الاستئصال النكفي السطحي (superficial parotidectomy)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "All of the following are complications of parotid gland surgery EXCEPT:",
+      "ar": "كل ما يلي من مضاعفات جراحة الغدة النكفية ما عدا:",
+      "options_en": [
+        "Deflection of the ear lobe",
+        "Haematoma",
+        "Infection",
+        "Facial nerve injury"
+      ],
+      "options_ar": [
+        "انحراف شحمة الأذن (deflection of the ear lobe)",
+        "ورم دموي (haematoma)",
+        "عدوى (infection)",
+        "إصابة العصب الوجهي (facial nerve injury)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient develops acute painful swelling in the submandibular gland region, precipitated by eating. What is the most likely cause?",
+      "ar": "يظهر لدى مريض تورّم مؤلم حاد في منطقة الغدة تحت الفك (submandibular gland)، يستثار بالأكل. ما السبب الأرجح؟",
+      "options_en": [
+        "Viral infection",
+        "Stone formation (sialolithiasis)",
+        "Bacterial infection",
+        "Trauma"
+      ],
+      "options_ar": [
+        "عدوى فيروسية",
+        "تكوّن الحصيات (sialolithiasis)",
+        "عدوى بكتيرية",
+        "رضح"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "All of the following are true about minor salivary gland tumours EXCEPT:",
+      "ar": "كل ما يلي صحيح عن أورام الغدد اللعابية الصغيرة (minor salivary gland tumours) باستثناء:",
+      "options_en": [
+        "Lower lip is a common site",
+        "Palate is a common site",
+        "Upper lip is a common site",
+        "Up to 90% are malignant"
+      ],
+      "options_ar": [
+        "الشفة السفلية من المواقع الشائعة",
+        "الحنك من المواقع الشائعة",
+        "الشفة العليا من المواقع الشائعة",
+        "ما يصل إلى 90% منها خبيثة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A stone is lying within the submandibular duct in the floor of the mouth. What can be done?",
+      "ar": "توجد حصاة داخل قناة الغدة تحت الفك (submandibular duct) في أرضية الفم. ما الذي يمكن عمله؟",
+      "options_en": [
+        "Excise the palate",
+        "Remove the stone",
+        "Excise the lower lip",
+        "Excise the submandibular gland"
+      ],
+      "options_ar": [
+        "استئصال الحنك",
+        "إزالة الحصاة",
+        "استئصال الشفة السفلية",
+        "استئصال الغدة تحت الفك"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "For which pair of conditions is submandibular gland excision indicated?",
+      "ar": "لأيّ زوج من الحالات يُستطب استئصال الغدة تحت الفك (submandibular gland)؟",
+      "options_en": [
+        "Sialadenitis and mucous retention cyst",
+        "Mucous retention cyst and a duct stone",
+        "Salivary tumours and a duct stone",
+        "Sialadenitis and salivary tumours"
+      ],
+      "options_ar": [
+        "التهاب الغدة اللعابية (sialadenitis) وكيسة احتباس مخاطية",
+        "كيسة احتباس مخاطية وحصاة في القناة",
+        "أورام الغدد اللعابية وحصاة في القناة",
+        "التهاب الغدة اللعابية (sialadenitis) وأورام الغدد اللعابية"
+      ],
+      "answer": 3
+    }
+  ]
+}

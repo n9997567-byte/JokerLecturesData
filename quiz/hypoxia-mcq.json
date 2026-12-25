@@ -1,0 +1,515 @@
+{
+  "id": "hypoxia-mcq",
+  "questions": [
+    {
+      "en": "A 50-year-old man becomes hypoxemic after induction; the tracheal tube is in the esophagus. In the ABCDE causes of hypoxia, which category is this?",
+      "ar": "رجل عمره 50 سنة حدث عنده نقص الأكسجة (hypoxia) بعد بدء التخدير، ووُجد الأنبوب الرغامي (endotracheal tube) في المريء. ضمن أسباب نقص الأكسجة ABCDE، إلى أي مجموعة ينتمي هذا السبب؟",
+      "options_en": [
+        "Breathing",
+        "Equipment",
+        "Circulation",
+        "Airway"
+      ],
+      "options_ar": [
+        "التنفس (Breathing)",
+        "المعدات (Equipment)",
+        "الدورة الدموية (Circulation)",
+        "المسلك الهوائي (Airway)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman during anesthesia is silent, with no gas passing between the vocal cords. What is the most likely diagnosis?",
+      "ar": "امرأة عمرها 30 سنة أثناء التخدير أصبحت صامتة، ولا يمر أي غاز بين الحبال الصوتية. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Mild laryngospasm",
+        "Severe bronchospasm",
+        "Pneumothorax",
+        "Severe laryngospasm"
+      ],
+      "options_ar": [
+        "تشنّج الحنجرة الخفيف (mild laryngospasm)",
+        "تشنّج القصبات الشديد (severe bronchospasm)",
+        "استرواح الصدر (pneumothorax)",
+        "تشنّج الحنجرة الشديد (severe laryngospasm)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which timing sequence is correct?",
+      "ar": "أي تسلسل زمني صحيح؟",
+      "options_en": [
+        "Pulse oximetry and monitoring standards, both in the 1980s",
+        "Pulse oximetry in the 1980s, monitoring standards in the 1990s",
+        "Monitoring standards in the 1980s, pulse oximetry in the 1990s",
+        "Pulse oximetry and monitoring standards, both in the 1990s"
+      ],
+      "options_ar": [
+        "قياس التأكسج النبضي (pulse oximetry) ومعايير المراقبة، كلاهما في الثمانينيات",
+        "قياس التأكسج النبضي (pulse oximetry) في الثمانينيات، ومعايير المراقبة في التسعينيات",
+        "معايير المراقبة في الثمانينيات، وقياس التأكسج النبضي (pulse oximetry) في التسعينيات",
+        "قياس التأكسج النبضي (pulse oximetry) ومعايير المراقبة، كلاهما في التسعينيات"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old man is hypoxemic during surgery, with hypovolemia and an abnormal heart rhythm. What is the main problem?",
+      "ar": "رجل عمره 70 سنة عنده نقص الأكسجة (hypoxia) أثناء الجراحة، مع نقص حجم الدم واضطراب نظم القلب. ما المشكلة الرئيسية؟",
+      "options_en": [
+        "Failed oxygen transport to the tissues",
+        "Paralysis of the respiratory muscles",
+        "Inadequate oxygen reaching the alveoli",
+        "Obstructed oxygen entry to the lungs"
+      ],
+      "options_ar": [
+        "فشل نقل الأوكسيجين إلى الأنسجة",
+        "شلل عضلات التنفس",
+        "وصول كمية غير كافية من الأوكسيجين إلى الأسناخ",
+        "انسداد دخول الأوكسيجين إلى الرئتين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 42-year-old woman develops anaphylaxis after an artificial colloid during anesthesia. All are management steps EXCEPT:",
+      "ar": "أصيبت امرأة عمرها 42 سنة بحساسية شديدة (anaphylaxis) بعد محلول غرواني صناعي أثناء التخدير. كل ما يلي من خطوات العلاج ما عدا:",
+      "options_en": [
+        "Give succinylcholine",
+        "Give adrenaline",
+        "Stop the causative agent",
+        "Give 100% oxygen"
+      ],
+      "options_ar": [
+        "إعطاء سكسينيل كولين (succinylcholine)",
+        "إعطاء أدرينالين (adrenaline)",
+        "إيقاف المادة المسببة",
+        "إعطاء أوكسيجين 100%"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man has interrupted oxygen delivery during maintenance. Which pair contains only equipment checks?",
+      "ar": "انقطع وصول الأوكسيجين إلى رجل عمره 55 سنة أثناء استمرار التخدير. أي زوج يضم فحصاً للمعدات فقط؟",
+      "options_en": [
+        "Check empty cylinder; give bronchodilator",
+        "Check circuit obstruction; give adrenaline",
+        "Check central supply; give antihistamine",
+        "Check circuit obstruction and empty cylinder"
+      ],
+      "options_ar": [
+        "فحص الأسطوانة الفارغة؛ إعطاء موسّع قصبات",
+        "فحص انسداد دائرة التنفس؛ إعطاء أدرينالين",
+        "فحص الإمداد المركزي؛ إعطاء مضاد هيستامين",
+        "فحص انسداد دائرة التنفس والأسطوانة الفارغة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 28-year-old man receiving sevoflurane and succinylcholine develops unexplained raised ETCO2, muscle rigidity, and tachycardia. What is most likely?",
+      "ar": "رجل عمره 28 سنة يتلقى سيفوفلوران (sevoflurane) وسكسينيل كولين (succinylcholine)، وظهر عنده ارتفاع غير مفسّر في ETCO2 وتصلّب عضلات وتسارع ضربات القلب. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Anaphylaxis",
+        "Malignant hyperthermia",
+        "Equipment failure",
+        "Latex allergy"
+      ],
+      "options_ar": [
+        "حساسية شديدة (anaphylaxis)",
+        "فرط الحرارة الخبيث (malignant hyperthermia)",
+        "عطل المعدات",
+        "حساسية اللاتكس (latex)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which pair are rare triggers of malignant hyperthermia in humans?",
+      "ar": "أي زوج يُعد من المحفّزات النادرة لفرط الحرارة الخبيث (malignant hyperthermia) عند الإنسان؟",
+      "options_en": [
+        "Blood and latex rubber",
+        "Adrenaline and steroids",
+        "Latex rubber and artificial colloid",
+        "Vigorous exercise and heat"
+      ],
+      "options_ar": [
+        "الدم ومطاط اللاتكس",
+        "الأدرينالين والستيرويدات",
+        "مطاط اللاتكس والمحلول الغرواني الصناعي",
+        "الجهد العضلي الشديد والحرارة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "An infant has stomach distension and difficult facemask ventilation. What is the likely mechanism?",
+      "ar": "رضيع لديه انتفاخ في المعدة وصعوبة في التهوية (ventilation) بالقناع. ما الآلية الأرجح؟",
+      "options_en": [
+        "Poorly reversed muscle relaxant depresses breathing",
+        "Vena cava compression reduces venous return",
+        "Excessive halothane depresses the heart",
+        "Stomach distension splints the diaphragm"
+      ],
+      "options_ar": [
+        "معاكسة الإحصار غير الكافية لمُرخٍ عضلي تثبّط التنفس",
+        "ضغط الوريد الأجوف يقلّل العود الوريدي",
+        "الهالوثان الزائد يثبّط القلب",
+        "انتفاخ المعدة يقيّد حركة الحجاب الحاجز"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A previously well-saturated intubated patient becomes hypoxic, and tube position is doubtful. What is the best action?",
+      "ar": "مريض مُنبَّب كان تشبّعه جيداً، ثم ظهر لديه نقص الأكسجة (hypoxia) وأصبح موضع الأنبوب مشكوكاً فيه. ما أفضل إجراء؟",
+      "options_en": [
+        "Deepen anesthesia with more volatile agent",
+        "Give an opioid and observe breathing",
+        "Check wound swabs and continue ventilation",
+        "Check the endotracheal tube and remove it if in doubt"
+      ],
+      "options_ar": [
+        "تعميق التخدير بمزيد من العامل الطيّار",
+        "إعطاء أفيوني ومراقبة التنفس",
+        "فحص شاش الجرح ومتابعة التهوية",
+        "فحص الأنبوب الرغامي (endotracheal tube) ونزعه عند الشك"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A pregnant patient under anesthesia has poor peripheral perfusion and loss of the pulse oximeter waveform. Which cause should be checked?",
+      "ar": "مريضة حامل تحت التخدير لديها تروية طرفية ضعيفة وفقدان موجة جهاز قياس التأكسج النبضي (pulse oximeter). ما السبب الذي يجب فحصه؟",
+      "options_en": [
+        "Bronchospasm preventing oxygen reaching alveoli",
+        "Opioid depressing breathing",
+        "Pulmonary edema preventing oxygen reaching alveoli",
+        "Vena cava compression by gravid uterus"
+      ],
+      "options_ar": [
+        "تشنّج القصبات (bronchospasm) يمنع وصول الأوكسيجين إلى الحويصلات",
+        "الأفيوني يثبّط التنفس",
+        "الوذمة الرئوية تمنع وصول الأوكسيجين إلى الحويصلات",
+        "ضغط الرحم الحامل على الوريد الأجوف"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which drug effect mainly threatens circulation, not breathing?",
+      "ar": "ما تأثير الدواء الذي يهدّد الدورة الدموية أساساً، لا التنفس؟",
+      "options_en": [
+        "Opioid depressing breathing",
+        "Excessive halothane causing cardiac depression",
+        "Sedative depressing breathing",
+        "Muscle relaxant without reversal depressing breathing ability"
+      ],
+      "options_ar": [
+        "الأفيوني يثبّط التنفس",
+        "الهالوثان (halothane) الزائد يسبّب تثبيط القلب",
+        "المهدّئ يثبّط التنفس",
+        "معاكسة الإحصار غير الكافية لمُرخٍ عضلي تثبّط القدرة على التنفس"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 62-year-old man under anesthesia becomes hypoxemic after anesthesia is deepened, with depressed breathing and circulation. What is the most likely cause?",
+      "ar": "رجل عمره 62 سنة تحت التخدير أصبح لديه نقص الأكسجة (hypoxia) بعد تعميق التخدير، مع ضعف التنفس والدورة الدموية. ما السبب الأرجح؟",
+      "options_en": [
+        "Deep anesthesia depressing breathing and circulation",
+        "Muscle relaxant paralyzing respiratory muscles",
+        "Anaphylaxis causing bronchospasm and low cardiac output",
+        "High spinal anesthesia causing inadequate breathing"
+      ],
+      "options_ar": [
+        "تخدير عميق يضعف التنفس والدورة الدموية",
+        "مُرخٍ عضلي (muscle relaxant) يشلّ عضلات التنفس",
+        "الحساسية المفرطة (anaphylaxis) تسبب تشنّج القصبات وانخفاض النتاج القلبي",
+        "تخدير شوكي عالٍ (high spinal anesthesia) يسبب تنفساً غير كافٍ"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 38-year-old woman receives a muscle relaxant at induction and makes no respiratory effort, although her airway is clear. Why is she at risk of hypoxia?",
+      "ar": "امرأة عمرها 38 سنة، بعد إعطاء مُرخٍ عضلي (muscle relaxant) عند بدء التخدير (induction of anesthesia) توقّف جهدها التنفسي رغم أن مسلكها الهوائي مفتوح. لماذا هي معرّضة لنقص الأكسجة (hypoxia)؟",
+      "options_en": [
+        "Aspirated vomit blocks the airway",
+        "Circulatory failure prevents oxygen transport to tissues",
+        "The tracheal tube is in the esophagus",
+        "Respiratory muscles are paralyzed, so breathing is inadequate"
+      ],
+      "options_ar": [
+        "القيء الذي دخل المسلك الهوائي يسدّه",
+        "فشل الدورة الدموية يمنع نقل الأوكسيجين إلى الأنسجة",
+        "الأنبوب الرغامي (endotracheal tube) موجود في المريء",
+        "عضلات التنفس مشلولة، فيصبح التنفس غير كافٍ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man develops shallow, inadequate breathing and hypoxemia after high spinal anesthesia. How does this cause hypoxia?",
+      "ar": "رجل عمره 45 سنة أصبح تنفسه سطحياً وغير كافٍ وحدث لديه نقص الأكسجة (hypoxia) بعد تخدير شوكي عالٍ (high spinal anesthesia). كيف يسبب هذا نقص الأكسجة؟",
+      "options_en": [
+        "Not enough oxygen reaches the alveoli",
+        "An empty cylinder interrupts oxygen supply",
+        "Oxygen is not transported to the tissues",
+        "Pneumothorax collapses the affected lung"
+      ],
+      "options_ar": [
+        "لا يصل أوكسيجين كافٍ إلى الحويصلات الهوائية",
+        "أسطوانة أوكسيجين فارغة تقطع إمداد الأوكسيجين",
+        "لا يُنقل الأوكسيجين إلى الأنسجة",
+        "استرواح الصدر (pneumothorax) يجعل الرئة المصابة تنكمش"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Anaphylaxis during anesthesia can impair oxygenation through which pair of effects?",
+      "ar": "الحساسية المفرطة (anaphylaxis) أثناء التخدير يمكن أن تضعف الأكسجة (oxygenation) بأيّ تأثيرين؟",
+      "options_en": [
+        "Bronchospasm and raised cardiac output",
+        "Laryngospasm and raised cardiac output",
+        "Laryngospasm and low cardiac output",
+        "Bronchospasm and low cardiac output"
+      ],
+      "options_ar": [
+        "تشنّج القصبات (bronchospasm) وارتفاع النتاج القلبي",
+        "تشنّج الحنجرة (laryngospasm) وارتفاع النتاج القلبي",
+        "تشنّج الحنجرة (laryngospasm) وانخفاض النتاج القلبي",
+        "تشنّج القصبات (bronchospasm) وانخفاض النتاج القلبي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 34-year-old woman develops anaphylaxis during anesthesia after latex exposure. What starting intravenous saline bolus should be given?",
+      "ar": "أصيبت امرأة عمرها 34 سنة بالحساسية المفرطة (anaphylaxis) أثناء التخدير بعد التعرّض للاتكس. ما دفعة المحلول الملحي الوريدي (intravenous saline) التي تُعطى في البداية؟",
+      "options_en": [
+        "20 ml/kg",
+        "5 ml/kg",
+        "10 ml/kg",
+        "30 ml/kg"
+      ],
+      "options_ar": [
+        "20 مل/كغ",
+        "5 مل/كغ",
+        "10 مل/كغ",
+        "30 مل/كغ"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man develops anaphylaxis after receiving blood during surgery. What concentration of oxygen should be administered?",
+      "ar": "أصيب رجل عمره 58 سنة بالحساسية المفرطة (anaphylaxis) بعد إعطائه دماً أثناء الجراحة. ما تركيز الأوكسيجين الذي يجب إعطاؤه؟",
+      "options_en": [
+        "80%",
+        "100%",
+        "40%",
+        "60%"
+      ],
+      "options_ar": [
+        "80%",
+        "100%",
+        "40%",
+        "60%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 66-year-old woman has interrupted oxygen delivery during maintenance; the cylinder is not empty, and the circuit and tracheal tube are connected and unobstructed. What should be checked next?",
+      "ar": "انقطع وصول الأوكسيجين إلى امرأة عمرها 66 سنة أثناء استمرار التخدير؛ الأسطوانة ليست فارغة، والدائرة والأنبوب الرغامي (tracheal tube) متصلان وغير مسدودين. ما الذي يجب فحصه بعد ذلك؟",
+      "options_en": [
+        "Oxygen cylinder content",
+        "Tracheal tube disconnection",
+        "Breathing circuit obstruction",
+        "Central hospital oxygen supply"
+      ],
+      "options_ar": [
+        "محتوى أسطوانة الأوكسيجين",
+        "انفصال الأنبوب الرغامي",
+        "انسداد دائرة التنفس",
+        "إمداد الأوكسيجين المركزي في المستشفى"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 27-year-old man appears completely normal before anesthesia. Why does this not exclude malignant hyperthermia susceptibility?",
+      "ar": "يبدو رجل عمره 27 سنة طبيعياً تماماً قبل التخدير. لماذا لا ينفي هذا قابليته للإصابة بفرط الحرارة الخبيث (malignant hyperthermia)؟",
+      "options_en": [
+        "Rhabdomyolysis occurs in all susceptible patients without triggers",
+        "Almost all susceptible patients have no phenotypic changes without anesthesia",
+        "Susceptible patients always have muscle rigidity without anesthesia",
+        "Hyperthermia is always present before anesthesia"
+      ],
+      "options_ar": [
+        "يحدث انحلال العضلات (rhabdomyolysis) لدى كل القابلين للإصابة بدون محفّزات",
+        "لا توجد تغيّرات ظاهرية (phenotypic changes) لدى كل المرضى القابلين للإصابة تقريباً بدون تخدير",
+        "توجد دائماً صلابة في العضلات لدى القابلين للإصابة بدون تخدير",
+        "يوجد دائماً فرط حرارة قبل التخدير"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 64-year-old man under anesthesia has vomit and blood in the airway and becomes hypoxemic. How does this cause hypoxia?",
+      "ar": "رجل عمره 64 سنة تحت التخدير، لديه قيء ودم في المسلك الهوائي (airway)، وأصبح لديه نقص الأكسجة (hypoxia). كيف يحدث نقص الأكسجة هنا؟",
+      "options_en": [
+        "It depresses the heart and reduces circulation.",
+        "It obstructs the airway and blocks gas entry to the lungs.",
+        "It causes bronchospasm and skin flushing.",
+        "It paralyzes the respiratory muscles."
+      ],
+      "options_ar": [
+        "يُضعف القلب ويقلّل الدورة الدموية.",
+        "يسدّ المسلك الهوائي ويمنع دخول الغاز إلى الرئتين.",
+        "يسبب تشنّج القصبات (bronchospasm) واحمرار الجلد.",
+        "يشلّ عضلات التنفس."
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 52-year-old woman with pulmonary edema is hypoxemic despite a clear airway. Why does oxygenation fail?",
+      "ar": "امرأة عمرها 52 سنة لديها وذمة رئوية (pulmonary edema) ونقص الأكسجة (hypoxia) رغم أن المسلك الهوائي مفتوح. لماذا تفشل الأكسجة (oxygenation)؟",
+      "options_en": [
+        "Excess halothane depresses the heart.",
+        "A poorly reversed muscle relaxant prevents breathing.",
+        "Surgical compression of the vena cava impairs venous return.",
+        "Oxygen cannot reach the alveoli to combine with hemoglobin."
+      ],
+      "options_ar": [
+        "يُضعف الهالوثان (halothane) الزائد عمل القلب.",
+        "تمنع معاكسة الإحصار غير الكافية بعد مُرخٍ عضلي التنفسَ.",
+        "يقلّل ضغط الجراحة على الوريد الأجوف عودة الدم الوريدي.",
+        "لا يصل الأوكسيجين إلى الحويصلات الهوائية (alveoli) ليرتبط بالهيموغلوبين (hemoglobin)."
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 71-year-old woman in septic shock becomes hypoxemic and has poor peripheral perfusion. What is the mechanism?",
+      "ar": "امرأة عمرها 71 سنة في صدمة إنتانية (septic shock) أصبح لديها نقص الأكسجة وضعف التروية الطرفية (peripheral perfusion). ما الآلية؟",
+      "options_en": [
+        "Vomit or blood obstructs her airway.",
+        "Shock has made her circulation inadequate.",
+        "Lung collapse prevents oxygen reaching the alveoli.",
+        "Her respiratory muscles are paralyzed."
+      ],
+      "options_ar": [
+        "يسدّ القيء أو الدم مسلكها الهوائي.",
+        "جعلت الصدمة دورتها الدموية غير كافية.",
+        "يمنع الانخماص الرئوي وصول الأوكسيجين إلى الحويصلات الهوائية.",
+        "عضلات التنفس لديها مشلولة."
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 39-year-old man in recovery after opioids and sedatives has shallow breathing and hypoxia, despite a clear airway. Why is he hypoxemic?",
+      "ar": "رجل عمره 39 سنة في الإفاقة بعد الأفيونات (opioids) والمهدئات، تنفسه سطحي ولديه نقص الأكسجة رغم أن المسلك الهوائي مفتوح. لماذا لديه نقص الأكسجة؟",
+      "options_en": [
+        "Vena cava compression impairs his venous return.",
+        "Pulmonary edema prevents oxygen reaching his alveoli.",
+        "Blood obstructs his airway and blocks gas entry.",
+        "The drugs depress his breathing."
+      ],
+      "options_ar": [
+        "الضغط على الوريد الأجوف (vena cava) يقلّل عودة الدم الوريدي لديه.",
+        "تمنع الوذمة الرئوية وصول الأوكسيجين إلى حويصلاته الهوائية.",
+        "يسدّ الدم مسلكه الهوائي ويمنع دخول الغاز.",
+        "تُضعف الأدوية تنفسه."
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man becomes hypoxemic during surgery. A pneumothorax has collapsed the affected lung. In the ABCDE causes of hypoxia, which category is this?",
+      "ar": "رجل عمره 60 سنة انخفض أوكسيجين دمه أثناء الجراحة، وسبّب الاسترواح الصدري (pneumothorax) انخماص الرئة المصابة. ضمن أسباب نقص الأكسجة (hypoxia) حسب ABCDE، إلى أي مجموعة ينتمي هذا السبب؟",
+      "options_en": [
+        "Breathing",
+        "Circulation",
+        "Airway",
+        "Equipment"
+      ],
+      "options_ar": [
+        "التنفس (Breathing)",
+        "الدورة الدموية (Circulation)",
+        "المسلك الهوائي (Airway)",
+        "المعدات (Equipment)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "An 8-year-old girl during anesthesia has a high-pitched inspiratory noise. What is the most likely diagnosis?",
+      "ar": "فتاة عمرها 8 سنوات أثناء التخدير يصدر عنها صوت شهيق عالي النبرة. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Severe bronchospasm",
+        "Pneumothorax",
+        "Severe laryngospasm",
+        "Mild laryngospasm"
+      ],
+      "options_ar": [
+        "تشنّج القصبات الشديد (severe bronchospasm)",
+        "الاسترواح الصدري (pneumothorax)",
+        "تشنّج الحنجرة الشديد (severe laryngospasm)",
+        "تشنّج الحنجرة الخفيف (mild laryngospasm)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Since pulse oximetry and monitoring standards were introduced, anesthesia-related deaths have decreased by about how much?",
+      "ar": "منذ إدخال قياس التأكسج النبضي (pulse oximetry) ومعايير المراقبة، كم انخفضت الوفيات المرتبطة بالتخدير تقريباً؟",
+      "options_en": [
+        "2-fold",
+        "5-fold",
+        "Nearly 20-fold",
+        "100-fold"
+      ],
+      "options_ar": [
+        "نحو ضعفين",
+        "نحو 5 أضعاف",
+        "نحو 20 ضعفاً",
+        "نحو 100 ضعف"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman develops severe bronchospasm during anesthesia and becomes hypoxemic. Why is carbon dioxide removal also impaired?",
+      "ar": "امرأة عمرها 45 سنة أصيبت بتشنّج القصبات الشديد (severe bronchospasm) أثناء التخدير وانخفض أوكسيجين دمها. لماذا يتأثر أيضاً خروج ثاني أكسيد الكربون؟",
+      "options_en": [
+        "The breathing circuit is disconnected",
+        "Oxygen is not transported from the blood to the tissues",
+        "Too little oxygen reaches the lungs and too little carbon dioxide leaves them",
+        "The respiratory muscles are paralyzed"
+      ],
+      "options_ar": [
+        "تنفصل دائرة التنفس",
+        "لا يُنقل الأوكسيجين من الدم إلى الأنسجة",
+        "يصل أوكسيجين قليل إلى الرئتين ويخرج منهما ثاني أكسيد كربون قليل",
+        "تُصاب عضلات التنفس بالشلل"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 40-year-old woman develops anaphylaxis during anesthesia after a drug. Which drug is only to be considered, rather than definitely given?",
+      "ar": "أُصيبت امرأة عمرها 40 سنة بحساسية شديدة (anaphylaxis) أثناء التخدير بعد دواء. أيّ دواء يُفكَّر في إعطائه فقط، ولا يُعطى بشكل مؤكّد؟",
+      "options_en": [
+        "Steroids",
+        "Bronchodilators",
+        "Adrenaline",
+        "Antihistamine"
+      ],
+      "options_ar": [
+        "الستيرويدات (steroids)",
+        "موسّعات القصبات (bronchodilators)",
+        "الأدرينالين (adrenaline)",
+        "مضاد الهيستامين (antihistamine)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All are potent inhalation agents that can trigger malignant hyperthermia EXCEPT:",
+      "ar": "كلّ ما يلي عوامل استنشاق قوية يمكن أن تُسبّب فرط الحرارة الخبيث (malignant hyperthermia)، ما عدا:",
+      "options_en": [
+        "Sevoflurane",
+        "Succinylcholine",
+        "Desflurane",
+        "Halothane"
+      ],
+      "options_ar": [
+        "سيفوفلوران (sevoflurane)",
+        "سكسينيل كولين (succinylcholine)",
+        "ديسفلوران (desflurane)",
+        "هالوثان (halothane)"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "id": "iv-fluids-mcq",
+  "questions": [
+    {
+      "en": "A 38-year-old woman in recovery receives a hypotonic fluid. Which compartment does water favor entering?",
+      "ar": "تتلقّى امرأة عمرها 38 سنة في الإفاقة سائلاً ناقص التوتر (hypotonic fluid). أيّ حيّز يفضّل الماء الدخول إليه؟",
+      "options_en": [
+        "Interstitial compartment",
+        "Intracellular compartment",
+        "Extracellular compartment",
+        "Intravascular compartment"
+      ],
+      "options_ar": [
+        "الحيّز بين الخلايا (interstitial compartment)",
+        "الحيّز داخل الخلايا (intracellular compartment)",
+        "الحيّز خارج الخلايا (extracellular compartment)",
+        "الحيّز داخل الأوعية (intravascular compartment)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A solution containing larger molecules, such as albumin, is classified as which type?",
+      "ar": "محلول يحتوي على جزيئات أكبر، مثل الألبومين (albumin)، يُصنَّف ضمن أيّ نوع؟",
+      "options_en": [
+        "Balanced crystalloid",
+        "Colloid",
+        "Crystalloid",
+        "Blood component"
+      ],
+      "options_ar": [
+        "بلّوري متوازن (balanced crystalloid)",
+        "غرواني (colloid)",
+        "بلّوري (crystalloid)",
+        "مكوّن دم (blood component)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old man receives large volumes of 0.9% sodium chloride during maintenance. Which complication should be watched for?",
+      "ar": "يتلقّى رجل عمره 55 سنة كميات كبيرة من كلوريد الصوديوم 0.9% أثناء استمرار التخدير (maintenance). ما المضاعفة التي يجب الانتباه لها؟",
+      "options_en": [
+        "Hypochloremic metabolic acidosis",
+        "Hyperchloremic metabolic alkalosis",
+        "Hyperchloremic metabolic acidosis",
+        "Chloride-responsive metabolic alkalosis"
+      ],
+      "options_ar": [
+        "حماض استقلابي (metabolic acidosis) مع نقص كلوريد الدم",
+        "قلاء استقلابي (metabolic alkalosis) مع فرط كلوريد الدم",
+        "حماض استقلابي (metabolic acidosis) مع فرط كلوريد الدم",
+        "قلاء استقلابي (metabolic alkalosis) مستجيب للكلوريد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 62-year-old woman receives perioperative replacement with a balanced crystalloid containing Na 130, K 4, Ca 3, Cl 109 and lactate 28 mmol/L. Which fluid is this?",
+      "ar": "تتلقّى امرأة عمرها 62 سنة تعويضاً حول الجراحة (perioperative replacement) ببلّوري متوازن (balanced crystalloid) فيه Na 130 وK 4 وCa 3 وCl 109 ولاكتات 28 mmol/L. ما هذا السائل؟",
+      "options_en": [
+        "Albumin solution",
+        "0.9% sodium chloride",
+        "Red cells",
+        "Lactated Ringer’s / Hartmann’s"
+      ],
+      "options_ar": [
+        "محلول الألبومين (albumin solution)",
+        "كلوريد الصوديوم 0.9%",
+        "كريات الدم الحمراء (red cells)",
+        "رينغر لاكتات / هارتمان (Lactated Ringer’s / Hartmann’s)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man in recovery has severe symptomatic hyponatremia and needs close monitoring. Which fluid is used?",
+      "ar": "رجل عمره 68 سنة في الإفاقة عنده نقص صوديوم شديد مع أعراض (severe symptomatic hyponatremia) ويحتاج مراقبة دقيقة. أي سائل يُستخدم؟",
+      "options_en": [
+        "0.45% sodium chloride",
+        "5% dextrose (D5W)",
+        "Lactated Ringer's",
+        "3% sodium chloride"
+      ],
+      "options_ar": [
+        "كلوريد الصوديوم بتركيز 0.45%",
+        "دكستروز بتركيز 5% (D5W)",
+        "محلول رينغر اللاكتاتي (Lactated Ringer's)",
+        "كلوريد الصوديوم بتركيز 3%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 74-year-old woman receiving IV fluids during maintenance develops edema, pulmonary congestion and impaired oxygenation. What is the most likely complication?",
+      "ar": "امرأة عمرها 74 سنة تتلقى سوائل وريدية أثناء إدامة التخدير (maintenance)، وظهرت عندها وذمة (edema) واحتقان رئوي وضعف الأكسجة. ما المضاعفة الأرجح؟",
+      "options_en": [
+        "Fluid overload",
+        "Dysnatremia",
+        "Acid–base change",
+        "Phlebitis"
+      ],
+      "options_ar": [
+        "زيادة السوائل في الجسم (fluid overload)",
+        "اضطراب صوديوم الدم (dysnatremia)",
+        "تغيّر الحمض والقاعدة (acid–base change)",
+        "التهاب الوريد (phlebitis)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old man in the operating room needs rapid intravascular resuscitation. Why is D5W unsuitable?",
+      "ar": "رجل عمره 45 سنة في غرفة العمليات يحتاج إنعاشاً سريعاً داخل الأوعية. لماذا لا يناسب محلول D5W؟",
+      "options_en": [
+        "It contains sodium, potassium, calcium and lactate",
+        "After glucose metabolism, it mainly provides free water",
+        "It is 0.9% sodium chloride",
+        "It is a 3% hypertonic solution"
+      ],
+      "options_ar": [
+        "يحتوي على الصوديوم والبوتاسيوم والكالسيوم واللاكتات",
+        "بعد استقلاب الغلوكوز يعطي أساساً ماءً حراً (free water)",
+        "هو كلوريد الصوديوم بتركيز 0.9%",
+        "هو محلول عالي التركيز بنسبة 3%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which is NOT a complication of IV fluids?",
+      "ar": "أي مما يلي ليس من مضاعفات السوائل الوريدية؟",
+      "options_en": [
+        "Hypercalcemia",
+        "Infiltration",
+        "Hyperglycemia",
+        "Potassium disturbance"
+      ],
+      "options_ar": [
+        "ارتفاع الكالسيوم في الدم (hypercalcemia)",
+        "تسرّب السائل خارج الوريد (infiltration)",
+        "ارتفاع سكر الدم (hyperglycemia)",
+        "اضطراب البوتاسيوم (potassium disturbance)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 64-year-old man receives a synthetic starch colloid during maintenance. Which safety concern requires monitoring?",
+      "ar": "يتلقى رجل عمره 64 سنة محلولاً غروانياً من النشا الصناعي (synthetic starch colloid) أثناء استمرار التخدير. ما مشكلة السلامة التي تحتاج إلى مراقبة؟",
+      "options_en": [
+        "Hyperglycemia",
+        "Hyponatremia",
+        "Renal injury",
+        "Hypersensitivity"
+      ],
+      "options_ar": [
+        "ارتفاع سكر الدم",
+        "نقص صوديوم الدم",
+        "إصابة الكلى",
+        "فرط الحساسية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which statement about albumin use is safest?",
+      "ar": "ما العبارة الأكثر أماناً عن استعمال الألبومين (albumin)؟",
+      "options_en": [
+        "Routine first-line resuscitation for all patients",
+        "No monitoring needed for hypersensitivity",
+        "Substitute for blood components",
+        "Selective use; individualize indication and dose"
+      ],
+      "options_ar": [
+        "إنعاش روتيني كخيار أول لجميع المرضى",
+        "لا حاجة لمراقبة فرط الحساسية",
+        "بديل عن مكونات الدم",
+        "استعمال انتقائي؛ تحديد سبب الاستعمال والجرعة لكل مريض على حدة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 47-year-old woman has major hemorrhage during surgery and remains anemic despite crystalloid. What is the best next step?",
+      "ar": "امرأة عمرها 47 سنة لديها نزف كبير أثناء الجراحة وما تزال مصابة بفقر الدم رغم إعطاء السوائل البلورية (crystalloid). ما الخطوة التالية الأفضل؟",
+      "options_en": [
+        "Give packed RBCs with protocol and compatibility checks",
+        "Give D5W to raise oxygen-carrying capacity",
+        "Continue crystalloid alone instead of blood",
+        "Give plasma to raise oxygen-carrying capacity"
+      ],
+      "options_ar": [
+        "إعطاء كريات الدم الحمراء المركّزة (packed RBCs) وفق بروتوكول نقل الدم وفحوصات التوافق",
+        "إعطاء D5W لرفع قدرة حمل الأوكسيجين",
+        "الاستمرار بالسوائل البلورية وحدها بدل الدم",
+        "إعطاء البلازما لرفع قدرة حمل الأوكسيجين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old man is circulatory stable after resuscitation and has a free-water deficit. He receives 0.45% sodium chloride. What requires close monitoring?",
+      "ar": "رجل عمره 70 سنة مستقر من ناحية الدورة الدموية بعد الإنعاش ولديه نقص في الماء الحر. يتلقى كلوريد الصوديوم 0.45%. ما الذي يحتاج إلى مراقبة دقيقة؟",
+      "options_en": [
+        "Serum glucose",
+        "Serum sodium",
+        "Platelet count",
+        "Coagulation status"
+      ],
+      "options_ar": [
+        "غلوكوز الدم",
+        "صوديوم الدم",
+        "عدد الصفيحات",
+        "حالة التخثّر"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 58-year-old woman during surgery has extracellular volume loss and chloride-responsive metabolic alkalosis. Which fluid is indicated?",
+      "ar": "امرأة عمرها 58 سنة أثناء الجراحة لديها نقص في حجم السائل خارج الخلايا وقلاء استقلابي يستجيب للكلوريد (chloride-responsive metabolic alkalosis). ما السائل المناسب؟",
+      "options_en": [
+        "Albumin solution",
+        "Lactated Ringer's solution",
+        "Red blood cells",
+        "0.9% sodium chloride"
+      ],
+      "options_ar": [
+        "محلول الألبومين (albumin)",
+        "محلول رينغر اللاكتاتي (Lactated Ringer's)",
+        "كريات الدم الحمراء",
+        "كلوريد الصوديوم 0.9%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 64-year-old man receiving Lactated Ringer's needs a blood product through the same line. Which component requires a compatibility check?",
+      "ar": "رجل عمره 64 سنة يتلقى محلول رينغر اللاكتاتي (Lactated Ringer's) ويحتاج إلى منتج دم عبر الخط نفسه. أي مكوّن يتطلب فحص التوافق؟",
+      "options_en": [
+        "Calcium",
+        "Potassium",
+        "Sodium",
+        "Lactate"
+      ],
+      "options_ar": [
+        "الكالسيوم (calcium)",
+        "البوتاسيوم (potassium)",
+        "الصوديوم (sodium)",
+        "اللاكتات (lactate)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which property predicts net water movement across cell membranes?",
+      "ar": "أي خاصية تتنبأ بحركة الماء الصافية عبر أغشية الخلايا؟",
+      "options_en": [
+        "Extracellular volume",
+        "Tonicity",
+        "Intracellular volume",
+        "Osmolality"
+      ],
+      "options_ar": [
+        "حجم السائل خارج الخلايا",
+        "التوترية (tonicity)",
+        "حجم السائل داخل الخلايا",
+        "الأسمولالية (osmolality)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which compartment holds approximately two-thirds of total body water in an adult?",
+      "ar": "أي جزء من سوائل الجسم يحتوي على نحو ثلثي ماء الجسم الكلي عند البالغ؟",
+      "options_en": [
+        "Extracellular fluid",
+        "Interstitial fluid",
+        "Intravascular fluid",
+        "Intracellular fluid"
+      ],
+      "options_ar": [
+        "السائل خارج الخلايا (extracellular fluid)",
+        "السائل الخلالي (interstitial fluid)",
+        "السائل داخل الأوعية (intravascular fluid)",
+        "السائل داخل الخلايا (intracellular fluid)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 52-year-old man during maintenance needs a crystalloid, not a colloid or blood product. Which fluid fits?",
+      "ar": "رجل عمره 52 سنة أثناء إدامة التخدير (maintenance) يحتاج إلى محلول بلّوري (crystalloid)، وليس محلولاً غروانياً أو منتج دم. أي سائل يناسب؟",
+      "options_en": [
+        "Dextran",
+        "Albumin",
+        "0.9% normal saline",
+        "Fresh frozen plasma"
+      ],
+      "options_ar": [
+        "الديكستران (dextran)",
+        "الألبومين (albumin)",
+        "المحلول الملحي الطبيعي 0.9% (normal saline)",
+        "البلازما الطازجة المجمّدة (fresh frozen plasma)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 66-year-old man on IV fluids develops dysnatremia and a potassium disturbance. How are these classified?",
+      "ar": "رجل عمره 66 سنة يتلقى سوائل وريدية، وظهر لديه اضطراب صوديوم الدم (dysnatremia) واضطراب في البوتاسيوم. كيف تُصنّف هاتان المشكلتان؟",
+      "options_en": [
+        "Acid–base changes",
+        "Electrolyte disorders",
+        "Fluid overload",
+        "Infiltration or phlebitis"
+      ],
+      "options_ar": [
+        "تغيّرات الحمض والقاعدة (acid–base changes)",
+        "اضطرابات الأملاح في الدم (electrolyte disorders)",
+        "زيادة السوائل في الجسم (fluid overload)",
+        "تسرّب السائل أو التهاب الوريد (infiltration/phlebitis)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 47-year-old woman in recovery receives dextrose 5% (D5W), and her blood glucose rises. Which complication is this?",
+      "ar": "امرأة عمرها 47 سنة في الإفاقة (recovery) تتلقى ديكستروز 5% (D5W)، وارتفع سكر دمها. ما هذه المضاعفة؟",
+      "options_en": [
+        "Fluid overload",
+        "Hyperglycemia",
+        "Hypoglycemia",
+        "Phlebitis"
+      ],
+      "options_ar": [
+        "زيادة السوائل في الجسم (fluid overload)",
+        "ارتفاع سكر الدم (hyperglycemia)",
+        "انخفاض سكر الدم (hypoglycemia)",
+        "التهاب الوريد (phlebitis)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 71-year-old woman in recovery has received an IV fluid dose. What is the best next step?",
+      "ar": "امرأة عمرها 71 سنة في الإفاقة (recovery) تلقّت جرعة سوائل وريدية. ما أفضل خطوة تالية؟",
+      "options_en": [
+        "Continue the same dose without review",
+        "Increase the dose without checking response",
+        "Stop fluids without checking the indication",
+        "Reassess indication, dose, response, complications"
+      ],
+      "options_ar": [
+        "الاستمرار بالجرعة نفسها دون مراجعة",
+        "زيادة الجرعة دون فحص الاستجابة",
+        "إيقاف السوائل دون فحص سبب الإعطاء",
+        "إعادة تقييم سبب الإعطاء والجرعة والاستجابة والمضاعفات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old man with a cirrhosis-related complication needs hyperoncotic albumin. Which concentration is used?",
+      "ar": "رجل عمره 60 سنة عنده مضاعفة مرتبطة بتليّف الكبد (cirrhosis) ويحتاج ألبومين عالي الضغط الجرمي (hyperoncotic albumin). أي تركيز يُستخدم؟",
+      "options_en": [
+        "5% albumin",
+        "Dextrose 5% in water (D5W)",
+        "0.45% sodium chloride",
+        "20–25% albumin"
+      ],
+      "options_ar": [
+        "ألبومين 5%",
+        "دكستروز 5% في الماء (D5W)",
+        "كلوريد الصوديوم 0.45%",
+        "ألبومين 20–25%"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 54-year-old woman bleeds during surgery because of a platelet deficit. Which component corrects this specific deficit?",
+      "ar": "امرأة عمرها 54 سنة تنزف أثناء الجراحة بسبب نقص الصفائح (platelet deficit). أي مكوّن يعالج هذا النقص تحديداً؟",
+      "options_en": [
+        "5% albumin",
+        "Plasma",
+        "Packed red blood cells",
+        "Platelets"
+      ],
+      "options_ar": [
+        "ألبومين 5%",
+        "البلازما",
+        "كريات الدم الحمراء المركّزة",
+        "الصفائح الدموية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man with an intracranial-pressure emergency receives 3% saline. Why is sodium monitored frequently?",
+      "ar": "رجل عمره 45 سنة عنده حالة طارئة بارتفاع الضغط داخل الجمجمة (intracranial pressure) ويأخذ محلولاً ملحياً 3%. لماذا نفحص الصوديوم بشكل متكرر؟",
+      "options_en": [
+        "To prevent hyperglycemia",
+        "To replace platelets",
+        "To avoid sodium overcorrection",
+        "To check blood compatibility"
+      ],
+      "options_ar": [
+        "لمنع ارتفاع سكر الدم",
+        "لتعويض الصفائح",
+        "لتجنّب التصحيح الزائد للصوديوم",
+        "لفحص توافق الدم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "What determines fluid-therapy outcome, rather than intravascular persistence alone?",
+      "ar": "ما الذي يحدّد نتيجة العلاج بالسوائل، بدلاً من بقاء السائل داخل الأوعية وحده؟",
+      "options_en": [
+        "Tonicity alone",
+        "Glucose content alone",
+        "Cost alone",
+        "Illness, dose and timing"
+      ],
+      "options_ar": [
+        "التوترية (tonicity) وحدها",
+        "محتوى الغلوكوز وحده",
+        "التكلفة وحدها",
+        "المرض والجرعة والتوقيت"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 46-year-old man is assessed before IV fluid therapy. Approximately what proportion of adult body weight is total body water?",
+      "ar": "رجل عمره 46 سنة يُقيَّم قبل العلاج بالسوائل الوريدية. ما النسبة التقريبية للماء الكلي في الجسم (total body water) من وزن جسم البالغ؟",
+      "options_en": [
+        "20–30%",
+        "50–60%",
+        "70–80%",
+        "85–95%"
+      ],
+      "options_ar": [
+        "20–30%",
+        "50–60%",
+        "70–80%",
+        "85–95%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "What does osmolality reflect?",
+      "ar": "ماذا تعكس الأسمولالية (osmolality)؟",
+      "options_en": [
+        "Proportion of water inside cells",
+        "Net water movement across cell membranes",
+        "How closely electrolytes resemble plasma",
+        "Total dissolved particles per kilogram of water"
+      ],
+      "options_ar": [
+        "نسبة الماء داخل الخلايا",
+        "الحركة الصافية للماء عبر أغشية الخلايا",
+        "مدى تشابه الشوارد مع البلازما",
+        "مجموع الجسيمات الذائبة في كل كيلوغرام من الماء"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 59-year-old woman needs extracellular volume replacement and a compatible drug carrier. She receives 0.9% sodium chloride. What are its Na+ and Cl− concentrations?",
+      "ar": "امرأة عمرها 59 سنة تحتاج إلى تعويض حجم السائل خارج الخلايا (extracellular fluid) وإلى حامل متوافق للدواء. تتلقى كلوريد الصوديوم 0.9%. ما تركيزا الصوديوم والكلوريد فيه؟",
+      "options_en": [
+        "Na+ 130 mmol/L, Cl− 154 mmol/L",
+        "Na+ 130 mmol/L, Cl− 109 mmol/L",
+        "Na+ 154 mmol/L, Cl− 109 mmol/L",
+        "Na+ 154 mmol/L, Cl− 154 mmol/L"
+      ],
+      "options_ar": [
+        "الصوديوم 130 mmol/L، الكلوريد 154 mmol/L",
+        "الصوديوم 130 mmol/L، الكلوريد 109 mmol/L",
+        "الصوديوم 154 mmol/L، الكلوريد 109 mmol/L",
+        "الصوديوم 154 mmol/L، الكلوريد 154 mmol/L"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 67-year-old man needs perioperative fluid replacement. A balanced crystalloid is chosen instead of 0.9% saline. Why?",
+      "ar": "رجل عمره 67 سنة يحتاج إلى تعويض السوائل حول العملية. اختير محلول بلّوري متوازن (balanced crystalloid) بدل المحلول الملحي 0.9%. لماذا؟",
+      "options_en": [
+        "It contains larger molecules, such as albumin",
+        "It mainly expands intracellular fluid",
+        "It supplies red cells, plasma and platelets",
+        "Its electrolytes more closely resemble plasma"
+      ],
+      "options_ar": [
+        "يحتوي على جزيئات أكبر، مثل الألبومين (albumin)",
+        "يوسّع السائل داخل الخلايا بشكل رئيسي",
+        "يزوّد الجسم بكريات حمراء وبلازما وصفائح دموية",
+        "شواردُه أقرب إلى تركيب البلازما"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 63-year-old woman receiving IV fluids develops phlebitis, without edema, pulmonary congestion, or dysnatremia. How is this complication best classified?",
+      "ar": "امرأة عمرها 63 سنة تتلقى سوائل وريدية (IV fluids) ويحدث لديها التهاب في الوريد (phlebitis)، من دون تورم (edema) أو احتقان في الرئة أو اضطراب في صوديوم الدم (dysnatremia). ما أفضل تصنيف لهذه المضاعفة؟",
+      "options_en": [
+        "Electrolyte disorder",
+        "Local vein/site complication",
+        "Acid–base disorder",
+        "Fluid overload"
+      ],
+      "options_ar": [
+        "اضطراب أملاح الدم (electrolyte disorder)",
+        "مضاعفة موضعية في الوريد أو مكان الإبرة",
+        "اضطراب الحمض والقاعدة في الدم",
+        "زيادة سوائل الجسم (fluid overload)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "All of the following pairings are correct EXCEPT:",
+      "ar": "كل ما يلي صحيح ما عدا:",
+      "options_en": [
+        "Surviving Sepsis Campaign — 2021",
+        "NICE CG174 — children only",
+        "NICE NG29 — children, when relevant",
+        "NICE CG174 — IV fluid therapy in hospital adults"
+      ],
+      "options_ar": [
+        "Surviving Sepsis Campaign — عام 2021",
+        "NICE CG174 — للأطفال فقط",
+        "NICE NG29 — الأطفال، عند الحاجة",
+        "NICE CG174 — العلاج بالسوائل الوريدية للبالغين في المستشفى"
+      ],
+      "answer": 1
+    }
+  ]
+}

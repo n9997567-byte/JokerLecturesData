@@ -1,0 +1,430 @@
+{
+  "id": "laryngospasm-mcq",
+  "questions": [
+    {
+      "en": "A 6-year-old boy with asthma develops inspiratory stridor, tracheal tug, paradoxical chest and abdominal movements, and desaturation during hypospadias repair. What is the most likely diagnosis?",
+      "ar": "طفل عمره 6 سنوات مصاب بالربو، ظهر لديه أثناء إصلاح الإحليل التحتي (hypospadias repair) صرير عند الشهيق وسحب في الرغامى وحركات متناقضة في الصدر والبطن وانخفاض في تشبّع الأوكسيجين. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Laryngospasm",
+        "Bronchospasm",
+        "Pulmonary aspiration",
+        "Post-obstructive pulmonary edema"
+      ],
+      "options_ar": [
+        "تشنّج الحنجرة (laryngospasm)",
+        "تشنّج القصبات (bronchospasm)",
+        "الاستنشاق الرئوي (pulmonary aspiration)",
+        "وذمة رئوية بعد الانسداد (post-obstructive pulmonary edema)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old woman has persistent laryngospasm despite 100% oxygen, jaw thrust, deepened anesthesia, and mask CPAP/IPPV. What is the next step, unless contraindicated?",
+      "ar": "امرأة عمرها 40 سنة لديها تشنّج الحنجرة (laryngospasm) مستمر رغم أوكسيجين 100% ودفع الفك وتعميق التخدير والتهوية بالقناع (mask CPAP/IPPV). ما الخطوة التالية ما لم يوجد مانع؟",
+      "options_en": [
+        "Give suxamethonium",
+        "Give atropine",
+        "Remove airway devices and suction",
+        "Cease stimulation or surgery"
+      ],
+      "options_ar": [
+        "إعطاء سكساميثونيوم (suxamethonium)",
+        "إعطاء أتروبين (atropine)",
+        "إزالة أجهزة المسلك الهوائي والشفط",
+        "إيقاف التحفيز أو الجراحة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which is a precipitating cause, rather than a sign or complication, of laryngospasm?",
+      "ar": "أيّ مما يلي سبب محفّز لتشنّج الحنجرة (laryngospasm)، وليس علامة أو مضاعفة له؟",
+      "options_en": [
+        "Central cyanosis",
+        "Blood or secretions in the pharynx",
+        "Paradoxical chest and abdominal movements",
+        "Post-obstructive pulmonary edema"
+      ],
+      "options_ar": [
+        "ازرقاق مركزي (central cyanosis)",
+        "دم أو إفرازات في البلعوم",
+        "حركات متناقضة في الصدر والبطن",
+        "وذمة رئوية بعد الانسداد"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During IPPV, a 30-year-old man has prolonged expiration and markedly increased inflation pressures, but his chest is silent with no wheeze. What explains the absent wheeze?",
+      "ar": "أثناء التهوية بالضغط الإيجابي المتقطع (IPPV) عند رجل عمره 30 سنة، طال الزفير وارتفع ضغط النفخ كثيراً، لكن الصدر صامت ولا يوجد أزيز. ما سبب غياب الأزيز؟",
+      "options_en": [
+        "Wheeze is heard only without auscultation",
+        "Bronchospasm causes only inspiratory stridor",
+        "Increased inflation pressures exclude bronchospasm",
+        "Severe bronchospasm with inadequate gas flow"
+      ],
+      "options_ar": [
+        "الأزيز يُسمع فقط دون الإصغاء بالسماعة",
+        "تشنّج القصبات يسبب صريراً عند الشهيق فقط",
+        "ارتفاع ضغط النفخ يستبعد تشنّج القصبات",
+        "تشنّج القصبات الشديد مع تدفّق غاز غير كافٍ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man develops severe bronchospasm during maintenance. Which treatment is NOT used?",
+      "ar": "أُصيب رجل عمره 45 سنة بتشنّج قصبات شديد (bronchospasm) أثناء استمرار التخدير. أيّ علاج لا يُستخدم؟",
+      "options_en": [
+        "Ipratropium bromide",
+        "IV fluid",
+        "Salbutamol",
+        "Blood transfusion"
+      ],
+      "options_ar": [
+        "إبراتروبيوم برومايد (ipratropium bromide)",
+        "سوائل وريدية",
+        "السالبوتامول (salbutamol)",
+        "نقل الدم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman develops bronchospasm after intubation. Which is NOT a cause?",
+      "ar": "أُصيبت امرأة عمرها 30 سنة بتشنّج القصبات (bronchospasm) بعد التنبيب. أيّ مما يأتي ليس سبباً؟",
+      "options_en": [
+        "Aspiration of gastric contents",
+        "Adrenaline",
+        "Misplaced endotracheal tube",
+        "Anaphylaxis"
+      ],
+      "options_ar": [
+        "الاستنشاق الرئوي لمحتويات المعدة",
+        "الأدرينالين (adrenaline)",
+        "وضع الأنبوب الرغامي في مكان خاطئ",
+        "الحساسية المفرطة (anaphylaxis)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which is NOT used in managing laryngospasm?",
+      "ar": "أيّ مما يأتي لا يُستخدم في علاج تشنّج الحنجرة (laryngospasm)؟",
+      "options_en": [
+        "Atracurium",
+        "Stop stimulation",
+        "Gentle chin lift/jaw thrust",
+        "Give oxygen"
+      ],
+      "options_ar": [
+        "الأتراكوريوم (atracurium)",
+        "إيقاف التحفيز",
+        "رفع الذقن ودفع الفك بلطف",
+        "إعطاء الأوكسيجين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old woman has severe bronchospasm under anesthesia. Which finding is NOT expected?",
+      "ar": "أُصيبت امرأة عمرها 58 سنة بتشنّج قصبات شديد (bronchospasm) تحت التخدير. أيّ علامة غير متوقّعة؟",
+      "options_en": [
+        "Decreased airway pressure",
+        "Hypotension",
+        "Low oxygen saturation",
+        "Hypoventilation"
+      ],
+      "options_ar": [
+        "انخفاض ضغط المسلك الهوائي",
+        "انخفاض ضغط الدم",
+        "انخفاض تشبّع الأوكسيجين",
+        "نقص التهوية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man has failed intubation during induction, then desaturation and bronchospasm signs. Which complication is specifically linked to failed intubation?",
+      "ar": "رجل عمره 55 سنة فشل التنبيب (intubation) عنده أثناء بدء التخدير، ثم انخفض تشبّع الأوكسيجين وظهرت علامات تشنّج القصبات (bronchospasm). أي مضاعفة ترتبط تحديداً بفشل التنبيب؟",
+      "options_en": [
+        "Endobronchial intubation",
+        "Pulmonary oedema",
+        "Anaphylaxis",
+        "Aspiration of gastric contents"
+      ],
+      "options_ar": [
+        "التنبيب داخل القصبة",
+        "الوذمة الرئوية",
+        "فرط الحساسية الشديد (anaphylaxis)",
+        "الاستنشاق الرئوي لمحتويات المعدة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 42-year-old woman develops bronchospasm signs during maintenance with a laryngeal mask. Which set must specifically be considered with this device?",
+      "ar": "امرأة عمرها 42 سنة ظهرت عندها علامات تشنّج القصبات أثناء إدامة التخدير باستخدام القناع الحنجري (laryngeal mask). أي مجموعة يجب التفكير فيها تحديداً مع هذا الجهاز؟",
+      "options_en": [
+        "Anaphylaxis, pulmonary oedema, accidental extubation",
+        "Esophageal intubation, endobronchial intubation, pneumothorax",
+        "Kinked tube, blocked tube, blocked circuit",
+        "Laryngospasm, regurgitation, vomit, aspiration"
+      ],
+      "options_ar": [
+        "فرط الحساسية الشديد، الوذمة الرئوية، نزع الأنبوب بالخطأ",
+        "التنبيب في المريء، التنبيب داخل القصبة، استرواح الصدر",
+        "أنبوب منثنٍ، أنبوب مسدود، دائرة مسدودة",
+        "تشنّج الحنجرة، القلس، القيء، الاستنشاق الرئوي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 48-year-old woman has difficult bronchospasm and a tachyarrhythmia despite initial treatment. Which adjunct may also suppress the tachyarrhythmia?",
+      "ar": "امرأة عمرها 48 سنة عندها تشنّج القصبات الصعب واضطراب نظم سريع (tachyarrhythmia) رغم العلاج الأولي. أي علاج إضافي قد يخفف أيضاً اضطراب النظم السريع؟",
+      "options_en": [
+        "Nebulize salbutamol 5 mg",
+        "Give adrenaline 0.001 mg/kg",
+        "Deepen anesthesia",
+        "Give magnesium sulphate 1.2–2 g"
+      ],
+      "options_ar": [
+        "تبخير السالبيوتامول 5 ملغ",
+        "إعطاء الأدرينالين 0.001 ملغ/كغ",
+        "تعميق التخدير",
+        "إعطاء كبريتات المغنيسيوم 1.2–2 غرام"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old man remains unwell after emergency treatment for bronchospasm. What further management is needed?",
+      "ar": "رجل عمره 70 سنة ما زال وضعه غير مستقر بعد علاج تشنّج القصبات الطارئ. ما التدبير الإضافي المطلوب؟",
+      "options_en": [
+        "Bronchodilators, chest X-ray, ICU admission",
+        "Bronchodilators, discharge home, no imaging",
+        "Bronchodilators, chest X-ray, recovery discharge",
+        "Stop bronchodilators, chest X-ray, ward admission"
+      ],
+      "options_ar": [
+        "موسّعات القصبات، صورة أشعة للصدر، دخول العناية المركزة (ICU)",
+        "موسّعات القصبات، الخروج إلى البيت، دون تصوير",
+        "موسّعات القصبات، صورة أشعة للصدر، الخروج من الإفاقة",
+        "إيقاف موسّعات القصبات، صورة أشعة للصدر، دخول الجناح"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 34-year-old woman develops inspiratory stridor, tracheal tug, and desaturation during induction. Stimulation is stopped and the pharynx is suctioned. What oxygen concentration should be given with jaw thrust?",
+      "ar": "امرأة عمرها 34 سنة ظهر عندها صرير شهيقي (inspiratory stridor) وشدّ في الرغامى وانخفاض تشبّع الأوكسيجين أثناء بدء التخدير. تم إيقاف التحفيز وشفط البلعوم. ما تركيز الأوكسيجين الذي يُعطى مع دفع الفك للأمام (jaw thrust)؟",
+      "options_en": [
+        "100% oxygen",
+        "40% oxygen",
+        "60% oxygen",
+        "21% oxygen"
+      ],
+      "options_ar": [
+        "أوكسيجين 100%",
+        "أوكسيجين 40%",
+        "أوكسيجين 60%",
+        "أوكسيجين 21%"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 46-year-old man develops laryngospasm during anal surgery. After 100% oxygen and jaw thrust, anesthesia must be deepened. Which drug step is used?",
+      "ar": "رجل عمره 46 سنة حدث عنده تشنّج الحنجرة (laryngospasm) أثناء جراحة الشرج. بعد الأوكسيجين 100% ودفع الفك للأمام، يجب تعميق التخدير. ما خطوة الدواء المستخدمة؟",
+      "options_en": [
+        "Increase an irritant volatile agent",
+        "Give suxamethonium",
+        "Give atropine",
+        "Give an IV anesthetic agent"
+      ],
+      "options_ar": [
+        "زيادة عامل متطاير مهيّج (irritant volatile agent)",
+        "إعطاء سوكساميثونيوم (suxamethonium)",
+        "إعطاء أتروبين (atropine)",
+        "إعطاء عامل مخدّر وريدي (IV anesthetic agent)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 52-year-old woman with laryngospasm remains desaturated and bradycardic after suxamethonium, intubation, and ventilation. Which drug may be given unless contraindicated?",
+      "ar": "امرأة عمرها 52 سنة عندها تشنّج الحنجرة، وبقي تشبّع الأوكسيجين منخفضاً مع بطء القلب (bradycardia) بعد السوكساميثونيوم والتنبيب والتهوية. ما الدواء الذي يمكن إعطاؤه ما لم يوجد مانع؟",
+      "options_en": [
+        "An irritant volatile agent",
+        "Atropine",
+        "Suxamethonium",
+        "An IV anesthetic agent"
+      ],
+      "options_ar": [
+        "عامل متطاير مهيّج (irritant volatile agent)",
+        "أتروبين (atropine)",
+        "سوكساميثونيوم (suxamethonium)",
+        "عامل مخدّر وريدي (IV anesthetic agent)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which agent can precipitate laryngospasm?",
+      "ar": "ما العامل الذي يمكن أن يُسبّب تشنّج الحنجرة (laryngospasm)؟",
+      "options_en": [
+        "Atropine",
+        "An irritant volatile agent",
+        "An IV anesthetic agent",
+        "Suxamethonium"
+      ],
+      "options_ar": [
+        "أتروبين (atropine)",
+        "عامل متطاير مهيّج (irritant volatile agent)",
+        "عامل مخدّر وريدي (IV anesthetic agent)",
+        "سوكساميثونيوم (suxamethonium)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 7-year-old boy develops laryngospasm with paradoxical chest movement and desaturation. Which other sign may appear?",
+      "ar": "أصيب طفل عمره 7 سنوات بتشنّج الحنجرة (laryngospasm) مع حركة متناقضة في الصدر وانخفاض تشبّع الأوكسيجين. ما العلامة الأخرى التي قد تظهر؟",
+      "options_en": [
+        "Rising oxygen saturation",
+        "Central cyanosis",
+        "Regular chest movement",
+        "Clear, quiet airway"
+      ],
+      "options_ar": [
+        "ارتفاع تشبّع الأوكسيجين",
+        "الزرقة المركزية",
+        "حركة منتظمة في الصدر",
+        "مسلك هوائي مفتوح وهادئ"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 63-year-old woman has severe bronchospasm with a silent chest and low oxygen saturation. Which pair is used in management?",
+      "ar": "أصيبت امرأة عمرها 63 سنة بتشنّج قصبات (bronchospasm) شديد مع صدر صامت وانخفاض تشبّع الأوكسيجين. أيّ زوج يُستخدم في العلاج؟",
+      "options_en": [
+        "Adrenaline + blood transfusion",
+        "Salbutamol + ipratropium bromide",
+        "Atracurium + salbutamol",
+        "IV fluid + blood transfusion"
+      ],
+      "options_ar": [
+        "أدرينالين + نقل دم",
+        "سالبوتامول + إبراتروبيوم بروميد",
+        "أتراكوريوم + سالبوتامول",
+        "سوائل وريدية + نقل دم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 36-year-old man develops bronchospasm. No anaphylaxis, aspiration, or endotracheal tube misplacement is found. Which cause remains possible?",
+      "ar": "أصيب رجل عمره 36 سنة بتشنّج القصبات. لم يُوجد تأق (anaphylaxis) ولا استنشاق رئوي ولا سوء موضع للأنبوب الرغامي. ما السبب الذي يبقى ممكناً؟",
+      "options_en": [
+        "Anaphylaxis",
+        "Aspiration of gastric contents",
+        "Endotracheal tube misplacement",
+        "Unknown, possibly allergy"
+      ],
+      "options_ar": [
+        "التأق (anaphylaxis)",
+        "الاستنشاق الرئوي لمحتويات المعدة",
+        "سوء موضع الأنبوب الرغامي",
+        "غير معروف، وربما حساسية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 41-year-old woman has laryngospasm. Stimulation is stopped, oxygen is given, and gentle jaw thrust is tried. What is the next step?",
+      "ar": "أصيبت امرأة عمرها 41 سنة بتشنّج الحنجرة. أُوقف التحفيز وأُعطي الأوكسيجين وجُرّب دفع الفك بلطف. ما الخطوة التالية؟",
+      "options_en": [
+        "Give atracurium",
+        "Transfuse blood",
+        "Deepen anesthesia",
+        "Give ipratropium bromide"
+      ],
+      "options_ar": [
+        "إعطاء أتراكوريوم",
+        "نقل الدم",
+        "تعميق التخدير",
+        "إعطاء إبراتروبيوم بروميد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 38-year-old woman develops bronchospasm signs during maintenance after airway manipulation, and anesthetic delivery has failed. Why is bronchospasm likely?",
+      "ar": "امرأة عمرها 38 سنة ظهرت عليها علامات تشنّج القصبات (bronchospasm) أثناء استمرار التخدير بعد التعامل مع المسلك الهوائي، وتوقّف وصول التخدير إليها. ما السبب الأرجح لحدوث تشنّج القصبات؟",
+      "options_en": [
+        "Pneumothorax developed.",
+        "Light anesthesia let airway irritation trigger bronchospasm.",
+        "The tube entered one bronchus.",
+        "Latex caused anaphylaxis."
+      ],
+      "options_ar": [
+        "تجمّع الهواء حول الرئة (pneumothorax).",
+        "لم يكن التخدير عميقاً بما يكفي، فسبّب تهيّج المسلك الهوائي تشنّج القصبات.",
+        "دخل الأنبوب في قصبة هوائية واحدة.",
+        "سبّب اللاتكس (latex) حساسية شديدة (anaphylaxis)."
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 62-year-old man cannot be ventilated through the endotracheal tube because of an obstruction distal to it. The obstruction is pushed into one bronchus. Why may ventilation improve?",
+      "ar": "رجل عمره 62 سنة لا يمكن تهويته عبر الأنبوب الرغامي (endotracheal tube) بسبب انسداد أبعد من طرف الأنبوب. دُفع الانسداد إلى إحدى القصبتين. لماذا قد تتحسّن التهوية؟",
+      "options_en": [
+        "The obstruction leaves the airway.",
+        "A kinked tube is straightened.",
+        "The other lung can be ventilated.",
+        "Both lungs bypass the obstruction."
+      ],
+      "options_ar": [
+        "يخرج الانسداد من المسلك الهوائي.",
+        "يستقيم الأنبوب المثني.",
+        "يمكن تهوية الرئة الأخرى.",
+        "تتجاوز الرئتان معاً الانسداد."
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman develops bronchospasm signs during maintenance after latex exposure, with no new drug given. Why must anaphylaxis still be considered?",
+      "ar": "امرأة عمرها 45 سنة ظهرت عليها علامات تشنّج القصبات أثناء استمرار التخدير بعد التعرّض للاتكس (latex)، ولم تُعطَ دواءً جديداً. لماذا يجب أيضاً التفكير في الحساسية الشديدة (anaphylaxis)؟",
+      "options_en": [
+        "Only intravenous drugs cause anaphylaxis.",
+        "Only intravenous fluids cause anaphylaxis.",
+        "Anaphylaxis occurs only during induction.",
+        "Latex itself can cause allergy."
+      ],
+      "options_ar": [
+        "الأدوية الوريدية فقط تسبّب الحساسية الشديدة.",
+        "السوائل الوريدية فقط تسبّب الحساسية الشديدة.",
+        "الحساسية الشديدة تحدث فقط عند بدء التخدير.",
+        "اللاتكس نفسه قد يسبّب الحساسية."
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 29-year-old woman has planned extubation during recovery, then develops hypoventilation and falling oxygen saturation. What is the most likely cause?",
+      "ar": "امرأة عمرها 29 سنة نُزع أنبوبها الرغامي كما هو مخطّط له أثناء الإفاقة، ثم حدث لديها نقص في التهوية (hypoventilation) وانخفاض في تشبّع الأوكسيجين. ما السبب الأرجح؟",
+      "options_en": [
+        "Accidental extubation",
+        "Endobronchial intubation",
+        "Extubation spasm",
+        "Ventilator problem"
+      ],
+      "options_ar": [
+        "خروج الأنبوب بالخطأ (accidental extubation)",
+        "دخول الأنبوب في قصبة هوائية واحدة (endobronchial intubation)",
+        "تشنّج بعد نزع الأنبوب (extubation spasm)",
+        "مشكلة في جهاز التهوية (ventilator)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A healthy 28-year-old woman with no asthma, obesity, or obstructive sleep apnea develops inspiratory stridor and paradoxical chest movements during maintenance. Which statement about laryngospasm is correct?",
+      "ar": "امرأة سليمة عمرها 28 سنة، وليس لديها ربو أو سمنة أو انقطاع نفس انسدادي أثناء النوم، ظهر لديها صرير شهيقي وحركات متناقضة في الصدر أثناء استمرار التخدير (maintenance). ما العبارة الصحيحة عن تشنّج الحنجرة (laryngospasm)؟",
+      "options_en": [
+        "It requires a difficult intubation first.",
+        "It can occur unexpectedly in any patient.",
+        "It occurs only during anal surgery in adults.",
+        "It occurs only in children with asthma."
+      ],
+      "options_ar": [
+        "يحتاج أولاً إلى تنبيب (intubation) صعب.",
+        "يمكن أن يحدث فجأة عند أي مريض.",
+        "يحدث فقط أثناء جراحة الشرج عند البالغين.",
+        "يحدث فقط عند الأطفال المصابين بالربو."
+      ],
+      "answer": 1
+    }
+  ]
+}

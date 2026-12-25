@@ -1,0 +1,515 @@
+{
+  "id": "premedication-mcq",
+  "questions": [
+    {
+      "en": "A 45-year-old man receives a benzodiazepine before surgery. He is calm and amnesic, but his fracture pain is unchanged. What best explains this?",
+      "ar": "تلقّى رجل عمره 45 سنة بنزوديازيبين (benzodiazepine) قبل الجراحة. أصبح هادئاً ولا يتذكّر ما حدث، لكن ألم الكسر بقي كما هو. ما أفضل تفسير؟",
+      "options_en": [
+        "Causes marked respiratory depression",
+        "Commonly causes vomiting",
+        "Lacks an analgesic effect",
+        "Produces strong analgesia"
+      ],
+      "options_ar": [
+        "يسبّب تثبيطاً شديداً للتنفس",
+        "يسبّب القيء عادةً",
+        "ليس له تأثير مسكّن للألم",
+        "يسبّب تسكيناً قوياً للألم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old woman takes oral diazepam 15 mg before surgery. Her sedation lasts much longer than expected. Why?",
+      "ar": "أخذت امرأة عمرها 70 سنة ديازيبام (diazepam) 15 ملغ بالفم قبل الجراحة. استمرّت تهدئتها مدة أطول بكثير من المتوقع. لماذا؟",
+      "options_en": [
+        "Water solubility at pH < 4",
+        "Short half-life and inactive metabolites",
+        "Greater potency and faster onset than midazolam",
+        "Long half-life and active metabolites"
+      ],
+      "options_ar": [
+        "الذوبان في الماء عند pH أقل من 4",
+        "عمر نصف قصير ومستقلبات غير فعّالة",
+        "أقوى وأسرع بدءاً من الميدازولام",
+        "عمر نصف طويل ومستقلبات فعّالة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Why does midazolam cause little injection pain but distribute rapidly in tissues?",
+      "ar": "لماذا يسبّب الميدازولام (midazolam) ألماً قليلاً عند الحقن، لكنه ينتشر بسرعة في الأنسجة؟",
+      "options_en": [
+        "Lipid-soluble at pH < 4; water-soluble at physiologic pH",
+        "Water-soluble at both pH values",
+        "Water-soluble at pH < 4; lipid-soluble at physiologic pH",
+        "Lipid-soluble at both pH values"
+      ],
+      "options_ar": [
+        "يذوب في الدهن عند pH أقل من 4، ويذوب في الماء عند pH الجسم الطبيعي",
+        "يذوب في الماء عند قيمتي pH",
+        "يذوب في الماء عند pH أقل من 4، ويذوب في الدهن عند pH الجسم الطبيعي",
+        "يذوب في الدهن عند قيمتي pH"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 30-year-old man needs conscious sedation for a short endoscopic procedure, with rapid onset, short duration, and an elimination half-life of 1.5–3.5 hours. Which drug best fits?",
+      "ar": "يحتاج رجل عمره 30 سنة إلى تهدئة واعية (conscious sedation) لإجراء قصير بالمنظار، مع بدء سريع ومدة قصيرة وعمر نصف 1.5–3.5 ساعات. ما الدواء الأنسب؟",
+      "options_en": [
+        "Lorazepam",
+        "Alprazolam",
+        "Midazolam",
+        "Diazepam"
+      ],
+      "options_ar": [
+        "لورازيبام (lorazepam)",
+        "ألبرازولام (alprazolam)",
+        "ميدازولام (midazolam)",
+        "ديازيبام (diazepam)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old asthmatic man has acute severe pain before surgery. Which opioid is safer because it releases less histamine?",
+      "ar": "رجل عمره 55 سنة عنده ربو وألم شديد حاد قبل العملية. أيّ دواء أفيوني (opioid) أكثر أماناً لأنه يحرّر هيستامين (histamine) أقل؟",
+      "options_en": [
+        "Diacetylmorphine",
+        "Pethidine",
+        "Codeine",
+        "Morphine"
+      ],
+      "options_ar": [
+        "دي أسيتيل مورفين (diacetylmorphine)",
+        "بيثيدين (pethidine)",
+        "كوديين (codeine)",
+        "مورفين (morphine)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 48-year-old woman receives fentanyl during induction of anesthesia. She becomes sedated and breathes slowly. What is the main complication to monitor?",
+      "ar": "امرأة عمرها 48 سنة تتلقى فنتانيل (fentanyl) أثناء بدء التخدير (induction of anesthesia). تصبح نعسانة وتنفسها بطيء. ما أهم مضاعفة يجب مراقبتها؟",
+      "options_en": [
+        "Urinary retention",
+        "Tachycardia",
+        "Constipation",
+        "Respiratory depression"
+      ],
+      "options_ar": [
+        "احتباس البول (urinary retention)",
+        "تسارع القلب (tachycardia)",
+        "الإمساك (constipation)",
+        "تثبيط التنفس (respiratory depression)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old man with no pain receives an opioid before surgery and feels intense dysphoria with nausea. What best explains this?",
+      "ar": "رجل عمره 30 سنة لا يشعر بألم، ويتلقى دواءً أفيونياً (opioid) قبل العملية، فيشعر بانزعاج شديد (dysphoria) وغثيان. ما أفضل تفسير؟",
+      "options_en": [
+        "Opioids cause dysphoria only after surgery",
+        "Nausea excludes an opioid effect",
+        "Opioids can cause dysphoria when pain is absent",
+        "Dysphoria means analgesia is inadequate"
+      ],
+      "options_ar": [
+        "الأدوية الأفيونية تسبب الانزعاج الشديد بعد العملية فقط",
+        "الغثيان يستبعد تأثير الدواء الأفيوني",
+        "الأدوية الأفيونية قد تسبب انزعاجاً شديداً عند غياب الألم",
+        "الانزعاج الشديد يعني أن تسكين الألم غير كافٍ"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 35-year-old woman is having day surgery and has no contraindications. Which analgesic is commonly used preoperatively in this setting?",
+      "ar": "امرأة عمرها 35 سنة ستجري عملية يومية وليس عندها موانع استعمال (contraindications). أيّ مسكّن يُستخدم عادةً قبل العملية في هذه الحالة؟",
+      "options_en": [
+        "Fentanyl",
+        "An NSAID",
+        "Pethidine",
+        "Morphine"
+      ],
+      "options_ar": [
+        "فنتانيل (fentanyl)",
+        "مضاد التهاب غير ستيرويدي (NSAID)",
+        "بيثيدين (pethidine)",
+        "مورفين (morphine)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old man needs intravenous fentanyl before induction of anesthesia for rapid onset and short action. Which dose range is used?",
+      "ar": "يحتاج رجل عمره 40 سنة إلى فنتانيل (fentanyl) في الوريد قبل بدء التخدير (induction of anesthesia) لتأثير سريع وقصير. ما مدى الجرعة المستخدم؟",
+      "options_en": [
+        "1–5 microgram/kg IV",
+        "0.3–0.4 mg IV",
+        "1–5 mg/kg IV",
+        "0.15–0.3 mg/kg IV"
+      ],
+      "options_ar": [
+        "1–5 ميكروغرام/كغ في الوريد",
+        "0.3–0.4 ملغ في الوريد",
+        "1–5 ملغ/كغ في الوريد",
+        "0.15–0.3 ملغ/كغ في الوريد"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old woman receives increasing remifentanil doses during surgery and her blood pressure falls. What best explains this?",
+      "ar": "تتلقى امرأة عمرها 50 سنة جرعات متزايدة من ريميفنتانيل (remifentanil) أثناء الجراحة، وينخفض ضغط دمها. ما أفضل تفسير لذلك؟",
+      "options_en": [
+        "Dopamine antagonism in the medulla",
+        "Mu-receptor agonism reducing sympathetic tone",
+        "Increased sympathetic tone causing hypertension",
+        "Vagal inhibition causing tachycardia"
+      ],
+      "options_ar": [
+        "معاكسة الدوبامين في النخاع المستطيل",
+        "تنشيط مستقبلات ميو (mu) وتقليل نشاط الجهاز الودي",
+        "زيادة نشاط الجهاز الودي مسببة ارتفاع ضغط الدم",
+        "تثبيط العصب المبهم مسبباً تسارع القلب"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "An 80-year-old man needs reduced salivation with longer action, avoiding sedation, amnesia, and pupil dilation. Which premedication drug best fits?",
+      "ar": "يحتاج رجل عمره 80 سنة إلى تقليل إفراز اللعاب بتأثير أطول، مع تجنّب التهدئة وفقدان الذاكرة وتوسّع حدقة العين. ما دواء ما قبل التخدير الأنسب؟",
+      "options_en": [
+        "Atropine",
+        "Glycopyrrolate",
+        "Physostigmine",
+        "Hyoscine"
+      ],
+      "options_ar": [
+        "أتروبين (atropine)",
+        "غليكوبيرولات (glycopyrrolate)",
+        "فيزوستيغمين (physostigmine)",
+        "هيوسين (hyoscine)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Metoclopramide, a dopamine antagonist in the medulla, is given at 0.15–0.3 mg/kg in emergency anesthesia. How long does it last?",
+      "ar": "يُعطى ميتوكلوبراميد (metoclopramide)، وهو مضاد للدوبامين في النخاع المستطيل، بجرعة 0.15–0.3 ملغ/كغ في تخدير الطوارئ. كم تدوم مدة تأثيره؟",
+      "options_en": [
+        "2 hours",
+        "6 hours",
+        "24 hours",
+        "12 hours"
+      ],
+      "options_ar": [
+        "ساعتان",
+        "6 ساعات",
+        "24 ساعة",
+        "12 ساعة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 28-year-old woman in recovery is nauseated and vomiting. She needs a selective 5-HT3 antagonist acting centrally and peripherally on the vagus nerve. Which drug is suitable?",
+      "ar": "امرأة عمرها 28 سنة في الإفاقة تشعر بالغثيان وتتقيأ. تحتاج إلى مضاد انتقائي لمستقبلات 5-HT3 يعمل مركزياً وطرفياً على العصب المبهم (vagus nerve). ما الدواء المناسب؟",
+      "options_en": [
+        "Ondansetron",
+        "Omeprazole",
+        "Sodium citrate",
+        "Ranitidine"
+      ],
+      "options_ar": [
+        "أوندانسيترون (Ondansetron)",
+        "أوميبرازول (Omeprazole)",
+        "سترات الصوديوم (Sodium citrate)",
+        "رانيتيدين (Ranitidine)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man is at risk of pulmonary aspiration. Sodium citrate will be given to raise gastric pH. When should it be given before anesthesia?",
+      "ar": "رجل عمره 40 سنة معرّض لخطر الاستنشاق الرئوي (pulmonary aspiration). سيُعطى سترات الصوديوم (sodium citrate) لرفع pH محتوى المعدة. متى يُعطى قبل التخدير؟",
+      "options_en": [
+        "The night before",
+        "2–3 hours before",
+        "Immediately at induction",
+        "15–30 minutes before"
+      ],
+      "options_ar": [
+        "في الليلة السابقة",
+        "قبل 2–3 ساعات",
+        "عند بدء التخدير مباشرة",
+        "قبل 15–30 دقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which pair are histamine H2 receptor antagonists (H2-blockers)?",
+      "ar": "أي زوج هو من مضادات مستقبلات الهيستامين H2 (H2-blockers)؟",
+      "options_en": [
+        "Cimetidine and ranitidine",
+        "Omeprazole and lansoprazole",
+        "Cimetidine and omeprazole",
+        "Ondansetron and sodium citrate"
+      ],
+      "options_ar": [
+        "سيميتيدين ورانيتيدين (Cimetidine and ranitidine)",
+        "أوميبرازول ولانزوبرازول (Omeprazole and lansoprazole)",
+        "سيميتيدين وأوميبرازول (Cimetidine and omeprazole)",
+        "أوندانسيترون وسترات الصوديوم (Ondansetron and sodium citrate)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old woman at high risk of pulmonary aspiration receives an antacid before surgery. What is the intended effect?",
+      "ar": "امرأة عمرها 60 سنة معرّضة بشدة لخطر الاستنشاق الرئوي، وأخذت دواءً مضاداً للحموضة (antacid) قبل الجراحة. ما التأثير المطلوب؟",
+      "options_en": [
+        "Block 5-HT3 receptors on the vagus nerve",
+        "Raise gastric pH and decrease volume",
+        "Lower gastric pH and increase volume",
+        "Increase gut peristalsis and gastric emptying"
+      ],
+      "options_ar": [
+        "حصر مستقبلات 5-HT3 على العصب المبهم",
+        "رفع pH محتوى المعدة وتقليل حجمه",
+        "خفض pH محتوى المعدة وزيادة حجمه",
+        "زيادة حركة الأمعاء وتفريغ المعدة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 29-year-old pregnant woman receives a benzodiazepine shortly before delivery. Which complication should be watched for in the newborn?",
+      "ar": "امرأة حامل عمرها 29 سنة تأخذ بنزوديازيبين (benzodiazepine) قبل الولادة بوقت قصير. ما المضاعفة التي يجب مراقبتها عند المولود؟",
+      "options_en": [
+        "Pain relief in the newborn",
+        "Seizures in the newborn",
+        "Neonatal depression",
+        "Vomiting in the newborn"
+      ],
+      "options_ar": [
+        "تسكين ألم المولود",
+        "نوبات عند المولود",
+        "تثبيط المولود (neonatal depression)",
+        "قيء المولود"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 38-year-old man needs diazepam premedication, and an intramuscular injection is prepared. What is the safest decision?",
+      "ar": "رجل عمره 38 سنة يحتاج إلى ديازيبام (diazepam) قبل التخدير، وحُضّرت له حقنة عضلية. ما القرار الأكثر أماناً؟",
+      "options_en": [
+        "Repeat the IM dose if needed",
+        "Increase the IM dose",
+        "Avoid the IM route; give orally",
+        "Give the IM injection slowly"
+      ],
+      "options_ar": [
+        "تكرار الجرعة العضلية عند الحاجة",
+        "زيادة الجرعة العضلية",
+        "تجنّب الطريق العضلي والإعطاء بالفم",
+        "إعطاء الحقنة العضلية ببطء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 62-year-old woman needs preoperative sedation, and hemodynamic stability is important. Which drug has shown good hemodynamic stability and local tolerability?",
+      "ar": "امرأة عمرها 62 سنة تحتاج إلى تهدئة قبل العملية، واستقرار الدورة الدموية (hemodynamic) مهم لها. أي دواء أظهر استقراراً جيداً في الدورة الدموية وتحمّلاً موضعياً جيداً؟",
+      "options_en": [
+        "Diazepam",
+        "Alprazolam",
+        "Midazolam",
+        "Lorazepam"
+      ],
+      "options_ar": [
+        "ديازيبام (diazepam)",
+        "ألبرازولام (alprazolam)",
+        "ميدازولام (midazolam)",
+        "لورازيبام (lorazepam)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which effect is not expected from benzodiazepine premedication?",
+      "ar": "أي تأثير لا يُتوقّع من البنزوديازيبينات (benzodiazepines) قبل التخدير؟",
+      "options_en": [
+        "Reduced anxiety",
+        "Amnesia",
+        "Nausea and vomiting",
+        "Sedation"
+      ],
+      "options_ar": [
+        "تقليل القلق",
+        "فقدان الذاكرة",
+        "الغثيان والقيء",
+        "التهدئة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man receives an equianalgesic dose of pethidine, 1/10 as potent as morphine, for severe pain. How does respiratory depression compare with morphine?",
+      "ar": "تلقّى رجل عمره 58 سنة جرعة مسكّنة مكافئة (equianalgesic dose) من البيثيدين (pethidine) لألم شديد، وقوّته 1/10 قوّة المورفين (morphine). كيف يكون تثبيط التنفس مقارنةً بالمورفين؟",
+      "options_en": [
+        "Absent with pethidine",
+        "Similar to morphine",
+        "Much greater than morphine",
+        "Much less than morphine"
+      ],
+      "options_ar": [
+        "غائب مع البيثيدين",
+        "مشابه للمورفين",
+        "أكبر بكثير من المورفين",
+        "أقل بكثير من المورفين"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 44-year-old woman needs strong analgesia during anesthesia, so fentanyl is given in a much smaller dose than morphine. Why?",
+      "ar": "تحتاج امرأة عمرها 44 سنة إلى تسكين قوي أثناء التخدير، فيُعطى الفنتانيل (fentanyl) بجرعة أصغر بكثير من المورفين (morphine). لماذا؟",
+      "options_en": [
+        "It is 1/10 as potent as morphine",
+        "It is 100 times as potent as morphine",
+        "Its oral bioavailability is 50%",
+        "Its action lasts 2–3 hours"
+      ],
+      "options_ar": [
+        "قوّته 1/10 قوّة المورفين",
+        "قوّته 100 مرة قوّة المورفين",
+        "توافره الحيوي عن طريق الفم 50%",
+        "يستمر تأثيره 2–3 ساعات"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 36-year-old woman takes oral pethidine, and its effect begins after 12 minutes. Which profile fits?",
+      "ar": "تناولت امرأة عمرها 36 سنة البيثيدين (pethidine) عن طريق الفم، وبدأ تأثيره بعد 12 دقيقة. أي وصف يناسب ذلك؟",
+      "options_en": [
+        "50% bioavailability; onset 2–3 hours",
+        "100% bioavailability; onset 2–3 hours",
+        "50% bioavailability; onset 10–15 minutes",
+        "100% bioavailability; onset 10–15 minutes"
+      ],
+      "options_ar": [
+        "التوافر الحيوي 50%؛ بدء التأثير بعد 2–3 ساعات",
+        "التوافر الحيوي 100%؛ بدء التأثير بعد 2–3 ساعات",
+        "التوافر الحيوي 50%؛ بدء التأثير بعد 10–15 دقيقة",
+        "التوافر الحيوي 100%؛ بدء التأثير بعد 10–15 دقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which pair contains only synthetic opioids?",
+      "ar": "أي زوج يحتوي على أفيونات صناعية (synthetic opioids) فقط؟",
+      "options_en": [
+        "Morphine and codeine",
+        "Pethidine and fentanyl",
+        "Morphine and fentanyl",
+        "Heroin and pholcodeine"
+      ],
+      "options_ar": [
+        "المورفين والكودايين (morphine, codeine)",
+        "البيثيدين والفنتانيل (pethidine, fentanyl)",
+        "المورفين والفنتانيل (morphine, fentanyl)",
+        "الهيروين والفولكودايين (heroin, pholcodeine)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 54-year-old man during surgery needs adjunctive pain relief with rapid onset and offset and ultrashort action. Which drug best fits?",
+      "ar": "يحتاج رجل عمره 54 سنة أثناء الجراحة إلى تخفيف إضافي للألم، سريع البدء والانتهاء وقصير المفعول جداً. ما الدواء الأنسب؟",
+      "options_en": [
+        "Metoclopramide",
+        "Remifentanil",
+        "Fentanyl",
+        "Atropine"
+      ],
+      "options_ar": [
+        "ميتوكلوبراميد (Metoclopramide)",
+        "ريميفنتانيل (Remifentanil)",
+        "فنتانيل (Fentanyl)",
+        "أتروبين (Atropine)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 68-year-old woman receives atropine premedication. She becomes restless, agitated, and somnolent, then convulses. Which drug reverses this central anticholinergic syndrome?",
+      "ar": "تلقّت امرأة عمرها 68 سنة الأتروبين قبل التخدير. أصبحت قلقة ومهتاجة ونعسانة، ثم حدثت لها تشنّجات. ما الدواء الذي يعاكس هذه المتلازمة المركزية المضادة للكولين (central anticholinergic syndrome)؟",
+      "options_en": [
+        "Physostigmine",
+        "Hyoscine",
+        "Ondansetron",
+        "Naloxone"
+      ],
+      "options_ar": [
+        "فيزوستيغمين (Physostigmine)",
+        "هيوسين (Hyoscine)",
+        "أوندانسيترون (Ondansetron)",
+        "نالوكسون (Naloxone)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which pair of antiemetic drugs is most commonly used to decrease nausea and vomiting?",
+      "ar": "ما زوج الأدوية المضادة للقيء (antiemetic) الأكثر استخداماً لتقليل الغثيان والقيء؟",
+      "options_en": [
+        "Atropine and hyoscine",
+        "Glycopyrrolate and atropine",
+        "Ondansetron and metoclopramide",
+        "Fentanyl and remifentanil"
+      ],
+      "options_ar": [
+        "أتروبين (Atropine) وهيوسين (Hyoscine)",
+        "غليكوبيرولات (Glycopyrrolate) وأتروبين (Atropine)",
+        "أوندانسيترون (Ondansetron) وميتوكلوبراميد (Metoclopramide)",
+        "فنتانيل (Fentanyl) وريميفنتانيل (Remifentanil)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Atropine is chosen for vagal inhibition and reduced salivation. What is its intravenous premedication dose?",
+      "ar": "اختير الأتروبين لتثبيط العصب المبهم (vagal inhibition) وتقليل إفراز اللعاب. ما جرعته الوريدية قبل التخدير؟",
+      "options_en": [
+        "0.3–0.4 mg/kg IV",
+        "0.15–0.3 mg/kg IV",
+        "1–5 microgram/kg IV",
+        "0.3–0.4 mg IV"
+      ],
+      "options_ar": [
+        "0.3–0.4 ملغ/كغ وريدياً",
+        "0.15–0.3 ملغ/كغ وريدياً",
+        "1–5 ميكروغرام/كغ وريدياً",
+        "0.3–0.4 ملغ وريدياً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 40-year-old man receives a drug before emergency anesthesia to speed gastric emptying and increase gut peristalsis. Later, his eyes roll upward involuntarily. What is this complication?",
+      "ar": "رجل عمره 40 سنة أخذ دواءً قبل التخدير الطارئ لتسريع إفراغ المعدة وزيادة حركة الأمعاء. بعد ذلك تحرّكت عيناه للأعلى بشكل لا إرادي. ما هذه المضاعفة؟",
+      "options_en": [
+        "Nausea and vomiting",
+        "Oculogyric (extrapyramidal) effect",
+        "Pulmonary aspiration",
+        "Delayed gastric emptying"
+      ],
+      "options_ar": [
+        "الغثيان والقيء",
+        "حركة لا إرادية للعينين للأعلى (oculogyric extrapyramidal effect)",
+        "الاستنشاق الرئوي (pulmonary aspiration)",
+        "تأخّر إفراغ المعدة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 32-year-old woman for elective surgery has no risk of pulmonary aspiration. What is the safest decision about routine antacid premedication?",
+      "ar": "امرأة عمرها 32 سنة ستجري عملية مجدولة وليس لديها خطر الاستنشاق الرئوي (pulmonary aspiration). ما القرار الأكثر أماناً بخصوص إعطاء مضاد الحموضة (antacid) بشكل روتيني قبل العملية؟",
+      "options_en": [
+        "Give it routinely to raise gastric pH",
+        "Avoid it; it is not recommended",
+        "Give it intravenously, the preferred route",
+        "Give it routinely to reduce gastric volume"
+      ],
+      "options_ar": [
+        "إعطاؤه روتينياً لرفع pH عصارة المعدة",
+        "تجنّبه؛ فهو غير مُوصى به",
+        "إعطاؤه وريدياً، فهو الطريق المفضّل",
+        "إعطاؤه روتينياً لتقليل حجم عصارة المعدة"
+      ],
+      "answer": 1
+    }
+  ]
+}

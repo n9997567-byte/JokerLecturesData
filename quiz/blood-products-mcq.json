@@ -1,0 +1,515 @@
+{
+  "id": "blood-products-mcq",
+  "questions": [
+    {
+      "en": "A 50-year-old man has acute blood loss and needs restored oxygen-carrying capacity. Which product is most commonly used?",
+      "ar": "رجل عمره 50 سنة لديه فقدان دم حاد ويحتاج إلى استعادة قدرة حمل الأوكسيجين. ما المنتج الأكثر استخداماً؟",
+      "options_en": [
+        "Albumin",
+        "Cryoprecipitate",
+        "Immunoglobulins",
+        "Packed red blood cells"
+      ],
+      "options_ar": [
+        "الألبومين (Albumin)",
+        "الراسب البارد (Cryoprecipitate)",
+        "الغلوبولينات المناعية (Immunoglobulins)",
+        "كريات الدم الحمراء المكدّسة (Packed RBCs)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A unit of whole blood has been stored for 48 hours. To what level has factor VIII fallen?",
+      "ar": "خُزّنت وحدة دم كامل لمدة 48 ساعة. إلى أي مستوى انخفض العامل الثامن (Factor VIII)؟",
+      "options_en": [
+        "90–100%",
+        "40–50%",
+        "10–20%",
+        "70–80%"
+      ],
+      "options_ar": [
+        "90–100%",
+        "40–50%",
+        "10–20%",
+        "70–80%"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "What dose of whole blood raises hemoglobin by about 1 g/dL?",
+      "ar": "ما جرعة الدم الكامل التي ترفع الهيموغلوبين (Hemoglobin) بنحو 1 غ/دل؟",
+      "options_en": [
+        "12 ml/kg",
+        "3 ml/kg",
+        "20 ml/kg",
+        "6 ml/kg"
+      ],
+      "options_ar": [
+        "12 مل/كغ",
+        "3 مل/كغ",
+        "20 مل/كغ",
+        "6 مل/كغ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A woman repeatedly develops febrile non-hemolytic reactions linked to WBCs in red cells. Which product is best?",
+      "ar": "امرأة تصاب مراراً بتفاعلات حمّوية غير انحلالية مرتبطة بكريات الدم البيضاء (WBCs) في كريات الدم الحمراء. ما المنتج الأفضل؟",
+      "options_en": [
+        "Whole blood",
+        "Platelet concentrates",
+        "Leukocyte-depleted red cells",
+        "Plasma"
+      ],
+      "options_ar": [
+        "الدم الكامل",
+        "مركّزات الصفيحات",
+        "كريات حمراء منزوعة الكريات البيضاء (Leukocyte-depleted red cells)",
+        "البلازما"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old man is scheduled for a neurosurgical procedure. His platelet count is 70,000/µL. What platelet level is indicated for this procedure?",
+      "ar": "رجل عمره 45 سنة سيخضع لعملية جراحة أعصاب. عدد الصفيحات الدموية عنده 70,000/µL. ما مستوى الصفيحات المطلوب لهذه العملية؟",
+      "options_en": [
+        "<50,000/µL",
+        "100,000/µL",
+        "30,000–60,000/µL",
+        "20,000–50,000/µL"
+      ],
+      "options_ar": [
+        "أقل من 50,000/µL",
+        "100,000/µL",
+        "30,000–60,000/µL",
+        "20,000–50,000/µL"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 30-year-old woman with hypofibrinogenemia receives cryoprecipitate. It is rich in all of the following EXCEPT:",
+      "ar": "امرأة عمرها 30 سنة عندها نقص الفيبرينوجين في الدم (hypofibrinogenemia) وتتلقى الراسب البارد (cryoprecipitate). هذا المنتج غني بكل ما يلي ما عدا:",
+      "options_en": [
+        "Fibrinogen",
+        "Factor VIII",
+        "Platelets",
+        "Factor XIII"
+      ],
+      "options_ar": [
+        "الفيبرينوجين (fibrinogen)",
+        "العامل الثامن (factor VIII)",
+        "الصفيحات الدموية (platelets)",
+        "العامل الثالث عشر (factor XIII)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which reaction is hemolytic rather than nonhemolytic?",
+      "ar": "أي تفاعل يُعدّ انحلالياً وليس غير انحلالي؟",
+      "options_en": [
+        "Delayed hemolytic reaction",
+        "Post-transfusion purpura",
+        "Urticarial reaction",
+        "Anaphylactic reaction"
+      ],
+      "options_ar": [
+        "تفاعل انحلالي متأخر (delayed hemolytic reaction)",
+        "فرفرية ما بعد نقل الدم (post-transfusion purpura)",
+        "تفاعل شرَوي (urticarial reaction)",
+        "تفاعل تحسّسي شديد (anaphylactic reaction)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man receives a massive blood transfusion. Which complication is NOT a specific complication of massive transfusion?",
+      "ar": "رجل عمره 60 سنة يتلقى نقل دم بكميات كبيرة (massive transfusion). أي مضاعفة ليست من المضاعفات الخاصة بنقل الدم بكميات كبيرة؟",
+      "options_en": [
+        "Hypothermia",
+        "Graft-versus-host disease",
+        "Coagulopathy",
+        "Citrate toxicity"
+      ],
+      "options_ar": [
+        "انخفاض حرارة الجسم (hypothermia)",
+        "داء الطعم ضد المضيف (graft-versus-host disease)",
+        "اعتلال التخثر (coagulopathy)",
+        "سمّية السيترات (citrate toxicity)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A hemodynamically stable 58-year-old woman after surgery has hemoglobin 7.6 g/dL. Which PRBC plan is indicated and safest?",
+      "ar": "امرأة عمرها 58 سنة، دورتها الدموية مستقرة بعد العملية، والهيموغلوبين (hemoglobin) عندها 7.6 g/dL. ما خطة نقل الكريات الحمراء المكدّسة (PRBCs) المناسبة والآمنة؟",
+      "options_en": [
+        "Give plasma 15 mL/kg instead of PRBCs",
+        "Give PRBCs slowly for the first 15 minutes; finish within 4 hours",
+        "Withhold PRBCs until hemoglobin is <7 g/dL",
+        "Give PRBCs slowly for the first 15 minutes; finish within 48 hours"
+      ],
+      "options_ar": [
+        "إعطاء البلازما (plasma) بجرعة 15 mL/kg بدلاً من الكريات الحمراء المكدّسة",
+        "إعطاء الكريات الحمراء المكدّسة ببطء في أول 15 دقيقة، وإنهاء النقل خلال 4 ساعات",
+        "تأجيل نقل الكريات الحمراء المكدّسة حتى يصبح الهيموغلوبين <7 g/dL",
+        "إعطاء الكريات الحمراء المكدّسة ببطء في أول 15 دقيقة، وإنهاء النقل خلال 48 ساعة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old man on warfarin needs urgent surgery; his INR is 1.9. Which treatment is indicated?",
+      "ar": "رجل عمره 70 سنة يأخذ الوارفارين (warfarin) ويحتاج إلى عملية عاجلة، وقيمة النسبة المعيارية الدولية (INR) عنده 1.9. ما العلاج المناسب؟",
+      "options_en": [
+        "PRBCs, dose 4 mL/kg",
+        "Pooled platelets from 4–6 donations",
+        "Plasma, initial dose 15 mL/kg",
+        "White cells, about 10¹⁰ cells/day"
+      ],
+      "options_ar": [
+        "الكريات الحمراء المكدّسة (PRBCs)، بجرعة 4 mL/kg",
+        "صفائح دموية مجمّعة من 4–6 تبرعات",
+        "البلازما (plasma)، بجرعة أولية 15 mL/kg",
+        "خلايا الدم البيضاء، نحو 10¹⁰ خلية/يوم"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "What limits white-cell transfusion in severe neutropenia with bacterial infection unresponsive to antibiotics?",
+      "ar": "ما الذي يحدّ من نقل خلايا الدم البيضاء (white cells) في النقص الشديد في العدلات (severe neutropenia) مع عدوى بكتيرية لا تستجيب للمضادات الحيوية؟",
+      "options_en": [
+        "Need freezing at ≤−25°C within 6–8 hours",
+        "Need to pool 4–6 donations for one dose",
+        "Need hemoglobin ≤8 g/dL before transfusion",
+        "Very short granulocyte lifespan, requiring daily high doses"
+      ],
+      "options_ar": [
+        "الحاجة إلى التجميد عند ≤−25°C خلال 6–8 ساعات",
+        "الحاجة إلى تجميع جرعة واحدة من 4–6 تبرعات",
+        "الحاجة إلى هيموغلوبين ≤8 g/dL قبل النقل",
+        "العمر القصير جداً للخلايا المحببة (granulocytes)، فيلزم إعطاء جرعات عالية يومياً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "One hour after one unit of platelets, what rise in platelet count is expected?",
+      "ar": "بعد ساعة واحدة من إعطاء وحدة واحدة من الصفائح الدموية (platelets)، ما الزيادة المتوقعة في عدد الصفائح؟",
+      "options_en": [
+        "5,000–10,000/µL",
+        "15,000–20,000/µL",
+        "50,000–100,000/µL",
+        "500–1,000/µL"
+      ],
+      "options_ar": [
+        "5,000–10,000/µL",
+        "15,000–20,000/µL",
+        "50,000–100,000/µL",
+        "500–1,000/µL"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man receives stored whole blood during surgery, and his plasma potassium rises. What is the most likely cause?",
+      "ar": "رجل عمره 68 سنة يتلقّى دماً كاملاً مخزّناً (whole blood) أثناء العملية، ويرتفع مستوى البوتاسيوم في البلازما لديه. ما السبب الأرجح؟",
+      "options_en": [
+        "Potassium leaks from red cells during storage",
+        "2,3-DPG increases during storage",
+        "Blood pH rises during storage",
+        "Platelet function improves during storage"
+      ],
+      "options_ar": [
+        "تسرّب البوتاسيوم من كريات الدم الحمراء أثناء التخزين",
+        "زيادة 2,3-DPG أثناء التخزين",
+        "ارتفاع pH الدم أثناء التخزين",
+        "تحسّن وظيفة الصفائح أثناء التخزين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old woman needs packed red cells through a small cannula, but transfusion is very slow. Why?",
+      "ar": "امرأة عمرها 40 سنة تحتاج إلى كريات حمراء مكدّسة (packed red cells) عبر قنية صغيرة، لكن نقل الدم بطيء جداً. ما السبب؟",
+      "options_en": [
+        "Plasma proteins lose activity during storage",
+        "2,3-DPG falls during storage",
+        "High red-cell-to-plasma ratio increases viscosity",
+        "White cells trigger a febrile reaction"
+      ],
+      "options_ar": [
+        "تفقد بروتينات البلازما نشاطها أثناء التخزين",
+        "ينخفض 2,3-DPG أثناء التخزين",
+        "ارتفاع نسبة الكريات الحمراء إلى البلازما يزيد اللزوجة",
+        "تُسبّب كريات الدم البيضاء تفاعلاً حموياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Blood is collected in a pack containing citrate, phosphate and dextrose. What is often added?",
+      "ar": "يُجمع الدم في كيس يحتوي على السترات والفوسفات والدكستروز. ما الذي يُضاف غالباً؟",
+      "options_en": [
+        "Immunoglobulin",
+        "Adenine",
+        "Albumin",
+        "Cryoprecipitate"
+      ],
+      "options_ar": [
+        "الغلوبولين المناعي (immunoglobulin)",
+        "الأدينين (adenine)",
+        "الألبومين (albumin)",
+        "الراسب البارد (cryoprecipitate)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which group consists of human plasma proteins made under pharmaceutical manufacturing conditions?",
+      "ar": "أي مجموعة تتكوّن من بروتينات بلازما بشرية (human plasma proteins) تُحضّر بشروط تصنيع دوائية؟",
+      "options_en": [
+        "Red cell concentrate, plasma, platelet concentrates",
+        "Whole blood, plasma, cryoprecipitate",
+        "Albumin, red cells, platelets",
+        "Albumin, coagulation factor concentrates, immunoglobulins"
+      ],
+      "options_ar": [
+        "مُركّز الكريات الحمراء والبلازما ومُركّزات الصفائح",
+        "الدم الكامل والبلازما والراسب البارد",
+        "الألبومين والكريات الحمراء والصفائح",
+        "الألبومين ومُركّزات عوامل التخثر والغلوبولينات المناعية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 32-year-old woman with thrombocytopenia is in labor for vaginal delivery; her platelet count is 42,000/µL. Below which count is platelet transfusion indicated for vaginal delivery?",
+      "ar": "امرأة عمرها 32 سنة عندها نقص في الصفيحات الدموية (thrombocytopenia) وهي في المخاض لولادة مهبلية، وعدد الصفيحات عندها 42,000/µL. تحت أي عدد يُعطى نقل الصفيحات للولادة المهبلية؟",
+      "options_en": [
+        "<20,000/µL",
+        "<150,000/µL",
+        "<100,000/µL",
+        "<50,000/µL"
+      ],
+      "options_ar": [
+        "أقل من 20,000/µL",
+        "أقل من 150,000/µL",
+        "أقل من 100,000/µL",
+        "أقل من 50,000/µL"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A child with dysfunctional platelets has active bleeding and needs platelet concentrate. What dose is given by body weight?",
+      "ar": "طفل عنده خلل في عمل الصفيحات الدموية ونزيف نشط ويحتاج إلى مركّز الصفيحات (platelet concentrate). ما الجرعة حسب وزن الجسم؟",
+      "options_en": [
+        "1 unit per 5 kg",
+        "1 unit per 30 kg",
+        "1 unit per 20 kg",
+        "1 unit per 10 kg"
+      ],
+      "options_ar": [
+        "وحدة واحدة لكل 5 كغ",
+        "وحدة واحدة لكل 30 كغ",
+        "وحدة واحدة لكل 20 كغ",
+        "وحدة واحدة لكل 10 كغ"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 40-year-old man with hemophilia A needs cryoprecipitate. How many single units are usually given?",
+      "ar": "رجل عمره 40 سنة عنده هيموفيليا A (hemophilia A) ويحتاج إلى الراسب البارد (cryoprecipitate). كم وحدة مفردة تُعطى عادةً؟",
+      "options_en": [
+        "20 single units",
+        "10 single units",
+        "5 single units",
+        "2 single units"
+      ],
+      "options_ar": [
+        "20 وحدة مفردة",
+        "10 وحدات مفردة",
+        "5 وحدات مفردة",
+        "وحدتان مفردتان"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient develops graft-versus-host disease after transfusion. Which immune direction does this represent?",
+      "ar": "مريض ظهر عنده داء الطعم ضد المضيف (graft-versus-host disease) بعد نقل الدم. ما اتجاه الاستجابة المناعية في هذه الحالة؟",
+      "options_en": [
+        "Recipient sensitized to donor platelets",
+        "Recipient sensitized to donor plasma proteins",
+        "Transfused cells reacting against the recipient",
+        "Recipient sensitized to donor red cells"
+      ],
+      "options_ar": [
+        "تحسّس المتلقي لصفيحات المتبرع",
+        "تحسّس المتلقي لبروتينات بلازما المتبرع",
+        "استجابة الخلايا المنقولة ضد المتلقي",
+        "تحسّس المتلقي لخلايا الدم الحمراء من المتبرع"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 62-year-old man with ongoing bleeding remains hemodynamically unstable after 3 L of crystalloid. What is the best next step?",
+      "ar": "رجل عمره 62 سنة لديه نزيف مستمر، وبقيت دورته الدموية غير مستقرة بعد إعطاء 3 لترات من السوائل البلورية (crystalloid). ما الخطوة التالية الأفضل؟",
+      "options_en": [
+        "Continue crystalloid alone",
+        "Give pooled platelets alone",
+        "Transfuse packed red blood cells (PRBCs)",
+        "Transfuse white cells"
+      ],
+      "options_ar": [
+        "الاستمرار بالسوائل البلورية وحدها",
+        "إعطاء الصفائح الدموية المجمّعة وحدها",
+        "نقل كريات الدم الحمراء المكدّسة (PRBCs)",
+        "نقل كريات الدم البيضاء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old woman with liver disease has active bleeding and an INR above 1.5. Why is plasma indicated?",
+      "ar": "امرأة عمرها 58 سنة لديها مرض في الكبد ونزيف نشط، وقيمة INR عندها أعلى من 1.5. لماذا يُنصح بإعطاء البلازما؟",
+      "options_en": [
+        "To reduce cytomegalovirus (CMV) infection",
+        "To supply granulocytes for severe neutropenia",
+        "To correct liver-disease coagulopathy by supplying clotting factors, including V and VIII",
+        "To provide pooled platelets as a therapeutic dose"
+      ],
+      "options_ar": [
+        "لتقليل عدوى الفيروس المضخم للخلايا (CMV)",
+        "لتوفير الخلايا المحببة (granulocytes) في نقص العدلات الشديد",
+        "لتصحيح اضطراب التخثر (coagulopathy) الناتج عن مرض الكبد بتوفير عوامل التخثر، ومنها العاملان V وVIII",
+        "لتوفير صفائح دموية مجمّعة كجرعة علاجية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why are platelets from 4–6 whole-blood donations often pooled?",
+      "ar": "لماذا تُجمّع غالباً الصفائح الدموية المأخوذة من 4–6 تبرعات بالدم الكامل؟",
+      "options_en": [
+        "To store plasma for at least 1 year",
+        "To complete a transfusion within 4 hours",
+        "To preserve plasma factors V and VIII",
+        "To produce one therapeutic platelet dose"
+      ],
+      "options_ar": [
+        "لتخزين البلازما لمدة سنة على الأقل",
+        "لإكمال نقل الدم خلال 4 ساعات",
+        "للحفاظ على عاملي البلازما V وVIII",
+        "لإنتاج جرعة علاجية واحدة من الصفائح الدموية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Why is providing leukocyte-depleted blood components more costly?",
+      "ar": "لماذا تكون كلفة توفير مكوّنات الدم منزوعة كريات الدم البيضاء (leukocyte-depleted) أعلى؟",
+      "options_en": [
+        "Special packs and equipment are required, with more operator skill and training",
+        "PRBC transfusion must be completed within 4 hours",
+        "Platelets must be pooled from 4–6 donations",
+        "Plasma must be frozen at −25 °C or below within 6–8 hours"
+      ],
+      "options_ar": [
+        "لأنها تحتاج إلى أكياس ومعدات خاصة ومهارة وتدريب أكبر للعاملين",
+        "لأن نقل كريات الدم الحمراء المكدّسة يجب أن يُكمل خلال 4 ساعات",
+        "لأن الصفائح الدموية يجب أن تُجمّع من 4–6 تبرعات",
+        "لأن البلازما يجب أن تُجمّد عند ‎-25°م أو أقل خلال 6–8 ساعات"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man with bleeding receives whole blood (whole blood) stored for 48 hours. What is expected of its platelets?",
+      "ar": "رجل عمره 55 سنة لديه نزف ويتلقّى دماً كاملاً (whole blood) مخزّناً لمدة 48 ساعة. ما المتوقّع لوظيفة صفائحه الدموية؟",
+      "options_en": [
+        "They become red cells",
+        "They have lost function",
+        "Their function increases",
+        "They remain fully functional"
+      ],
+      "options_ar": [
+        "تتحوّل إلى كريات حمراء",
+        "فقدت وظيفتها",
+        "تزداد وظيفتها",
+        "تبقى فعّالة تماماً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 63-year-old woman receives stored whole blood. Her hemoglobin rises, but oxygen release to tissues is reduced. What is the cause?",
+      "ar": "امرأة عمرها 63 سنة تتلقّى دماً كاملاً مخزّناً. يرتفع الهيموغلوبين لديها، لكن إطلاق الأوكسيجين إلى الأنسجة ينخفض. ما السبب؟",
+      "options_en": [
+        "Increased plasma potassium",
+        "Decreased 2,3-DPG",
+        "Increased blood pH",
+        "Decreased factor VIII"
+      ],
+      "options_ar": [
+        "ارتفاع بوتاسيوم البلازما",
+        "انخفاض 2,3-DPG",
+        "ارتفاع درجة حموضة الدم (pH)",
+        "انخفاض العامل الثامن (factor VIII)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which blood constituent is prepared from fresh frozen plasma?",
+      "ar": "أي مكوّن من مكوّنات الدم يُحضّر من البلازما الطازجة المجمّدة (fresh frozen plasma)؟",
+      "options_en": [
+        "Cryoprecipitate",
+        "Albumin",
+        "Immunoglobulins",
+        "Red cell concentrate"
+      ],
+      "options_ar": [
+        "الراسب البارد (cryoprecipitate)",
+        "الألبومين (albumin)",
+        "الغلوبولينات المناعية (immunoglobulins)",
+        "مركّز الكريات الحمراء (red cell concentrate)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "How are leukocyte-depleted red cells prepared?",
+      "ar": "كيف تُحضّر الكريات الحمراء منقوصة الكريات البيضاء (leukocyte-depleted red cells)؟",
+      "options_en": [
+        "Adenine is added to remove WBCs",
+        "Special filters remove nearly all plasma proteins",
+        "Special filters remove nearly all platelets",
+        "Special filters remove nearly all WBCs"
+      ],
+      "options_ar": [
+        "يُضاف الأدينين لإزالة الكريات البيضاء",
+        "تزيل مرشّحات خاصة تقريباً كل بروتينات البلازما",
+        "تزيل مرشّحات خاصة تقريباً كل الصفائح الدموية",
+        "تزيل مرشّحات خاصة تقريباً كل الكريات البيضاء"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 54-year-old man with disseminated intravascular coagulation (DIC) has active bleeding and platelets of 35,000/µL. What is the best next step?",
+      "ar": "رجل عمره 54 سنة لديه تخثّر منتشر داخل الأوعية (DIC) ونزيف نشط، وعدد الصفيحات 35,000/µL. ما الخطوة التالية الأفضل؟",
+      "options_en": [
+        "Give platelets only at 100,000/µL",
+        "Wait until platelets fall below 20,000/µL",
+        "Withhold platelets; dysfunctional platelets are the only indication",
+        "Give platelet concentrate now"
+      ],
+      "options_ar": [
+        "إعطاء الصفيحات فقط عند 100,000/µL",
+        "الانتظار حتى تنخفض الصفيحات إلى أقل من 20,000/µL",
+        "عدم إعطاء الصفيحات؛ فاختلال وظيفة الصفيحات هو السبب الوحيد لإعطائها",
+        "إعطاء ركازة الصفيحات (platelet concentrate) الآن"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "All are immune complications of transfusion EXCEPT:",
+      "ar": "كل ما يلي من المضاعفات المناعية لنقل الدم، باستثناء:",
+      "options_en": [
+        "Graft-versus-host disease",
+        "Post-transfusion purpura",
+        "Transfusion-related acute lung injury (TRALI)",
+        "Hypothermia"
+      ],
+      "options_ar": [
+        "داء الطُّعم ضدّ المُضيف (graft-versus-host disease)",
+        "فرفرية ما بعد نقل الدم (post-transfusion purpura)",
+        "إصابة الرئة الحادة المرتبطة بنقل الدم (TRALI)",
+        "انخفاض حرارة الجسم (hypothermia)"
+      ],
+      "answer": 3
+    }
+  ]
+}

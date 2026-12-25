@@ -1,0 +1,515 @@
+{
+  "id": "emergency-drugs-mcq",
+  "questions": [
+    {
+      "en": "A 62-year-old man under anesthesia develops hypotension with a low heart rate. Which drug and dose is most appropriate?",
+      "ar": "رجل عمره 62 سنة تحت التخدير حدث عنده انخفاض في ضغط الدم مع بطء في ضربات القلب. ما الدواء والجرعة الأنسب؟",
+      "options_en": [
+        "Phenylephrine 5–10 mg IV after dilution",
+        "Ephedrine 50–100 mcg IV after dilution",
+        "Ephedrine 5–10 mg IV after dilution",
+        "Phenylephrine 50–100 mcg IV after dilution"
+      ],
+      "options_ar": [
+        "فينيليفرين (Phenylephrine) ‏5–10 mg وريدياً بعد التخفيف",
+        "إفيدرين (Ephedrine) ‏50–100 mcg وريدياً بعد التخفيف",
+        "إفيدرين (Ephedrine) ‏5–10 mg وريدياً بعد التخفيف",
+        "فينيليفرين (Phenylephrine) ‏50–100 mcg وريدياً بعد التخفيف"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman in cardiac arrest has refractory ventricular fibrillation despite CPR and defibrillation. What is the first amiodarone dose?",
+      "ar": "امرأة عمرها 55 سنة في توقف قلب، وعندها رجفان بطيني (ventricular fibrillation) مقاوم للعلاج رغم الإنعاش القلبي الرئوي وإزالة الرجفان. ما أول جرعة من الأميودارون (amiodarone)؟",
+      "options_en": [
+        "300 mg IV/IO",
+        "50 mcg IV initially",
+        "1 mg IV/IO every 3–5 min",
+        "150 mg IV/IO"
+      ],
+      "options_ar": [
+        "300 mg وريدياً أو داخل العظم",
+        "50 mcg وريدياً في البداية",
+        "1 mg وريدياً أو داخل العظم كل 3–5 دقائق",
+        "150 mg وريدياً أو داخل العظم"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "For stable regular supraventricular tachycardia, what is the correct adenosine sequence?",
+      "ar": "في تسرّع القلب فوق البطيني المنتظم والمستقر (supraventricular tachycardia)، ما التسلسل الصحيح لإعطاء الأدينوزين (adenosine)؟",
+      "options_en": [
+        "12 mg rapid IV, then 6 mg if needed; flush immediately",
+        "6 mg slow IV, then 12 mg if needed; flush immediately",
+        "6 mg rapid IV, then 12 mg if needed; flush immediately",
+        "6 mg rapid IV, then 12 mg if needed; no immediate flush"
+      ],
+      "options_ar": [
+        "12 mg سريعاً وريدياً، ثم 6 mg عند الحاجة، مع دفع محلول وريدي بعده فوراً",
+        "6 mg ببطء وريدياً، ثم 12 mg عند الحاجة، مع دفع محلول وريدي بعده فوراً",
+        "6 mg سريعاً وريدياً، ثم 12 mg عند الحاجة، مع دفع محلول وريدي بعده فوراً",
+        "6 mg سريعاً وريدياً، ثم 12 mg عند الحاجة، من دون دفع محلول وريدي فوراً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 40-year-old man in monitored postoperative care has opioid-induced respiratory depression. Which treatment is most appropriate?",
+      "ar": "رجل عمره 40 سنة في العناية المراقبة بعد العملية، وعنده ضعف في التنفس بسبب الأفيونات. ما العلاج الأنسب؟",
+      "options_en": [
+        "Salbutamol 2.5–5 mg by nebulization",
+        "Flumazenil 0.2 mg IV initially",
+        "Atropine 1 mg IV every 3–5 min",
+        "Naloxone 40 mcg IV increments, titrated to ventilation"
+      ],
+      "options_ar": [
+        "سالبوتامول (Salbutamol) ‏2.5–5 mg عن طريق جهاز التبخير",
+        "فلومازينيل (Flumazenil) ‏0.2 mg وريدياً في البداية",
+        "أتروبين (Atropine) ‏1 mg وريدياً كل 3–5 دقائق",
+        "نالوكسون (Naloxone) ‏40 mcg وريدياً على دفعات صغيرة، حسب التهوية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man in recovery has a cardiac arrest. The emergency trolley is brought for immediate resuscitation. Which is NOT a main item on it?",
+      "ar": "رجل عمره 68 سنة في الإفاقة حدث له توقّف القلب. أُحضرت عربة الطوارئ (emergency trolley) للإنعاش الفوري. ما الذي ليس من محتوياتها الرئيسية؟",
+      "options_en": [
+        "Vaporizer",
+        "Emergency drugs",
+        "Bag-valve mask",
+        "Defibrillator"
+      ],
+      "options_ar": [
+        "المبخّرة (vaporizer)",
+        "أدوية الطوارئ",
+        "قناع الكيس والصمام (bag-valve mask)",
+        "جهاز مزيل الرجفان (defibrillator)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old woman is due for surgery. You check the emergency trolley before the list. Which check is required daily?",
+      "ar": "امرأة عمرها 50 سنة ستخضع لجراحة. تفحص عربة الطوارئ قبل بدء القائمة. ما الفحص المطلوب يومياً؟",
+      "options_en": [
+        "Equipment function once a week",
+        "Readiness, expiry dates and equipment function",
+        "Readiness only after use",
+        "Expiry dates once a month"
+      ],
+      "options_ar": [
+        "عمل الأجهزة مرة في الأسبوع",
+        "الجاهزية وتواريخ الانتهاء وعمل الأجهزة",
+        "الجاهزية بعد الاستخدام فقط",
+        "تواريخ الانتهاء مرة في الشهر"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "How does an emergency trolley differ from routine drug storage?",
+      "ar": "كيف تختلف عربة الطوارئ عن تخزين الأدوية الروتيني؟",
+      "options_en": [
+        "Movable, for routine medication only",
+        "Fixed, for immediate resuscitation",
+        "Movable, for immediate resuscitation",
+        "Fixed, for long-term storage only"
+      ],
+      "options_ar": [
+        "متحركة، للأدوية الروتينية فقط",
+        "ثابتة، للإنعاش الفوري",
+        "متحركة، للإنعاش الفوري",
+        "ثابتة، للتخزين الطويل فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which is NOT safe practice with adult emergency drugs?",
+      "ar": "ما الذي ليس ممارسة آمنة مع أدوية الطوارئ للبالغين؟",
+      "options_en": [
+        "Use a teaching summary as the complete protocol",
+        "Follow local guidelines",
+        "Work under anesthesiologist supervision",
+        "Check strength; it varies by manufacturer"
+      ],
+      "options_ar": [
+        "استخدام ملخص تعليمي كبروتوكول كامل",
+        "اتباع الإرشادات المحلية",
+        "العمل تحت إشراف طبيب التخدير",
+        "فحص التركيز؛ فهو يختلف حسب الشركة المصنّعة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old woman in recovery after vecuronium has a TOF count of 2. Which reversal treatment is correct?",
+      "ar": "امرأة عمرها 45 سنة في الإفاقة بعد الفيكورونيوم (vecuronium)، وعدد TOF عندها 2. ما علاج معاكسة الإحصار الصحيح؟",
+      "options_en": [
+        "Calcium chloride 1 g IV",
+        "Sugammadex 4 mg/kg",
+        "Sugammadex 2 mg/kg",
+        "Magnesium sulfate 1–2 g IV"
+      ],
+      "options_ar": [
+        "كلوريد الكالسيوم 1 غرام وريدياً",
+        "سوغاماديكس 4 ملغ/كغ",
+        "سوغاماديكس (sugammadex) ‏2 ملغ/كغ",
+        "كبريتات المغنيسيوم 1–2 غرام وريدياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-kg man develops local anesthetic systemic toxicity (LAST) during surgery. Which lipid regimen is correct?",
+      "ar": "رجل وزنه 60 كغ حدثت عنده سمّية جهازية للمخدّر الموضعي (LAST) أثناء الجراحة. ما نظام المستحلب الدهني الصحيح؟",
+      "options_en": [
+        "Adrenaline with CPR",
+        "Naloxone with ventilatory support",
+        "Lipid emulsion 20%: 0.25 mL/kg bolus, then 1.5 mL/kg/min",
+        "Lipid emulsion 20%: 1.5 mL/kg bolus, then 0.25 mL/kg/min"
+      ],
+      "options_ar": [
+        "أدرينالين (adrenaline) مع الإنعاش القلبي الرئوي",
+        "نالوكسون (naloxone) مع دعم التهوية",
+        "مستحلب دهني 20%: جرعة أولى 0.25 مل/كغ، ثم 1.5 مل/كغ/دقيقة",
+        "مستحلب دهني 20%: جرعة أولى 1.5 مل/كغ، ثم 0.25 مل/كغ/دقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 70-year-old man has persistent vasodilatory shock. Noradrenaline 4 mg/4 mL is diluted to 50 mL. Which preparation is correct?",
+      "ar": "رجل عمره 70 سنة عنده صدمة مستمرة بسبب توسّع الأوعية (vasodilatory shock). خُفّف النورأدرينالين (noradrenaline) ‏4 mg/4 mL إلى 50 mL. ما التحضير الصحيح؟",
+      "options_en": [
+        "80 mcg/mL by infusion pump",
+        "500 mg/mL by infusion pump",
+        "5 mg/mL by infusion pump",
+        "100 mcg/mL by infusion pump"
+      ],
+      "options_ar": [
+        "‏80 mcg/mL بمضخة تسريب",
+        "‏500 mg/mL بمضخة تسريب",
+        "‏5 mg/mL بمضخة تسريب",
+        "‏100 mcg/mL بمضخة تسريب"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A susceptible patient in recovery receives flumazenil. Which plan is safest?",
+      "ar": "مريض معرّض للخطر في الإفاقة أخذ فلومازينيل (flumazenil). ما الخطة الأكثر أماناً؟",
+      "options_en": [
+        "Stop airway support; watch for torsades de pointes",
+        "Stop airway support; watch for seizures",
+        "Continue airway support; watch for bronchospasm",
+        "Continue airway support; watch for seizures"
+      ],
+      "options_ar": [
+        "إيقاف دعم المسلك الهوائي؛ ومراقبة torsades de pointes",
+        "إيقاف دعم المسلك الهوائي؛ ومراقبة النوبات التشنّجية",
+        "الاستمرار بدعم المسلك الهوائي؛ ومراقبة تشنّج القصبات",
+        "الاستمرار بدعم المسلك الهوائي؛ ومراقبة النوبات التشنّجية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 34-year-old woman develops perioperative anaphylaxis during induction, without cardiac arrest. What is the initial IV adrenaline dose?",
+      "ar": "امرأة عمرها 34 سنة أُصيبت بحساسية مفرطة (anaphylaxis) حول الجراحة أثناء بدء التخدير، دون توقّف القلب. ما الجرعة الأولى للأدرينالين (adrenaline) وريدياً؟",
+      "options_en": [
+        "50 mcg IV, titrated",
+        "100 mcg IV, titrated",
+        "5 mg IV",
+        "1 mg IV"
+      ],
+      "options_ar": [
+        "50 ميكروغرام وريدياً، مع المعايرة",
+        "100 ميكروغرام وريدياً، مع المعايرة",
+        "5 ملغ وريدياً",
+        "1 ملغ وريدياً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old man under anesthesia has vasodilatory hypotension with a heart rate of 112/min. Which drug and dose is most appropriate?",
+      "ar": "رجل عمره 58 سنة تحت التخدير لديه انخفاض ضغط الدم بسبب توسّع الأوعية، ونبض قلبه 112/دقيقة. ما الدواء والجرعة الأنسب؟",
+      "options_en": [
+        "Adenosine 6 mg rapid IV",
+        "Atropine 1 mg IV",
+        "Phenylephrine 50–100 mcg IV after dilution",
+        "Ephedrine 5–10 mg IV after dilution"
+      ],
+      "options_ar": [
+        "أدينوسين (adenosine) 6 ملغ وريدياً بسرعة",
+        "أتروبين (atropine) 1 ملغ وريدياً",
+        "فينيليفرين (phenylephrine) 50–100 ميكروغرام وريدياً بعد التخفيف",
+        "إفيدرين (ephedrine) 5–10 ملغ وريدياً بعد التخفيف"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 46-year-old man develops bronchospasm during anesthesia. Which salbutamol treatment is correct?",
+      "ar": "رجل عمره 46 سنة أُصيب بتشنّج القصبات (bronchospasm) أثناء التخدير. ما علاج السالبوتامول (salbutamol) الصحيح؟",
+      "options_en": [
+        "0.2 mg IV",
+        "6 mg rapid IV",
+        "40 mcg IV in increments",
+        "2.5–5 mg by nebulization"
+      ],
+      "options_ar": [
+        "0.2 ملغ وريدياً",
+        "6 ملغ وريدياً بسرعة",
+        "40 ميكروغرام وريدياً على دفعات",
+        "2.5–5 ملغ بالإرذاذ (nebulization)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "For symptomatic bradycardia, atropine 1 mg IV is repeated every 3–5 minutes up to what maximum dose?",
+      "ar": "في بطء القلب المصحوب بأعراض (symptomatic bradycardia)، يُعطى الأتروبين (atropine) 1 ملغ وريدياً ويُكرَّر كل 3–5 دقائق حتى أي جرعة قصوى؟",
+      "options_en": [
+        "6 mg",
+        "3 mg",
+        "2 mg",
+        "1 mg"
+      ],
+      "options_ar": [
+        "6 ملغ",
+        "3 ملغ",
+        "2 ملغ",
+        "1 ملغ"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 52-year-old woman in recovery suddenly needs immediate resuscitation with drugs and equipment at her bedside. What should be brought to her?",
+      "ar": "امرأة عمرها 52 سنة في الإفاقة تحتاج فجأة إلى إنعاش فوري بالأدوية والمعدات بجانب سريرها. ما الذي يجب إحضاره إليها؟",
+      "options_en": [
+        "Emergency trolley (crash cart)",
+        "IV cannulas and fluids only",
+        "Defibrillator only",
+        "Bag-valve mask only"
+      ],
+      "options_ar": [
+        "عربة الطوارئ (emergency trolley / crash cart)",
+        "كانيولات وريدية وسوائل فقط (IV cannulas and fluids)",
+        "جهاز إزالة الرجفان فقط (defibrillator)",
+        "قناع الكيس والصمام فقط (bag-valve mask)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 63-year-old man needs an emergency drug, but the available preparation has a different stock strength. What is safest before preparing it?",
+      "ar": "رجل عمره 63 سنة يحتاج دواء طوارئ، لكن المستحضر المتوفر له تركيز مخزون مختلف (stock strength). ما الأسلم قبل تحضيره؟",
+      "options_en": [
+        "Use the previous manufacturer's strength",
+        "Verify the actual strength of the preparation",
+        "Assume the usual stock strength",
+        "Ignore strength if the drug name matches"
+      ],
+      "options_ar": [
+        "استخدام تركيز الشركة المصنّعة السابقة",
+        "التأكد من التركيز الفعلي للمستحضر",
+        "افتراض تركيز المخزون المعتاد",
+        "تجاهل التركيز إذا تطابق اسم الدواء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 47-year-old woman receives an emergency drug during resuscitation and stabilizes. What must the team do about the drug given?",
+      "ar": "امرأة عمرها 47 سنة أخذت دواء طوارئ أثناء الإنعاش ثم استقرت حالتها. ماذا يجب على الفريق بخصوص الدواء المعطى؟",
+      "options_en": [
+        "Document its administration",
+        "Omit it because it was an emergency",
+        "Document it at the end of the week",
+        "Record it only if she deteriorates again"
+      ],
+      "options_ar": [
+        "توثيق إعطائه",
+        "عدم تسجيله لأنه أُعطي في حالة طارئة",
+        "توثيقه في نهاية الأسبوع",
+        "تسجيله فقط إذا ساءت حالتها مرة أخرى"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A team wants to rely only on adult emergency-drug teaching to stock and use a crash cart. What is the correct approach?",
+      "ar": "يريد فريق الاعتماد فقط على تعليم أدوية الطوارئ للبالغين لتجهيز عربة الطوارئ واستخدامها. ما التصرف الصحيح؟",
+      "options_en": [
+        "Treat it as a complete protocol and inventory",
+        "Use it unchanged for children and adults",
+        "Follow local guidelines under anesthesiologist supervision",
+        "Replace local guidelines with it"
+      ],
+      "options_ar": [
+        "اعتباره بروتوكولاً وقائمة تجهيز كاملة",
+        "استخدامه كما هو للأطفال والبالغين",
+        "اتباع الإرشادات المحلية تحت إشراف طبيب التخدير",
+        "الاستغناء به عن الإرشادات المحلية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 66-year-old man under anesthesia has severe hyperkalemia with ECG changes and appropriate IV access. Which treatment is correct?",
+      "ar": "رجل عمره 66 سنة تحت التخدير لديه فرط شديد في بوتاسيوم الدم (Hyperkalemia) مع تغيّرات في تخطيط القلب (ECG)، ولديه مدخل وريدي مناسب. ما العلاج الصحيح؟",
+      "options_en": [
+        "Magnesium sulfate 1–2 g IV",
+        "Calcium chloride 1 g IV",
+        "Sugammadex 2 mg/kg",
+        "Lipid emulsion 20%"
+      ],
+      "options_ar": [
+        "كبريتات المغنيسيوم (Magnesium sulfate) 1–2 غرام وريدياً",
+        "كلوريد الكالسيوم (Calcium chloride) 1 غرام وريدياً",
+        "سوغاماديكس (Sugammadex) 2 ملغ/كغ",
+        "مستحلب الدهون (Lipid emulsion) 20%"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 58-year-old woman in recovery develops torsades de pointes. Which treatment is correct?",
+      "ar": "امرأة عمرها 58 سنة في الإفاقة ظهر لديها تورساد دي بوانت (Torsades de pointes). ما العلاج الصحيح؟",
+      "options_en": [
+        "Sugammadex 4 mg/kg",
+        "Magnesium sulfate 1–2 g IV",
+        "Adrenaline 1 mg",
+        "Calcium chloride 1 g IV"
+      ],
+      "options_ar": [
+        "سوغاماديكس (Sugammadex) 4 ملغ/كغ",
+        "كبريتات المغنيسيوم (Magnesium sulfate) 1–2 غرام وريدياً",
+        "أدرينالين (Adrenaline) 1 ملغ",
+        "كلوريد الكالسيوم (Calcium chloride) 1 غرام وريدياً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Adrenaline 100 mcg/mL is needed from stock adrenaline 1 mg/1 mL. How should it be prepared?",
+      "ar": "يلزم أدرينالين (Adrenaline) بتركيز 100 ميكروغرام/مل من محلول أصلي 1 ملغ/1 مل. كيف يُحضَّر؟",
+      "options_en": [
+        "Add 99 mL diluent; total 100 mL",
+        "Dilute to 50 mL with diluent",
+        "Add 9 mL normal saline; total 10 mL",
+        "Use the stock undiluted"
+      ],
+      "options_ar": [
+        "إضافة 99 مل محلول تخفيف؛ المجموع 100 مل",
+        "التخفيف إلى 50 مل بمحلول التخفيف",
+        "إضافة 9 مل محلول ملحي طبيعي؛ المجموع 10 مل",
+        "استعمال المحلول الأصلي دون تخفيف"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why must every prepared syringe be labelled and the dose independently verified?",
+      "ar": "لماذا يجب وضع ملصق على كل محقنة مُحضَّرة والتحقق من الجرعة بشكل مستقل؟",
+      "options_en": [
+        "To replace checking expiry dates",
+        "To prevent confusing dose or concentration",
+        "To change the stock concentration",
+        "To avoid following the prescribed dilution"
+      ],
+      "options_ar": [
+        "لتعويض فحص تواريخ انتهاء الصلاحية",
+        "لمنع الخلط بين الجرعة أو التركيز",
+        "لتغيير تركيز المحلول الأصلي",
+        "لتجنّب اتباع التخفيف الموصوف"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old man has a cardiac arrest during surgery and CPR is ongoing. Which adrenaline regimen is correct?",
+      "ar": "رجل عمره 70 سنة توقّف قلبه أثناء الجراحة، والإنعاش القلبي الرئوي (CPR) مستمر. ما نظام إعطاء الأدرينالين (adrenaline) الصحيح؟",
+      "options_en": [
+        "50 mcg IV/IO every 3–5 minutes",
+        "1 mg IV/IO every 3–5 minutes",
+        "1 mg IV/IO every 10–15 minutes",
+        "5 mg IV/IO every 3–5 minutes"
+      ],
+      "options_ar": [
+        "50 ميكروغرام وريدياً/داخل العظم كل 3–5 دقائق",
+        "1 ملغ وريدياً/داخل العظم كل 3–5 دقائق",
+        "1 ملغ وريدياً/داخل العظم كل 10–15 دقيقة",
+        "5 ملغ وريدياً/داخل العظم كل 3–5 دقائق"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 59-year-old woman has shock-refractory ventricular fibrillation and amiodarone is unavailable. Which lidocaine sequence is correct?",
+      "ar": "امرأة عمرها 59 سنة لديها رجفان بطيني (ventricular fibrillation) مقاوم للصدمة، والأميودارون غير متوفر. ما تسلسل جرعات الليدوكايين (lidocaine) الصحيح؟",
+      "options_en": [
+        "1–1.5 mg/kg IV/IO, then 3 mg/kg if needed",
+        "0.5–0.75 mg/kg IV/IO, then 1–1.5 mg/kg if needed",
+        "5–10 mg/kg IV/IO, then 1–1.5 mg/kg if needed",
+        "1–1.5 mg/kg IV/IO, then 0.5–0.75 mg/kg if needed"
+      ],
+      "options_ar": [
+        "1–1.5 ملغ/كغ وريدياً/داخل العظم، ثم 3 ملغ/كغ عند الحاجة",
+        "0.5–0.75 ملغ/كغ وريدياً/داخل العظم، ثم 1–1.5 ملغ/كغ عند الحاجة",
+        "5–10 ملغ/كغ وريدياً/داخل العظم، ثم 1–1.5 ملغ/كغ عند الحاجة",
+        "1–1.5 ملغ/كغ وريدياً/داخل العظم، ثم 0.5–0.75 ملغ/كغ عند الحاجة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Which description best defines emergency drugs in anesthesia?",
+      "ar": "أي وصف يعرّف أدوية الطوارئ في التخدير بشكل أفضل؟",
+      "options_en": [
+        "Drugs for routine maintenance of anesthesia",
+        "Drugs only for postoperative pain relief",
+        "Drugs for sudden, potentially life-threatening complications",
+        "Drugs only for preoperative sedation"
+      ],
+      "options_ar": [
+        "أدوية للمحافظة الروتينية على التخدير",
+        "أدوية لتسكين الألم بعد الجراحة فقط",
+        "أدوية للمضاعفات المفاجئة التي قد تهدّد الحياة",
+        "أدوية للتهدئة قبل الجراحة فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 48-year-old woman in recovery has excess benzodiazepine sedation and flumazenil is requested. Which stock concentration should you verify?",
+      "ar": "امرأة عمرها 48 سنة في الإفاقة لديها تهدئة زائدة بسبب البنزوديازيبين، وطُلب الفلومازينيل (flumazenil). ما تركيز العبوة الأصلي الذي يجب التحقق منه؟",
+      "options_en": [
+        "1 mg/mL",
+        "0.4 mg/mL",
+        "0.5 mg/5 mL",
+        "6 mg/2 mL"
+      ],
+      "options_ar": [
+        "1 ملغ/مل",
+        "0.4 ملغ/مل",
+        "0.5 ملغ/5 مل",
+        "6 ملغ/2 مل"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 72-year-old man in recovery needs immediate IV access, fluids, and airway support. Which emergency trolley items meet these needs?",
+      "ar": "رجل عمره 72 سنة في الإفاقة يحتاج فوراً إلى منفذ وريدي وسوائل ودعم للمسلك الهوائي. ما محتويات عربة الطوارئ (emergency trolley) التي تلبي هذه الاحتياجات؟",
+      "options_en": [
+        "IV cannulas and fluids, plus airway equipment",
+        "Syringes and needles, plus a defibrillator",
+        "Emergency drugs, plus a bag-valve mask",
+        "Airway equipment, plus a defibrillator"
+      ],
+      "options_ar": [
+        "قنيات وريدية (IV cannulas) وسوائل، مع معدات المسلك الهوائي",
+        "محاقن وإبر، مع جهاز إزالة الرجفان (defibrillator)",
+        "أدوية الطوارئ، مع قناع التهوية بالكيس والصمام (bag-valve mask)",
+        "معدات المسلك الهوائي، مع جهاز إزالة الرجفان"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All pairings are correct EXCEPT:",
+      "ar": "كل ما يلي صحيح ما عدا:",
+      "options_en": [
+        "ASRA — local anesthetic systemic toxicity checklist, 2020",
+        "Resuscitation Council UK — reversal agents and salbutamol prescribing information",
+        "DailyMed — ephedrine, phenylephrine and norepinephrine prescribing information",
+        "American Heart Association — adult advanced life support algorithms, 2025"
+      ],
+      "options_ar": [
+        "ASRA — قائمة التحقق من سمّية المخدّر الموضعي الجهازية (local anesthetic systemic toxicity)، 2020",
+        "Resuscitation Council UK — معلومات وصف أدوية معاكسة الإحصار و salbutamol",
+        "DailyMed — معلومات وصف ephedrine و phenylephrine و norepinephrine",
+        "American Heart Association — خوارزميات دعم الحياة المتقدم للبالغين، 2025"
+      ],
+      "answer": 1
+    }
+  ]
+}

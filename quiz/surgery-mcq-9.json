@@ -1,0 +1,430 @@
+{
+  "id": "surgery-mcq-9",
+  "questions": [
+    {
+      "en": "A 55-year-old woman attends breast screening. Mammography in women over 50 years reduces cause-specific mortality by up to what percentage?",
+      "ar": "امرأة عمرها 55 سنة تحضر فحص الثدي. تصوير الثدي الشعاعي (mammography) عند النساء فوق 50 سنة يقلل الوفيات الخاصة بالمرض حتى أي نسبة؟",
+      "options_en": [
+        "70 percent",
+        "30 percent",
+        "10 percent",
+        "50 percent"
+      ],
+      "options_ar": [
+        "70 بالمئة",
+        "30 بالمئة",
+        "10 بالمئة",
+        "50 بالمئة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 20-year-old woman with a fully developed breast has a lump thought to be a fibroadenoma. Between which ages do fibroadenomas usually arise?",
+      "ar": "امرأة عمرها 20 سنة وثديها مكتمل النمو عندها كتلة يُعتقد أنها ورم ليفي غدي (fibroadenoma). بين أي عمرين تظهر هذه الأورام عادة؟",
+      "options_en": [
+        "30 and 40 years",
+        "5 and 10 years",
+        "50 and 60 years",
+        "15 and 25 years"
+      ],
+      "options_ar": [
+        "بين 30 و40 سنة",
+        "بين 5 و10 سنوات",
+        "بين 50 و60 سنة",
+        "بين 15 و25 سنة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man is diagnosed with breast carcinoma. Male cases account for what proportion of all breast cancer cases?",
+      "ar": "رجل عمره 68 سنة شُخّص بسرطان الثدي. كم نسبة حالات الرجال من كل حالات سرطان الثدي؟",
+      "options_en": [
+        "About 25 percent",
+        "About 5 percent",
+        "Less than 0.5 percent",
+        "About 10 percent"
+      ],
+      "options_ar": [
+        "حوالي 25 بالمئة",
+        "حوالي 5 بالمئة",
+        "أقل من 0.5 بالمئة",
+        "حوالي 10 بالمئة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Imaging in a 30-year-old man shows a left ectopic kidney near the pelvic brim. Ectopic kidneys are found in how many people?",
+      "ar": "أظهر تصوير رجل عمره 30 سنة كلية منتبذة (ectopic kidney) يسارية قرب حافة الحوض. كم نسبة وجود الكلية المنتبذة بين الناس؟",
+      "options_en": [
+        "One in 10 people",
+        "One in 10000 people",
+        "One in 100 people",
+        "One in 1000 people"
+      ],
+      "options_ar": [
+        "واحد من كل 10 أشخاص",
+        "واحد من كل 10000 شخص",
+        "واحد من كل 100 شخص",
+        "واحد من كل 1000 شخص"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "The protuberant part of the breast generally overlies which ribs and extends to the anterior axillary line?",
+      "ar": "الجزء البارز من الثدي يقع عادة فوق أي أضلاع ويمتد إلى الخط الإبطي الأمامي (anterior axillary line)؟",
+      "options_en": [
+        "Third to eighth ribs",
+        "Second to sixth ribs",
+        "Fifth to tenth ribs",
+        "First to fourth ribs"
+      ],
+      "options_ar": [
+        "من الضلع الثالث إلى الثامن",
+        "من الضلع الثاني إلى السادس",
+        "من الضلع الخامس إلى العاشر",
+        "من الضلع الأول إلى الرابع"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Each kidney's parenchyma usually drains into seven calyces. How are these calyces distributed?",
+      "ar": "نسيج كل كلية (parenchyma) يصب عادة في سبعة كؤوس (calyces). كيف تتوزع هذه الكؤوس؟",
+      "options_en": [
+        "Three upper, two middle, two lower",
+        "Four upper, two middle, one lower",
+        "One upper, three middle, three lower",
+        "Two upper, three middle, two lower"
+      ],
+      "options_ar": [
+        "ثلاثة علوية، واثنتان وسطيتان، واثنتان سفليتان",
+        "أربعة علوية، واثنتان وسطيتان، وواحدة سفلية",
+        "واحدة علوية، وثلاث وسطية، وثلاث سفلية",
+        "اثنتان علويتان، وثلاث وسطية، واثنتان سفليتان"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 25-year-old woman has a horseshoe kidney fused at its lower poles. In front of which vertebra does it lie?",
+      "ar": "امرأة عمرها 25 سنة عندها كلية حدوة الحصان (horseshoe kidney) ملتحمة عند القطبين السفليين. أمام أي فقرة تقع؟",
+      "options_en": [
+        "Second sacral vertebra",
+        "Fourth lumbar vertebra",
+        "Fourth thoracic vertebra",
+        "Second lumbar vertebra"
+      ],
+      "options_ar": [
+        "الفقرة العجزية الثانية",
+        "الفقرة القطنية الرابعة",
+        "الفقرة الصدرية الرابعة",
+        "الفقرة القطنية الثانية"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 38-year-old woman has an irregular upper-quadrant mass, loin pain, haematuria and hypertension. Imaging shows huge cystic kidneys. What pathology is expected?",
+      "ar": "امرأة عمرها 38 سنة لديها كتلة غير منتظمة في أعلى البطن وألم خاصرة وبيلة دموية (haematuria) وارتفاع ضغط الدم. أظهر التصوير كليتين ضخمتين فيهما أكياس. ما النتيجة المرضية المتوقعة؟",
+      "options_en": [
+        "Kidneys are small without cysts",
+        "Ureters contain multiple large cysts",
+        "Cysts distort the renal capsule",
+        "Cysts shrink the renal capsule"
+      ],
+      "options_ar": [
+        "الكليتان صغيرتان دون أكياس",
+        "الحالبان فيهما أكياس كبيرة متعددة",
+        "الأكياس تشوّه محفظة الكلية",
+        "الأكياس تصغّر محفظة الكلية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old man with huge cystic kidneys develops kidney failure and uraemia. Which diet postpones renal replacement therapy?",
+      "ar": "رجل عمره 45 سنة لديه كليتان ضخمتان فيهما أكياس، وأصيب بفشل كلوي ويوريميا (uraemia). أي حمية تؤخّر العلاج التعويضي الكلوي؟",
+      "options_en": [
+        "No dietary restriction",
+        "Low-protein diet",
+        "High-protein diet",
+        "High-calcium diet"
+      ],
+      "options_ar": [
+        "دون أي تقييد غذائي",
+        "حمية قليلة البروتين",
+        "حمية عالية البروتين",
+        "حمية عالية الكالسيوم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old woman with huge cystic kidneys has infection, anaemia, hypertension and disturbed calcium metabolism. Who should treat these problems?",
+      "ar": "امرأة عمرها 40 سنة لديها كليتان ضخمتان فيهما أكياس، مع عدوى وفقر دم وارتفاع ضغط واضطراب استقلاب الكالسيوم. من يعالج هذه المشكلات؟",
+      "options_en": [
+        "Radiologist",
+        "General surgeon",
+        "Anaesthetist",
+        "Nephrologist"
+      ],
+      "options_ar": [
+        "طبيب الأشعة",
+        "جرّاح عام",
+        "طبيب التخدير",
+        "طبيب الكلى (nephrologist)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 28-year-old man with a duplicated ureter needs blood investigations. Which set is appropriate?",
+      "ar": "رجل عمره 28 سنة لديه حالب مزدوج ويحتاج فحوصات دم. أي مجموعة مناسبة؟",
+      "options_en": [
+        "Electrolytes, coagulation, thyroid hormones, cortisol",
+        "Full blood count, calcium, glucose, lipids",
+        "Full blood count, urea, creatinine, electrolytes",
+        "Urea, creatinine, liver enzymes, albumin"
+      ],
+      "options_ar": [
+        "شوارد وتخثّر وهرمونات درقية وكورتيزول",
+        "تعداد دم كامل وكالسيوم وغلوكوز ودهون",
+        "تعداد دم كامل ويوريا وكرياتينين وشوارد",
+        "يوريا وكرياتينين وإنزيمات كبد وألبومين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which statement about huge cystic kidney disease is correct?",
+      "ar": "أي عبارة عن مرض الكليتين الضخمتين ذواتي الأكياس صحيحة؟",
+      "options_en": [
+        "Slightly more common in women",
+        "Usually manifests before age 30",
+        "Usually manifests at birth",
+        "Slightly more common in men"
+      ],
+      "options_ar": [
+        "أكثر شيوعاً بقليل عند النساء",
+        "يظهر عادة قبل عمر 30",
+        "يظهر عادة عند الولادة",
+        "أكثر شيوعاً بقليل عند الرجال"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Cysts of various sizes in huge kidneys may contain which materials?",
+      "ar": "الأكياس مختلفة الأحجام في الكليتين الضخمتين قد تحتوي أي مواد؟",
+      "options_en": [
+        "Thick brown material, bile, pus",
+        "Coagulated blood, lymph, gastric fluid",
+        "Clear fluid, urine, coagulated blood",
+        "Clear fluid, brown material, coagulated blood"
+      ],
+      "options_ar": [
+        "مادة بنية سميكة وصفراء وقيح",
+        "دم متخثّر ولمف وسائل معدة",
+        "سائل صافٍ وبول ودم متخثّر",
+        "سائل صافٍ ومادة بنية ودم متخثّر"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 32-year-old woman has a duplicated ureter. Which urine investigations are appropriate?",
+      "ar": "امرأة عمرها 32 سنة لديها حالب مزدوج. أي فحوصات بول مناسبة؟",
+      "options_en": [
+        "Urine culture, urine pH, urine bilirubin",
+        "Urinalysis, urine cytology, urine culture",
+        "Urinalysis, urine glucose, urine ketones",
+        "Urine cytology, urine protein, urine sodium"
+      ],
+      "options_ar": [
+        "زرع بول وحموضة بول وبيليروبين بول",
+        "تحليل بول وخلايا بول وزرع بول",
+        "تحليل بول وغلوكوز بول وكيتونات بول",
+        "خلايا بول وبروتين بول وصوديوم بول"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 28-year-old lactating woman has acute inflammation of one breast segment with early generalised cellulitis. What is the best treatment at this stage?",
+      "ar": "امرأة عمرها 28 سنة تُرضع ولديها التهاب حاد في جزء من الثدي، مع التهاب نسيج خلوي منتشر مبكر (cellulitis). ما أفضل علاج في هذه المرحلة؟",
+      "options_en": [
+        "Chemotherapy",
+        "Surgery",
+        "Radiotherapy",
+        "Flucloxacillin (antibiotic)"
+      ],
+      "options_ar": [
+        "العلاج الكيميائي",
+        "الجراحة",
+        "العلاج الإشعاعي",
+        "فلوكلوكساسيلين (مضاد حيوي)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 60-year-old woman has a hard breast lump with nipple indrawing. In which quadrant is breast cancer most frequently found?",
+      "ar": "امرأة عمرها 60 سنة لديها كتلة صلبة في الثدي مع انجذاب الحلمة إلى الداخل. في أي ربع يوجد سرطان الثدي غالباً؟",
+      "options_en": [
+        "Lower inner quadrant",
+        "Upper inner quadrant",
+        "Upper outer quadrant",
+        "Lower outer quadrant"
+      ],
+      "options_ar": [
+        "الربع السفلي الداخلي",
+        "الربع العلوي الداخلي",
+        "الربع العلوي الخارجي",
+        "الربع السفلي الخارجي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 55-year-old woman is offered mammography screening for breast cancer. Up to what reduction in cause-specific mortality is expected?",
+      "ar": "امرأة عمرها 55 سنة يُعرض عليها تصوير الثدي الشعاعي (mammography) لفحص سرطان الثدي. ما أقصى انخفاض متوقع في الوفيات بسبب المرض؟",
+      "options_en": [
+        "Up to 50 percent",
+        "Up to 30 percent",
+        "Up to 0.5 percent",
+        "Up to 10 percent"
+      ],
+      "options_ar": [
+        "حتى 50 بالمئة",
+        "حتى 30 بالمئة",
+        "حتى 0.5 بالمئة",
+        "حتى 10 بالمئة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A man has a left kidney near the pelvic brim, while the other kidney is generally normal. What is this congenital abnormality called?",
+      "ar": "رجل لديه كلية يسرى قرب حافة الحوض، والكلية الأخرى طبيعية عموماً. ما اسم هذا العيب الخلقي؟",
+      "options_en": [
+        "Horseshoe kidney",
+        "Absence of one kidney",
+        "Polycystic kidney",
+        "Renal ectopia"
+      ],
+      "options_ar": [
+        "الكلية حدوة الحصان",
+        "غياب كلية واحدة",
+        "الكلية متعددة الكيسات",
+        "الكلية المنتبذة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Fibroadenoma usually arises in the fully developed breast at which age range?",
+      "ar": "يظهر الورم الليفي الغدي (fibroadenoma) عادةً في الثدي مكتمل النمو في أي عمر؟",
+      "options_en": [
+        "25 to 40 years",
+        "5 to 15 years",
+        "Over 50 years",
+        "15 to 25 years"
+      ],
+      "options_ar": [
+        "من 25 إلى 40 سنة",
+        "من 5 إلى 15 سنة",
+        "فوق 50 سنة",
+        "من 15 إلى 25 سنة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "From the lateral sternal border to the anterior axillary line, the breast overlies which ribs?",
+      "ar": "من الحافة الجانبية لعظم القص إلى الخط الإبطي الأمامي، فوق أي أضلاع يقع الثدي؟",
+      "options_en": [
+        "First to fourth ribs",
+        "Second to sixth ribs",
+        "Third to seventh ribs",
+        "Fourth to eighth ribs"
+      ],
+      "options_ar": [
+        "من الضلع الأول إلى الرابع",
+        "من الضلع الثاني إلى السادس",
+        "من الضلع الثالث إلى السابع",
+        "من الضلع الرابع إلى الثامن"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Each kidney parenchyma usually drains into seven calyces. How are these calyces distributed?",
+      "ar": "يصب نسيج كل كلية عادةً في سبع كؤوس (calyces). كيف تتوزع هذه الكؤوس؟",
+      "options_en": [
+        "4 upper, 2 middle, 1 lower",
+        "2 upper, 3 middle, 2 lower",
+        "3 upper, 2 middle, 2 lower",
+        "2 upper, 2 middle, 3 lower"
+      ],
+      "options_ar": [
+        "4 علوية، 2 وسطية، 1 سفلية",
+        "2 علوية، 3 وسطية، 2 سفلية",
+        "3 علوية، 2 وسطية، 2 سفلية",
+        "2 علوية، 2 وسطية، 3 سفلية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 38-year-old woman has an irregular upper-quadrant abdominal mass, loin pain, haematuria and hypertension. What renal finding is most likely?",
+      "ar": "امرأة عمرها 38 سنة لديها كتلة غير منتظمة في أعلى البطن وألم خاصرة وبيلة دموية وارتفاع ضغط الدم. ما الموجود الكلوي الأكثر احتمالاً؟",
+      "options_en": [
+        "Small kidneys without any cysts",
+        "Normal-sized kidneys with normal capsule",
+        "Huge cystic kidneys distorting capsule",
+        "Single cyst containing clear fluid only"
+      ],
+      "options_ar": [
+        "كليتان صغيرتان دون أي كيسات",
+        "كليتان طبيعيتا الحجم والمحفظة",
+        "كليتان ضخمتان بكيسات تشوّه المحفظة",
+        "كيسة واحدة بسائل صافٍ فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 52-year-old man with cystic kidneys develops kidney failure and uraemia. Which diet helps postpone renal replacement therapy?",
+      "ar": "رجل عمره 52 سنة لديه كليتان كيسيتان وتطوّر لديه فشل كلوي ويوريمية. أي حمية تساعد على تأجيل العلاج بالبدائل الكلوية؟",
+      "options_en": [
+        "High-protein diet",
+        "High-salt diet",
+        "Low-calcium diet",
+        "Low-protein diet"
+      ],
+      "options_ar": [
+        "حمية عالية البروتين",
+        "حمية عالية الملح",
+        "حمية قليلة الكالسيوم",
+        "حمية قليلة البروتين"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 29-year-old woman has a duplicated ureter and needs investigations. Which blood tests are included in her assessment?",
+      "ar": "امرأة عمرها 29 سنة لديها حالب مزدوج وتحتاج إلى الفحوصات. أي فحوصات دم تدخل في تقييمها؟",
+      "options_en": [
+        "Electrolytes, glucose, lipids, thyroid hormones",
+        "Full blood count, calcium, phosphate, glucose",
+        "Full blood count, urea, creatinine, electrolytes",
+        "Urea, creatinine, liver enzymes, albumin"
+      ],
+      "options_ar": [
+        "كهارل وغلوكوز ودهون وهرمونات درقية",
+        "تعداد دم كامل وكالسيوم وفوسفات وغلوكوز",
+        "تعداد دم كامل، يوريا، كرياتينين، كهارل المصل",
+        "يوريا وكرياتينين وإنزيمات كبد وألبومين"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Kidney cysts of various sizes are opened during assessment. Which contents may be found inside them?",
+      "ar": "فُتحت كيسات كلوية مختلفة الأحجام أثناء التقييم. ما المحتويات التي قد توجد داخلها؟",
+      "options_en": [
+        "Thick brown material only, never blood",
+        "Clear fluid, thick brown material, coagulated blood",
+        "Clear fluid only in every cyst",
+        "Coagulated blood only in every cyst"
+      ],
+      "options_ar": [
+        "مادة بنية سميكة فقط دون دم",
+        "سائل صافٍ ومادة بنية سميكة ودم متخثر",
+        "سائل صافٍ فقط في كل كيسة",
+        "دم متخثر فقط في كل كيسة"
+      ],
+      "answer": 1
+    }
+  ]
+}

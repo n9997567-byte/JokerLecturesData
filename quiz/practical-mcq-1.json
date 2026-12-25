@@ -1,0 +1,260 @@
+{
+  "id": "practical-mcq-1",
+  "questions": [
+    {
+      "en": "A 45-kg man needs manual ventilation during transport after resuscitation. What tidal volume does the adult manual resuscitator deliver?",
+      "ar": "رجل وزنه 45 كغ يحتاج إلى التهوية اليدوية أثناء النقل بعد الإنعاش. ما الحجم المدّي (tidal volume) الذي يوصله كيس البالغين؟",
+      "options_en": [
+        "1,600 mL",
+        "600 mL",
+        "500 mL",
+        "20–50 mL"
+      ],
+      "options_ar": [
+        "1,600 مل",
+        "600 مل",
+        "500 مل",
+        "20–50 مل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A woman is ventilated with a manual resuscitator after anesthesia machine failure, but higher FiO₂ is needed. What should be added, and up to what oxygen flow?",
+      "ar": "امرأة تُهوّى بجهاز إنعاش يدوي بعد تعطّل جهاز التخدير، لكنها تحتاج إلى FiO₂ أعلى. ما الذي يُضاف، وحتى أي تدفّق أوكسيجين؟",
+      "options_en": [
+        "Oxygen reservoir, up to 0.21 L/min",
+        "Bag refill valve, up to 15 L/min",
+        "Pressure-limiting device, up to 15 L/min",
+        "Oxygen reservoir, up to 15 L/min"
+      ],
+      "options_ar": [
+        "خزّان أوكسيجين، حتى 0.21 لتر/دقيقة",
+        "صمّام إعادة ملء الكيس، حتى 15 لتر/دقيقة",
+        "جهاز تحديد الضغط، حتى 15 لتر/دقيقة",
+        "خزّان أوكسيجين، حتى 15 لتر/دقيقة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 20-kg child is ventilated with a pediatric bag fitted with a pop-off valve. At what pressure does this valve open?",
+      "ar": "طفل وزنه 20 كغ يُهوّى بكيس أطفال فيه صمّام تنفيس الضغط (pop-off valve). عند أي ضغط يفتح هذا الصمّام؟",
+      "options_en": [
+        "45 cm water",
+        "20 cm water",
+        "15 cm water",
+        "50 cm water"
+      ],
+      "options_ar": [
+        "45 سم ماء",
+        "20 سم ماء",
+        "15 سم ماء",
+        "50 سم ماء"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which pairing correctly matches the child manual resuscitator with its capacity and patient weight range?",
+      "ar": "أي اقتران يطابق كيس إنعاش الأطفال مع سعته ونطاق وزن المريض؟",
+      "options_en": [
+        "500 mL capacity, 7–30 kg",
+        "500 mL capacity, up to 7 kg",
+        "1,600 mL capacity, 7–30 kg",
+        "500 mL capacity, over 30 kg"
+      ],
+      "options_ar": [
+        "سعة 500 مل، 7–30 كغ",
+        "سعة 500 مل، حتى 7 كغ",
+        "سعة 1,600 مل، 7–30 كغ",
+        "سعة 500 مل، أكثر من 30 كغ"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 20-kg child needs manual ventilation during transport. Which bag size and capacity are correct?",
+      "ar": "طفل وزنه 20 كغ يحتاج إلى تهوية يدوية أثناء النقل. ما حجم الكيس وسعته الصحيحان؟",
+      "options_en": [
+        "Adult bag, 1,600 mL capacity",
+        "Child bag, 500 mL capacity",
+        "Neonatal bag, 500 mL capacity",
+        "Child bag, 1,600 mL capacity"
+      ],
+      "options_ar": [
+        "كيس البالغين، سعة 1,600 مل",
+        "كيس الأطفال، سعة 500 مل",
+        "كيس حديثي الولادة، سعة 500 مل",
+        "كيس الأطفال، سعة 1,600 مل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 5-kg infant is ventilated with an infant manual resuscitator. At what pressure does its pop-off valve open?",
+      "ar": "رضيع وزنه 5 كغ يُهوّى بجهاز إنعاش يدوي للرضّع. عند أي ضغط يفتح صمام تخفيف الضغط (pop-off valve)؟",
+      "options_en": [
+        "15 cm water",
+        "45 cm water",
+        "50 cm water",
+        "30 cm water"
+      ],
+      "options_ar": [
+        "15 سم ماء",
+        "45 سم ماء",
+        "50 سم ماء",
+        "30 سم ماء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During resuscitation, an adult receives FiO₂ 0.21 from a manual resuscitator. Adding an oxygen reservoir, up to 15 L/min, does what?",
+      "ar": "أثناء الإنعاش، يتلقى بالغ FiO₂ قدره 0.21 من جهاز إنعاش يدوي. ماذا تفعل إضافة خزّان أوكسيجين حتى 15 لتر/دقيقة؟",
+      "options_en": [
+        "Decreases FiO₂ below 0.21",
+        "Increases FiO₂ above 0.21",
+        "Prevents bag refill during ventilation",
+        "Limits pressure to 45 cm water"
+      ],
+      "options_ar": [
+        "يخفض FiO₂ تحت 0.21",
+        "يرفع FiO₂ فوق 0.21",
+        "يمنع إعادة ملء الكيس أثناء التهوية",
+        "يحدّد الضغط عند 45 سم ماء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which expansion of AMBU is correct?",
+      "ar": "ماذا يعني اختصار AMBU؟",
+      "options_en": [
+        "Artificial mask bag unit",
+        "Airway manual bag unit",
+        "Artificial mandatory breathing unit",
+        "Automatic manual breathing unit"
+      ],
+      "options_ar": [
+        "وحدة كيس القناع الاصطناعي",
+        "وحدة كيس المسلك الهوائي اليدوي",
+        "وحدة التنفس الإلزامي الاصطناعي",
+        "وحدة التنفس اليدوي التلقائي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 2-year-old child is ventilated with a paediatric manual resuscitator, and airway pressure reaches 45 cmH₂O. Why does the pop-off valve open now?",
+      "ar": "يُهوّى طفل عمره سنتان بجهاز إنعاش يدوي للأطفال، ويصل ضغط المسلك الهوائي إلى 45 سم ماء. لماذا ينفتح صمّام التنفيس (pop-off valve) الآن؟",
+      "options_en": [
+        "Limits pressure, preventing barotrauma and gastric inflation",
+        "Lowers resistance to gas flow",
+        "Reduces dead space during expiration",
+        "Increases bag volume for ventilation"
+      ],
+      "options_ar": [
+        "يحدّ الضغط ويمنع الرضح الضغطي وانتفاخ المعدة",
+        "يخفّض مقاومة تدفّق الغاز",
+        "يقلّل الحيّز الميّت أثناء الزفير",
+        "يزيد حجم الكيس للتهوية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man is ventilated with an adult manual resuscitator during resuscitation. At what opening pressure should its pressure-relief valve operate?",
+      "ar": "يُهوّى رجل عمره 60 سنة بجهاز إنعاش يدوي للبالغين أثناء الإنعاش. عند أي ضغط فتح يجب أن يعمل صمّام تحرير الضغط؟",
+      "options_en": [
+        "0.6 cmH₂O",
+        "60 cmH₂O",
+        "45 cmH₂O",
+        "0.4 cmH₂O"
+      ],
+      "options_ar": [
+        "0.6 سم ماء",
+        "60 سم ماء",
+        "45 سم ماء",
+        "0.4 سم ماء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Gas flows through an AMBU at 25 L/min with little difficulty. Which resistance values explain this easy flow?",
+      "ar": "يتدفّق الغاز عبر جهاز (AMBU) عند 25 لتراً في الدقيقة بسهولة. أي قيم مقاومة تفسّر سهولة التدفّق هذه؟",
+      "options_en": [
+        "Both resistances 0.4 cmH₂O",
+        "Inspiratory 0.4, expiratory 0.6 cmH₂O",
+        "Inspiratory 0.6, expiratory 0.4 cmH₂O",
+        "Both resistances 0.6 cmH₂O"
+      ],
+      "options_ar": [
+        "المقاومتان كلتاهما 0.4 سم ماء",
+        "الشهيق 0.4 والزفير 0.6 سم ماء",
+        "الشهيق 0.6 والزفير 0.4 سم ماء",
+        "المقاومتان كلتاهما 0.6 سم ماء"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A newborn baby needs manual ventilation in the delivery room. Which resuscitator bag size should be selected for this baby?",
+      "ar": "يحتاج طفل حديث الولادة إلى التهوية اليدوية في غرفة الولادة. أي حجم لكيس جهاز الإنعاش يجب اختياره لهذا الطفل؟",
+      "options_en": [
+        "Neonatal bag, 500–600 mL",
+        "Paediatric bag, 500–600 mL",
+        "Adult bag, 1,500–1,600 mL",
+        "Neonatal bag, about 240 mL"
+      ],
+      "options_ar": [
+        "كيس حديثي الولادة، 500–600 مل",
+        "كيس الأطفال، 500–600 مل",
+        "كيس البالغين، 1,500–1,600 مل",
+        "كيس حديثي الولادة، نحو 240 مل"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 6-month-old infant is ventilated with a manual resuscitator and airway pressure rises. At what pressure should the pop-off valve open to prevent barotrauma and gastric inflation?",
+      "ar": "يتلقى رضيع عمره 6 أشهر التهوية بجهاز إنعاش يدوي ويرتفع ضغط المسلك الهوائي. عند أي ضغط ينفتح صمّام التنفيس (pop-off valve) لمنع الرضح الضغطي وانتفاخ المعدة؟",
+      "options_en": [
+        "75 cm water",
+        "35 cm water",
+        "45 cm water",
+        "60 cm water"
+      ],
+      "options_ar": [
+        "75 سم ماء",
+        "35 سم ماء",
+        "45 سم ماء",
+        "60 سم ماء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man in recovery needs ventilation with an adult manual resuscitator. Which approximate bag volume should be selected?",
+      "ar": "يحتاج رجل عمره 70 سنة في الإفاقة إلى التهوية بجهاز إنعاش يدوي للبالغين. ما حجم الكيس التقريبي الذي يجب اختياره؟",
+      "options_en": [
+        "≈240 mL",
+        "≈500–600 mL",
+        "≈1,500–1,600 mL",
+        "≈2,500 mL"
+      ],
+      "options_ar": [
+        "نحو 240 مل",
+        "نحو 500–600 مل",
+        "نحو 1,500–1,600 مل",
+        "نحو 2,500 مل"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "At 25 L/min flow through an AMBU bag with a small dead space, which inspiratory and expiratory resistances are expected, respectively?",
+      "ar": "عند تدفّق 25 لتر/دقيقة عبر كيس AMBU ذي الحيّز الميّت الصغير، ما مقاومتا الشهيق والزفير المتوقعتان على الترتيب؟",
+      "options_en": [
+        "0.4 and 0.6 cm H₂O",
+        "0.6 and 0.4 cm H₂O",
+        "0.6 and 0.6 cm H₂O",
+        "0.4 and 0.4 cm H₂O"
+      ],
+      "options_ar": [
+        "0.4 و0.6 سم ماء",
+        "0.6 و0.4 سم ماء",
+        "0.6 و0.6 سم ماء",
+        "0.4 و0.4 سم ماء"
+      ],
+      "answer": 0
+    }
+  ]
+}

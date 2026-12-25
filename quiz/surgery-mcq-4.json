@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-4",
+  "questions": [
+    {
+      "en": "The vermiform appendix is a blind muscular tube composed of which layers?",
+      "ar": "الزائدة الدودية (vermiform appendix) هي أنبوب عضلي أعمى يتكوّن من أيّ الطبقات التالية؟",
+      "options_en": [
+        "Mucosal, submucosal, muscular and serosal",
+        "Mucosal, muscular, serosal and adventitial",
+        "Mucosal, submucosal and muscular only",
+        "Submucosal, muscular, serosal and fibrous"
+      ],
+      "options_ar": [
+        "مخاطية، وتحت مخاطية، وعضلية، ومصلية",
+        "مخاطية، وعضلية، ومصلية، وبرّانية",
+        "مخاطية، وتحت مخاطية، وعضلية فقط",
+        "تحت مخاطية، وعضلية، ومصلية، وليفية"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "The base of the appendix is constantly found at the confluence of the three taeniae coli of the ______.",
+      "ar": "تقع قاعدة الزائدة الدودية (appendix) بثبات عند ملتقى الأشرطة القولونية الثلاثة (taeniae coli) في ______.",
+      "options_en": [
+        "Transverse colon",
+        "Sigmoid colon",
+        "Caecum",
+        "Ileum"
+      ],
+      "options_ar": [
+        "القولون المستعرض (transverse colon)",
+        "القولون السيني (sigmoid colon)",
+        "الأعور (caecum)",
+        "اللفائفي (ileum)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has poorly localised colicky pain around the umbilicus, with anorexia and nausea. Later, the pain becomes well localised. Where does it localise in the classical course?",
+      "ar": "مريض لديه ألم بطني مغصي ضعيف التحديد حول السرّة، مع فقدان الشهية والغثيان. ثم أصبح الألم موضّعاً بوضوح لاحقاً. أين يتموضع الألم في المسار النموذجي؟",
+      "options_en": [
+        "Left iliac fossa",
+        "Epigastric region",
+        "Suprapubic region",
+        "Right iliac fossa"
+      ],
+      "options_ar": [
+        "الحفرة الحرقفية اليسرى (left iliac fossa)",
+        "المنطقة الشرسوفية (epigastric region)",
+        "المنطقة فوق العانة (suprapubic region)",
+        "الحفرة الحرقفية اليمنى (right iliac fossa)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "All of the following describe the classical history of acute appendicitis EXCEPT:",
+      "ar": "كل ما يلي يصف القصة المرضية النموذجية لالتهاب الزائدة الدودية الحاد ما عدا:",
+      "options_en": [
+        "Pain is less intense than small-bowel obstruction colic",
+        "Pain is first noticed in the periumbilical region",
+        "Vomiting precedes the onset of pain",
+        "Anorexia is constant, particularly in children"
+      ],
+      "options_ar": [
+        "الألم أقل شدة من مغص انسداد الأمعاء الدقيقة (small bowel obstruction)",
+        "يُلاحَظ الألم أولاً في المنطقة حول السرّة (periumbilical region)",
+        "القيء يسبق بدء الألم",
+        "فقدان الشهية ثابت، ولا سيّما عند الأطفال"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with acute appendicitis vomits after the onset of central abdominal pain. During induction of anesthesia, the main safety risk is:",
+      "ar": "مريض مصاب بالتهاب الزائدة الدودية الحاد (Acute appendicitis) يتقيّأ بعد بدء الألم البطني المركزي. أثناء بدء التخدير (Induction of anesthesia)، الخطر الرئيس على السلامة هو:",
+      "options_en": [
+        "Aspiration",
+        "Atelectasis",
+        "Bronchospasm",
+        "Laryngospasm"
+      ],
+      "options_ar": [
+        "الاستنشاق الرئوي (Aspiration)",
+        "الانخماص الرئوي (Atelectasis)",
+        "تشنّج القصبات (Bronchospasm)",
+        "تشنّج الحنجرة (Laryngospasm)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "All of the following are clinical signs in acute appendicitis requiring close monitoring EXCEPT:",
+      "ar": "كل ما يلي من العلامات السريرية في التهاب الزائدة الدودية الحاد (Acute appendicitis) التي تتطلّب مراقبة دقيقة، ما عدا:",
+      "options_en": [
+        "Fever",
+        "Muscle guarding",
+        "Rebound tenderness",
+        "Anorexia"
+      ],
+      "options_ar": [
+        "الحمّى (Fever)",
+        "تشنّج عضلي (Muscle guarding)",
+        "إيالم ارتدادي (Rebound tenderness)",
+        "فقدان الشهية (Anorexia)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "To monitor for deterioration, vomiting in acute appendicitis usually follows pain onset and is limited to:",
+      "ar": "لمراقبة التدهور، يكون القيء في التهاب الزائدة الدودية الحاد (Acute appendicitis) عادةً بعد بدء الألم، ويقتصر القيء على:",
+      "options_en": [
+        "Continuous vomiting",
+        "Five or six episodes",
+        "One or two episodes",
+        "Three or four episodes"
+      ],
+      "options_ar": [
+        "قيء مستمر (Continuous vomiting)",
+        "خمس أو ست نوبات (Five or six episodes)",
+        "نوبة أو نوبتين (One or two episodes)",
+        "ثلاث أو أربع نوبات (Three or four episodes)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A child with central abdominal pain, nausea, and anorexia has no localised tenderness in the right iliac fossa yet. The safest clinical decision is:",
+      "ar": "طفل لديه ألم بطني مركزي وغثيان وفقدان الشهية (Anorexia)، ولا يوجد لديه إيالم موضّع في الحفرة الحرقفية اليمنى (Right iliac fossa) بعد. القرار السريري الأسلم هو:",
+      "options_en": [
+        "Attribute anorexia to nausea only",
+        "Continue close monitoring for appendicitis",
+        "Discharge without follow-up",
+        "Exclude appendicitis"
+      ],
+      "options_ar": [
+        "إرجاع فقدان الشهية (Anorexia) إلى الغثيان فقط",
+        "الاستمرار في المراقبة الدقيقة لالتهاب الزائدة الدودية (Appendicitis)",
+        "الخروج دون متابعة",
+        "استبعاد التهاب الزائدة الدودية (Appendicitis)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient with acute appendicitis has poorly localised periumbilical colicky pain. Compared with the colic of small bowel obstruction, this pain is:",
+      "ar": "مريض مصاب بالتهاب الزائدة الدودية الحاد (acute appendicitis) لديه ألم مغصي ضعيف التحديد حول السرّة. مقارنةً بمغص انسداد الأمعاء الدقيقة (small bowel obstruction)، يكون هذا الألم:",
+      "options_en": [
+        "Absent",
+        "Equal in intensity",
+        "Less intense",
+        "More intense"
+      ],
+      "options_ar": [
+        "غائب",
+        "مساوٍ في الشدة",
+        "أقل شدةً",
+        "أكثر شدةً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "The usual number of vomiting episodes in acute appendicitis is:",
+      "ar": "العدد المعتاد لنوبات القيء في التهاب الزائدة الدودية الحاد (acute appendicitis) هو:",
+      "options_en": [
+        "Seven or eight",
+        "Three or four",
+        "One or two",
+        "Five or six"
+      ],
+      "options_ar": [
+        "سبع أو ثماني نوبات",
+        "ثلاث أو أربع نوبات",
+        "نوبة أو نوبتان",
+        "خمس أو ست نوبات"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "The base of the appendix is at the confluence of ___ taeniae coli of the caecum.",
+      "ar": "تقع قاعدة الزائدة الدودية عند ملتقى ___ من الأشرطة القولونية (taeniae coli) للأعور (caecum).",
+      "options_en": [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+      ],
+      "options_ar": [
+        "ثلاثة",
+        "اثنان",
+        "واحد",
+        "أربعة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A section of the appendix shows mucosal, submucosal and muscular layers. The total number of layers in the appendix wall is:",
+      "ar": "يُظهر مقطع من الزائدة الدودية طبقات مخاطية وتحت مخاطية وعضلية. العدد الكلي لطبقات جدار الزائدة الدودية هو:",
+      "options_en": [
+        "Five layers",
+        "Three layers",
+        "Four layers",
+        "Two layers"
+      ],
+      "options_ar": [
+        "خمس طبقات",
+        "ثلاث طبقات",
+        "أربع طبقات",
+        "طبقتان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which description defines the vermiform appendix?",
+      "ar": "أيُّ وصفٍ يُعرِّف الزائدة الدودية (vermiform appendix)؟",
+      "options_en": [
+        "Blind muscular tube",
+        "Open muscular tube",
+        "Blind glandular tube",
+        "Blind fibrous tube"
+      ],
+      "options_ar": [
+        "أنبوب عضلي أعمى (blind muscular tube)",
+        "أنبوب عضلي مفتوح (open muscular tube)",
+        "أنبوب غدّي أعمى (blind glandular tube)",
+        "أنبوب ليفي أعمى (blind fibrous tube)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "What causes the initial colicky pain in acute appendicitis?",
+      "ar": "ما الذي يسبِّب الألم المغصي في بداية التهاب الزائدة الدودية الحاد (acute appendicitis)؟",
+      "options_en": [
+        "Appendiceal inflammation and obstruction",
+        "Nausea and vomiting",
+        "Fever and muscle guarding",
+        "Anorexia and fever"
+      ],
+      "options_ar": [
+        "التهاب الزائدة وانسدادها (appendiceal inflammation and obstruction)",
+        "الغثيان والقيء (nausea and vomiting)",
+        "الحمّى والتشنّج العضلي (fever and muscle guarding)",
+        "فقدان الشهية والحمّى (anorexia and fever)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "The early periumbilical colic of acute appendicitis is similar to, but less intense than, the colic of:",
+      "ar": "المغص حول السرّة في بداية التهاب الزائدة الدودية الحاد (acute appendicitis) شبيهٌ بمغص ______، لكنه أقلُّ شدةً منه:",
+      "options_en": [
+        "Renal colic",
+        "Large bowel obstruction",
+        "Biliary colic",
+        "Small bowel obstruction"
+      ],
+      "options_ar": [
+        "المغص الكلوي (renal colic)",
+        "انسداد الأمعاء الغليظة (large bowel obstruction)",
+        "المغص الصفراوي (biliary colic)",
+        "انسداد الأمعاء الدقيقة (small bowel obstruction)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In acute appendicitis, the pain migrates from around the umbilicus to the:",
+      "ar": "في التهاب الزائدة الدودية الحاد (acute appendicitis)، ينتقل الألم من حول السرّة إلى:",
+      "options_en": [
+        "Right iliac fossa",
+        "Left iliac fossa",
+        "Suprapubic region",
+        "Epigastric region"
+      ],
+      "options_ar": [
+        "الحفرة الحرقفية اليمنى (right iliac fossa)",
+        "الحفرة الحرقفية اليسرى (left iliac fossa)",
+        "المنطقة فوق العانة (suprapubic region)",
+        "المنطقة الشرسوفية (epigastric region)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient first has poorly localised periumbilical colic, then develops fever, localised tenderness in the right iliac fossa, muscle guarding, and rebound tenderness. What does this change indicate?",
+      "ar": "مريض لديه أولاً مغص ضعيف التحديد حول السرّة (periumbilical)، ثم ظهرت لديه الحمّى وإيالم موضّع في الحفرة الحرقفية اليمنى (right iliac fossa) وتشنّج عضلي (Muscle guarding) وإيالم ارتدادي (rebound tenderness). ماذا يدلّ هذا التغيّر؟",
+      "options_en": [
+        "Appendiceal inflammation resolving",
+        "Pain returning to the periumbilical region",
+        "Colic of small bowel obstruction developing",
+        "Inflammation becoming localised to the right iliac fossa"
+      ],
+      "options_ar": [
+        "زوال التهاب الزائدة الدودية",
+        "عودة الألم إلى المنطقة حول السرّة (periumbilical)",
+        "تطوّر مغص انسداد الأمعاء الدقيقة (small bowel obstruction)",
+        "التهاب أصبح موضّعاً في الحفرة الحرقفية اليمنى (right iliac fossa)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "All of the following are clinical signs in acute appendicitis EXCEPT:",
+      "ar": "كل ما يأتي من العلامات السريرية في التهاب الزائدة الدودية الحاد ما عدا:",
+      "options_en": [
+        "Localised tenderness in the right iliac fossa",
+        "Fever",
+        "Muscle guarding",
+        "Anorexia"
+      ],
+      "options_ar": [
+        "إيالم موضّع في الحفرة الحرقفية اليمنى (right iliac fossa)",
+        "الحمّى",
+        "تشنّج عضلي (Muscle guarding)",
+        "فقدان الشهية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "In acute appendicitis, vomiting usually ______ the onset of central abdominal pain.",
+      "ar": "في التهاب الزائدة الدودية الحاد، يأتي القيء عادةً ______ بدء الألم البطني المركزي.",
+      "options_en": [
+        "replaces",
+        "follows",
+        "precedes",
+        "prevents"
+      ],
+      "options_ar": [
+        "يحلّ محلّ",
+        "يلي",
+        "يسبق",
+        "يمنع"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Colicky pain in acute appendicitis is similar to the colic of small bowel obstruction, but how does it differ?",
+      "ar": "الألم المغصي في التهاب الزائدة الدودية الحاد مشابه لمغص انسداد الأمعاء الدقيقة (small bowel obstruction)، لكن كيف يختلف عنه؟",
+      "options_en": [
+        "Better localised at first",
+        "Less intense",
+        "First felt in the right iliac fossa",
+        "More intense"
+      ],
+      "options_ar": [
+        "محدّد الموضع أكثر في البداية",
+        "أقل شدة",
+        "يُشعَر به أولاً في الحفرة الحرقفية اليمنى (right iliac fossa)",
+        "أكثر شدة"
+      ],
+      "answer": 1
+    }
+  ]
+}

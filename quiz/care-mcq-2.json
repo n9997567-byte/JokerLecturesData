@@ -1,0 +1,430 @@
+{
+  "id": "care-mcq-2",
+  "questions": [
+    {
+      "en": "A 60-year-old man receiving opioids hypoventilates in recovery. His pH is 7.28 and PaCO₂ is 58 mmHg. What is the diagnosis?",
+      "ar": "رجل عمره 60 سنة يتلقى مواد أفيونية ويعاني نقص التهوية في الإفاقة. الأس الهيدروجيني 7.28 و PaCO₂ هو 58 ملم زئبق. ما التشخيص؟",
+      "options_en": [
+        "Respiratory alkalosis",
+        "Metabolic acidosis",
+        "Metabolic alkalosis",
+        "Respiratory acidosis"
+      ],
+      "options_ar": [
+        "القلاء التنفسي",
+        "الحماض الاستقلابي",
+        "القلاء الاستقلابي",
+        "الحماض التنفسي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A woman with ARDS receives intentionally insufficient mechanical ventilation, allowing PaCO₂ to rise. What is this strategy called?",
+      "ar": "امرأة مصابة بمتلازمة الضائقة التنفسية الحادة (ARDS) تتلقى تهوية ميكانيكية غير كافية عمداً، فيرتفع PaCO₂. ماذا تسمى هذه الطريقة؟",
+      "options_en": [
+        "Permissive hypercapnia",
+        "Respiratory alkalosis",
+        "Malignant hyperthermia",
+        "Exogenous CO₂ intake"
+      ],
+      "options_ar": [
+        "فرط ثاني أكسيد الكربون المسموح به",
+        "القلاء التنفسي",
+        "فرط الحرارة الخبيث",
+        "دخول ثاني أكسيد الكربون الخارجي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "During laparoscopic surgery with CO₂ insufflation, a man's PaCO₂ rises and pH falls below 7.35. What mechanism is responsible?",
+      "ar": "أثناء جراحة تنظيرية مع نفخ ثاني أكسيد الكربون، يرتفع PaCO₂ لدى رجل وينخفض الأس الهيدروجيني عن 7.35. ما الآلية المسؤولة؟",
+      "options_en": [
+        "Nerve or muscle disorder",
+        "Increased CO₂ production",
+        "Exogenous CO₂ intake",
+        "Respiratory centre depression"
+      ],
+      "options_ar": [
+        "اضطراب الأعصاب أو العضلات",
+        "زيادة إنتاج ثاني أكسيد الكربون",
+        "دخول ثاني أكسيد الكربون الخارجي",
+        "تثبيط المركز التنفسي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient develops malignant hyperthermia during anesthesia, and PaCO₂ rises sharply. What mechanism drives this rise?",
+      "ar": "يصاب مريض بفرط الحرارة الخبيث أثناء التخدير، ويرتفع PaCO₂ بشدة. ما الآلية التي تسبب هذا الارتفاع؟",
+      "options_en": [
+        "Obesity hypoventilation syndrome",
+        "Asthma airway disease",
+        "Increased CO₂ production",
+        "Rebreathing exhaled gases"
+      ],
+      "options_ar": [
+        "متلازمة نقص التهوية والسمنة",
+        "مرض الربو في المجاري الهوائية",
+        "زيادة إنتاج ثاني أكسيد الكربون",
+        "إعادة تنفس الغازات المزفورة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "By which two features are acid–base disturbances traditionally classified?",
+      "ar": "بأي صفتين تُصنَّف اضطرابات الحمض والقاعدة تقليدياً؟",
+      "options_en": [
+        "Fixed acid concentration only",
+        "Volatile acid concentration only",
+        "Ventilation rate and tidal volume",
+        "pH change; respiratory or metabolic origin"
+      ],
+      "options_ar": [
+        "تركيز الحمض الثابت فقط",
+        "تركيز الحمض الطيّار فقط",
+        "معدل التهوية والحجم المدّي",
+        "تغيّر الأس الهيدروجيني والمنشأ التنفسي أو الاستقلابي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "How does CO₂ differ from lactic acid in acid–base classification?",
+      "ar": "كيف يختلف ثاني أكسيد الكربون عن حمض اللاكتيك في تصنيف الحمض والقاعدة؟",
+      "options_en": [
+        "It cannot escape the system",
+        "It is a non-volatile acid",
+        "It can escape as gas",
+        "It is a fixed acid"
+      ],
+      "options_ar": [
+        "لا يمكنه مغادرة الجسم",
+        "هو حمض غير طيّار",
+        "يمكنه الخروج على هيئة غاز",
+        "هو حمض ثابت"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A woman with myasthenia gravis (MG) hypoventilates, with pH 7.30 and PaCO₂ 52 mmHg. Which cause category explains this?",
+      "ar": "امرأة مصابة بالوهن العضلي الوبيل (MG) تعاني نقص التهوية، والأس الهيدروجيني 7.30 و PaCO₂ هو 52 ملم زئبق. ما فئة السبب؟",
+      "options_en": [
+        "Nerve or muscle disorder",
+        "Airway disease",
+        "Respiratory centre depression",
+        "Exogenous CO₂ intake"
+      ],
+      "options_ar": [
+        "اضطراب الأعصاب أو العضلات",
+        "مرض المجاري الهوائية",
+        "تثبيط المركز التنفسي",
+        "دخول ثاني أكسيد الكربون الخارجي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 68-year-old man with COPD has had respiratory acidosis for several days; plasma HCO₃⁻ is 30 mmol/L. Why is bicarbonate raised?",
+      "ar": "رجل عمره 68 سنة مصاب بالداء الرئوي الانسدادي المزمن (COPD)، ولديه حماض تنفسي منذ أيام، والبيكربونات 30 مليمول/لتر. لماذا ارتفعت البيكربونات؟",
+      "options_en": [
+        "Stomach lost endogenous acid",
+        "Kidneys increased bicarbonate reabsorption",
+        "Alveolar ventilation increased rapidly",
+        "Kidneys increased bicarbonate excretion"
+      ],
+      "options_ar": [
+        "فقدت المعدة حمضاً داخلياً",
+        "زادت الكليتان إعادة امتصاص البيكربونات",
+        "زادت التهوية السنخية بسرعة",
+        "زادت الكليتان طرح البيكربونات"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 45-year-old woman has metabolic acidosis: HCO₃⁻ 18 mmol/L, pH 7.28. She breathes rapidly and PaCO₂ falls. What mechanism explains this?",
+      "ar": "امرأة عمرها 45 سنة لديها حماض استقلابي: البيكربونات 18 مليمول/لتر والأس الهيدروجيني 7.28. تتنفس بسرعة وينخفض PaCO₂. ما الآلية؟",
+      "options_en": [
+        "Decreased bicarbonate reabsorption lowers PaCO₂",
+        "Increased alveolar ventilation lowers PaCO₂",
+        "Increased bicarbonate reabsorption lowers PaCO₂",
+        "Decreased alveolar ventilation lowers PaCO₂"
+      ],
+      "options_ar": [
+        "يخفض نقص إعادة امتصاص البيكربونات PaCO₂",
+        "تخفض زيادة التهوية السنخية PaCO₂",
+        "تخفض زيادة إعادة امتصاص البيكربونات PaCO₂",
+        "يخفض نقص التهوية السنخية PaCO₂"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 24-year-old woman after salicylate overdose hyperventilates; PaCO₂ is 30 mmHg and pH 7.52. How did this respiratory alkalosis develop?",
+      "ar": "امرأة عمرها 24 سنة لديها فرط تهوية بعد جرعة زائدة من الساليسيلات؛ PaCO₂ يساوي 30 ملم زئبق والأس الهيدروجيني 7.52. كيف حدث القلاء التنفسي؟",
+      "options_en": [
+        "Central stimulation increased alveolar ventilation",
+        "Kidneys increased bicarbonate reabsorption",
+        "Excessive mechanical ventilation increased ventilation",
+        "Peripheral chemoreceptors stimulated respiratory centre"
+      ],
+      "options_ar": [
+        "زاد التحفيز المركزي التهوية السنخية",
+        "زادت الكليتان إعادة امتصاص البيكربونات",
+        "زادت التهوية الميكانيكية المفرطة التهوية",
+        "حفزت المستقبلات الكيميائية الطرفية المركز التنفسي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 35-year-old man at high altitude develops hypoxaemia and hyperventilates. Why does his alveolar ventilation increase?",
+      "ar": "رجل عمره 35 سنة في مرتفعات عالية أصيب بنقص أوكسيجين الدم وفرط التهوية. لماذا زادت التهوية السنخية لديه؟",
+      "options_en": [
+        "Peripheral chemoreceptors stimulate respiratory centre",
+        "Excessive mechanical ventilation drives hyperventilation",
+        "Progesterone stimulates respiratory centre",
+        "Kidneys increase bicarbonate reabsorption"
+      ],
+      "options_ar": [
+        "تحفز المستقبلات الكيميائية الطرفية المركز التنفسي",
+        "تسبب التهوية الميكانيكية المفرطة فرط التهوية",
+        "يحفز البروجسترون المركز التنفسي",
+        "تزيد الكليتان إعادة امتصاص البيكربونات"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "An ICU patient receiving excessive mechanical ventilation has PaCO₂ 29 mmHg and pH 7.54. Why has respiratory alkalosis developed?",
+      "ar": "مريض في العناية المركزة يتلقى تهوية ميكانيكية مفرطة، PaCO₂ لديه 29 ملم زئبق والأس الهيدروجيني 7.54. لماذا حدث القلاء التنفسي؟",
+      "options_en": [
+        "Sodium bicarbonate gain raised HCO₃⁻",
+        "Stomach lost endogenous acid",
+        "Increased alveolar ventilation caused hypocapnoea",
+        "Decreased alveolar ventilation caused hypocapnoea"
+      ],
+      "options_ar": [
+        "رفع اكتساب بيكربونات الصوديوم البيكربونات",
+        "فقدت المعدة حمضاً داخلياً",
+        "سببت زيادة التهوية نقص PaCO₂",
+        "سبب نقص التهوية نقص PaCO₂"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man receives sodium bicarbonate infusion; HCO₃⁻ is 31 mmol/L without primary respiratory acidosis. What mechanism caused metabolic alkalosis?",
+      "ar": "رجل عمره 60 سنة يتلقى تسريب بيكربونات الصوديوم؛ البيكربونات 31 مليمول/لتر دون حماض تنفسي أولي. ما آلية القلاء الاستقلابي؟",
+      "options_en": [
+        "Gain of exogenous alkali",
+        "Renal compensation for respiratory acidosis",
+        "Respiratory compensation for metabolic acidosis",
+        "Loss of endogenous acid"
+      ],
+      "options_ar": [
+        "اكتساب قلوي من مصدر خارجي",
+        "تعويض الكليتين عن الحماض التنفسي",
+        "التعويض التنفسي عن الحماض الاستقلابي",
+        "فقدان حمض داخلي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 30-year-old woman with severe vomiting has HCO₃⁻ 30 mmol/L without primary respiratory acidosis. Why has metabolic alkalosis developed?",
+      "ar": "امرأة عمرها 30 سنة لديها قيء شديد، والبيكربونات 30 مليمول/لتر دون حماض تنفسي أولي. لماذا حدث القلاء الاستقلابي؟",
+      "options_en": [
+        "Loss of endogenous gastric acid",
+        "Renal compensation for respiratory acidosis",
+        "Increased alveolar ventilation lowers PaCO₂",
+        "Gain of exogenous alkali"
+      ],
+      "options_ar": [
+        "فقدان حمض المعدة الداخلي",
+        "تعويض الكليتين عن الحماض التنفسي",
+        "تخفض زيادة التهوية السنخية PaCO₂",
+        "اكتساب قلوي من مصدر خارجي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 28-year-old man with anxiety and hyperventilation has finger tingling and dizziness. Which ABG pattern is expected?",
+      "ar": "رجل عمره 28 سنة لديه قلق وفرط تهوية (hyperventilation) مع تنميل الأصابع ودوار. أي نمط لغازات الدم الشرياني (ABG) متوقّع؟",
+      "options_en": [
+        "pH 7.52, PaCO₂ 25 mmHg",
+        "pH 7.20, bicarbonate 13 mEq/L",
+        "pH 7.48, bicarbonate 32 mEq/L",
+        "pH 7.28, PaCO₂ 28 mmHg"
+      ],
+      "options_ar": [
+        "الأس الهيدروجيني 7.52، PaCO₂ 25 ملم زئبق",
+        "الأس الهيدروجيني 7.20، البيكربونات 13 ملي مكافئ/لتر",
+        "الأس الهيدروجيني 7.48، البيكربونات 32 ملي مكافئ/لتر",
+        "الأس الهيدروجيني 7.28، PaCO₂ 28 ملم زئبق"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old woman with two days of severe vomiting from gastrointestinal obstruction has pH 7.48 and bicarbonate 32 mEq/L. What is the primary disorder?",
+      "ar": "امرأة عمرها 50 سنة لديها قيء شديد منذ يومين بسبب انسداد الجهاز الهضمي، والأس الهيدروجيني 7.48 والبيكربونات 32 ملي مكافئ/لتر. ما الاضطراب الأولي؟",
+      "options_en": [
+        "Respiratory acidosis",
+        "Respiratory alkalosis",
+        "Metabolic alkalosis",
+        "Metabolic acidosis"
+      ],
+      "options_ar": [
+        "حماض تنفسي",
+        "قالء تنفسي",
+        "قالء استقلابي",
+        "حماض استقلابي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has PaO₂ 50 mmHg, PaCO₂ 25 mmHg, pH 7.20, and bicarbonate 13. How is this ABG interpreted?",
+      "ar": "مريض لديه PaO₂ 50 ملم زئبق، وPaCO₂ 25 ملم زئبق، والأس الهيدروجيني 7.20، والبيكربونات 13. كيف تُفسَّر غازات الدم الشرياني (ABG)؟",
+      "options_en": [
+        "Respiratory acidosis, partially compensated",
+        "Metabolic acidosis, partially compensated",
+        "Metabolic alkalosis, uncompensated",
+        "Respiratory alkalosis, uncompensated"
+      ],
+      "options_ar": [
+        "حماض تنفسي معاوَض جزئياً",
+        "حماض استقلابي معاوَض جزئياً",
+        "قالء استقلابي غير معاوَض",
+        "قالء تنفسي غير معاوَض"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "How does the respiratory system compensate for metabolic alkalosis?",
+      "ar": "كيف يعوّض الجهاز التنفسي عن القالء الاستقلابي؟",
+      "options_en": [
+        "Increases ventilation and retains carbon dioxide",
+        "Decreases ventilation and retains carbon dioxide",
+        "Decreases ventilation and expels carbon dioxide",
+        "Increases ventilation and expels carbon dioxide"
+      ],
+      "options_ar": [
+        "يزيد التهوية ويحتفظ بثاني أكسيد الكربون",
+        "يقلّل التهوية ويحتفظ بثاني أكسيد الكربون",
+        "يقلّل التهوية ويطرد ثاني أكسيد الكربون",
+        "يزيد التهوية ويطرد ثاني أكسيد الكربون"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why is a compensated acid–base disorder called partially compensated?",
+      "ar": "لماذا يُسمّى اضطراب الحمض والقاعدة المعاوَض معاوَضاً جزئياً؟",
+      "options_en": [
+        "pH returns to normal range",
+        "PaCO₂ returns to normal range",
+        "pH remains outside normal range",
+        "Bicarbonate remains outside normal range"
+      ],
+      "options_ar": [
+        "يعود الأس الهيدروجيني إلى المدى الطبيعي",
+        "يعود PaCO₂ إلى المدى الطبيعي",
+        "يبقى الأس الهيدروجيني خارج المدى الطبيعي",
+        "تبقى البيكربونات خارج المدى الطبيعي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which bicarbonate change compensates for respiratory alkalosis?",
+      "ar": "أي تغيّر في البيكربونات يعوّض عن القالء التنفسي؟",
+      "options_en": [
+        "An increase in bicarbonate",
+        "No change in bicarbonate",
+        "A rise in PaCO₂",
+        "A decrease in bicarbonate"
+      ],
+      "options_ar": [
+        "ارتفاع البيكربونات",
+        "عدم تغيّر البيكربونات",
+        "ارتفاع PaCO₂",
+        "انخفاض البيكربونات"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 62-year-old woman in ICU has PaO₂ 50 mmHg, PaCO₂ 75 mmHg, pH 7.20, and HCO₃⁻ 23 mEq/L. What is the acid–base disorder?",
+      "ar": "امرأة عمرها 62 سنة في العناية المركزة: PaO₂ ‏50، وPaCO₂ ‏75 ملم زئبق، وpH ‏7.20، وHCO₃⁻ ‏23 ملي مكافئ/لتر. ما اضطراب الحمض والقاعدة؟",
+      "options_en": [
+        "Respiratory acidosis, uncompensated",
+        "Metabolic alkalosis, uncompensated",
+        "Metabolic acidosis, partially compensated",
+        "Respiratory alkalosis, uncompensated"
+      ],
+      "options_ar": [
+        "حماض تنفسي غير معاوَض",
+        "قلاء استقلابي غير معاوَض",
+        "حماض استقلابي معاوَض جزئياً",
+        "قلاء تنفسي غير معاوَض"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 58-year-old man has PaO₂ 70 mmHg, PaCO₂ 55 mmHg, pH 7.20, and HCO₃⁻ 44 mEq/L. How is this disorder classified?",
+      "ar": "رجل عمره 58 سنة: PaO₂ ‏70، وPaCO₂ ‏55 ملم زئبق، وpH ‏7.20، وHCO₃⁻ ‏44 ملي مكافئ/لتر. كيف يُصنَّف هذا الاضطراب؟",
+      "options_en": [
+        "Metabolic acidosis, partially compensated",
+        "Metabolic alkalosis, uncompensated",
+        "Respiratory alkalosis, uncompensated",
+        "Respiratory acidosis, partially compensated"
+      ],
+      "options_ar": [
+        "حماض استقلابي معاوَض جزئياً",
+        "قلاء استقلابي غير معاوَض",
+        "قلاء تنفسي غير معاوَض",
+        "حماض تنفسي معاوَض جزئياً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "With pH 7.46, PaCO₂ 32 mmHg, and HCO₃⁻ 23 mEq/L, which primary change explains the alkalemia?",
+      "ar": "عندما يكون pH ‏7.46، وPaCO₂ ‏32 ملم زئبق، وHCO₃⁻ ‏23 ملي مكافئ/لتر، ما التغيّر الأولي المفسّر لقلوية الدم؟",
+      "options_en": [
+        "Increased PaCO₂ causing respiratory acidosis",
+        "Decreased PaCO₂ causing respiratory alkalosis",
+        "Decreased HCO₃⁻ causing metabolic acidosis",
+        "Increased HCO₃⁻ causing metabolic alkalosis"
+      ],
+      "options_ar": [
+        "ارتفاع PaCO₂ مسبباً حماضاً تنفسياً",
+        "انخفاض PaCO₂ مسبباً قلاءً تنفسياً",
+        "انخفاض HCO₃⁻ مسبباً حماضاً استقلابياً",
+        "ارتفاع HCO₃⁻ مسبباً قلاءً استقلابياً"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old woman in recovery has pH 7.50, HCO₃⁻ 14 mEq/L, and respiratory alkalosis. What does the low HCO₃⁻ indicate?",
+      "ar": "امرأة عمرها 40 سنة في الإفاقة: pH ‏7.50، وHCO₃⁻ ‏14 ملي مكافئ/لتر، مع قلاء تنفسي. ماذا يعني انخفاض HCO₃⁻؟",
+      "options_en": [
+        "Partial metabolic compensation",
+        "Absent compensation",
+        "Primary metabolic alkalosis",
+        "Primary respiratory acidosis"
+      ],
+      "options_ar": [
+        "تعويض استقلابي جزئي",
+        "غياب التعويض",
+        "قلاء استقلابي أولي",
+        "حماض تنفسي أولي"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 45-year-old woman with type 1 diabetes has Kussmaul breathing, confusion and nausea. ABG: pH 7.28, PaCO₂ 28 mmHg, HCO₃⁻ 12 mEq/L; how is the low PaCO₂ interpreted?",
+      "ar": "امرأة عمرها 45 سنة لديها سكري من النوع الأول وتنفس كوسماول وتشوش وغثيان. غازات الدم الشرياني (ABG): pH 7.28 وPaCO₂ 28 mmHg وHCO₃⁻ 12 mEq/L؛ كيف يُفسَّر انخفاض PaCO₂؟",
+      "options_en": [
+        "Primary respiratory acidosis",
+        "Secondary response to metabolic acidosis",
+        "Secondary response to metabolic alkalosis",
+        "Primary respiratory alkalosis"
+      ],
+      "options_ar": [
+        "حماض تنفسي أولي",
+        "استجابة ثانوية للحماض الاستقلابي",
+        "استجابة ثانوية للقلاء الاستقلابي",
+        "قلاء تنفسي أولي"
+      ],
+      "answer": 1
+    }
+  ]
+}

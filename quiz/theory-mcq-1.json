@@ -1,0 +1,430 @@
+{
+  "id": "theory-mcq-1",
+  "questions": [
+    {
+      "en": "A 60-kg adult needs a laryngeal mask airway (LMA) for anesthesia. Which size and cuff inflation volume are correct?",
+      "ar": "يحتاج بالغ وزنه 60 كغ إلى قناع حنجري (LMA) للتخدير. ما الحجم الصحيح وحجم نفخ الكُفّة؟",
+      "options_en": [
+        "Size 3, 20 mL",
+        "Size 5, 40 mL",
+        "Size 2.5, 14 mL",
+        "Size 4, 30 mL"
+      ],
+      "options_ar": [
+        "الحجم 3، 20 مل",
+        "الحجم 5، 40 مل",
+        "الحجم 2.5، 14 مل",
+        "الحجم 4، 30 مل"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 45-year-old man with limited mouth opening needs tracheal intubation, but direct laryngoscopy is difficult. Which device allows blind tracheal intubation?",
+      "ar": "يحتاج رجل عمره 45 سنة وفتح فمه محدود إلى التنبيب الرغامي، لكن تنظير الحنجرة المباشر صعب. ما الجهاز الذي يسمح بالتنبيب الرغامي الأعمى؟",
+      "options_en": [
+        "Direct laryngoscope",
+        "Standard orogastric tube",
+        "Intubating LMA (Fastrach)",
+        "ProSeal laryngeal mask airway"
+      ],
+      "options_ar": [
+        "منظار الحنجرة المباشر",
+        "الأنبوب الفموي المعدي القياسي",
+        "القناع الحنجري المنبِّب (Fastrach)",
+        "القناع الحنجري بروسيل"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During anesthesia, an intubating LMA is correctly positioned and maintains a patent airway in a difficult-airway patient. What is the next step for tracheal intubation?",
+      "ar": "أثناء التخدير، وُضع القناع الحنجري المنبِّب بصورة صحيحة وحافظ على مسلك هوائي سالك لدى مريض ذي مسلك هوائي صعب. ما الخطوة التالية للتنبيب الرغامي؟",
+      "options_en": [
+        "Repeat direct laryngoscopy immediately",
+        "Remove device before tracheal intubation",
+        "Insert orogastric tube blindly",
+        "Pass endotracheal tube through device"
+      ],
+      "options_ar": [
+        "إعادة تنظير الحنجرة المباشر فوراً",
+        "إزالة الجهاز قبل التنبيب الرغامي",
+        "إدخال أنبوب فموي معدي دون رؤية",
+        "تمرير الأنبوب الرغامي عبر الجهاز"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 30-year-old woman under anesthesia with a ProSeal LMA is at risk of inadvertent gastric insufflation. Which feature is intended to prevent this?",
+      "ar": "امرأة عمرها 30 سنة تحت التخدير بقناع بروسيل معرّضة لانتفاخ المعدة بالغاز دون قصد. ما الميزة المقصودة لمنع ذلك؟",
+      "options_en": [
+        "Aperture bars across airway tube",
+        "Airway tube through mask tip",
+        "Cuff around mask floor",
+        "Drain tube beside airway tube"
+      ],
+      "options_ar": [
+        "قضبان الفتحة عبر أنبوب المسلك",
+        "أنبوب المسلك عبر طرف القناع",
+        "الكُفّة حول أرضية القناع",
+        "أنبوب تصريف بجانب أنبوب المسلك الهوائي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Where does the ProSeal drain tube open after traversing the mask floor?",
+      "ar": "أين يفتح أنبوب تصريف بروسيل بعد عبوره أرضية القناع؟",
+      "options_en": [
+        "Through mask floor into stomach",
+        "At proximal airway connector",
+        "At mask tip, opposite upper esophageal sphincter",
+        "Inside cuff, beside epiglottis"
+      ],
+      "options_ar": [
+        "عبر أرضية القناع إلى المعدة",
+        "عند موصل المسلك القريب",
+        "عند طرف القناع مقابل المصرة المريئية العلوية",
+        "داخل الكُفّة بجانب لسان المزمار"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man with a ProSeal LMA needs a standard orogastric tube while remaining in position. How can it be inserted?",
+      "ar": "يحتاج رجل عمره 70 سنة ولديه قناع بروسيل إلى أنبوب فموي معدي قياسي مع بقائه في وضعيته. كيف يمكن إدخاله؟",
+      "options_en": [
+        "Under direct laryngoscopy only",
+        "Blindly, without Magill forceps",
+        "Through endotracheal tube only",
+        "Blindly, using Magill forceps"
+      ],
+      "options_ar": [
+        "بتنظير الحنجرة المباشر فقط",
+        "دون رؤية ودون ملقط ماجيل",
+        "عبر الأنبوب الرغامي فقط",
+        "دون رؤية باستخدام ملقط ماجيل"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why are aperture bars unnecessary in the ProSeal LMA?",
+      "ar": "لماذا لا حاجة إلى قضبان الفتحة في قناع بروسيل؟",
+      "options_en": [
+        "Cuff prevents epiglottis occluding airway tube",
+        "Mask tip opens opposite sphincter",
+        "Drain tube prevents epiglottis occluding airway tube",
+        "Airway tube traverses mask floor"
+      ],
+      "options_ar": [
+        "الكُفّة تمنع لسان المزمار من السدّ",
+        "يفتح طرف القناع مقابل المصرة",
+        "أنبوب التصريف يمنع لسان المزمار من السدّ",
+        "أنبوب المسلك يعبر أرضية القناع"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 32-year-old man with a cervical spine injury needs an airway during anesthesia. Why is a supraglottic airway device (SAD) advantageous here?",
+      "ar": "رجل عمره 32 سنة لديه إصابة في العمود الفقري العنقي ويحتاج مسلكاً هوائياً أثناء التخدير. لماذا يفيد جهاز المسلك الهوائي فوق المزمار (SAD) هنا؟",
+      "options_en": [
+        "It seals better than endotracheal tube",
+        "It requires laryngoscopy for insertion",
+        "It inserts without moving cervical spine",
+        "It provides absolute aspiration protection"
+      ],
+      "options_ar": [
+        "يُحكِم أفضل من الأنبوب الرغامي",
+        "يحتاج تنظير الحنجرة عند إدخاله",
+        "يُدخَل دون تحريك العمود الفقري العنقي",
+        "يوفر حماية مطلقة من الاستنشاق الرئوي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman with gastroesophageal reflux needs elective general anesthesia. Why should a SAD be avoided for securing her airway?",
+      "ar": "امرأة عمرها 45 سنة لديها ارتجاع معدي مريئي وتحتاج تخديراً عاماً اختيارياً. لماذا يجب تجنّب جهاز المسلك الهوائي فوق المزمار لتأمين مسلكها الهوائي؟",
+      "options_en": [
+        "No absolute protection against aspiration",
+        "It moves the cervical spine greatly",
+        "Its seal pressure is too high",
+        "It needs extensive training to insert"
+      ],
+      "options_ar": [
+        "لا حماية مطلقة من الاستنشاق الرئوي",
+        "يحرّك العمود الفقري العنقي كثيراً",
+        "ضغط إحكامه مرتفع جداً",
+        "يحتاج تدريباً واسعاً لإدخاله"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man with poor lung compliance needs high ventilation pressures during anesthesia. Why is a SAD not recommended for him?",
+      "ar": "رجل عمره 60 سنة، المطاوعة الرئوية لديه ضعيفة، ويحتاج ضغوط التهوية العالية أثناء التخدير. لماذا لا يُنصح بجهاز المسلك الهوائي فوق المزمار له؟",
+      "options_en": [
+        "Tracheal placement preventing aspiration completely",
+        "Laryngoscopy requirement causing cervical movement",
+        "High seal preventing dislodgement, gastric insufflation",
+        "Low seal causing dislodgement, gastric insufflation"
+      ],
+      "options_ar": [
+        "موضع رغامي يمنع الاستنشاق الرئوي تماماً",
+        "حاجة لتنظير الحنجرة تسبب تحريك العنق",
+        "إحكام عالٍ يمنع الانزياح وانتفاخ المعدة",
+        "إحكام منخفض يسبب الانزياح وانتفاخ المعدة"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 28-year-old woman has restricted mouth opening and an upper airway abnormality before anesthesia. Which airway approach is preferred?",
+      "ar": "امرأة عمرها 28 سنة لديها تقييد في فتح الفم ومشكلة في المسلك الهوائي العلوي قبل التخدير. ما الطريقة المفضّلة للمسلك الهوائي؟",
+      "options_en": [
+        "Mask anesthesia without airway device",
+        "Awake fiberoptic bronchoscope-guided intubation",
+        "Endotracheal tube without fiberoptic guidance",
+        "SAD insertion as first choice"
+      ],
+      "options_ar": [
+        "تخدير بالقناع دون جهاز هوائي",
+        "التنبيب اليقظ بمنظار القصبات الليفي الضوئي",
+        "الأنبوب الرغامي دون توجيه ليفي",
+        "إدخال SAD كخيار أول"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 50-year-old man cannot be ventilated or intubated during induction of anesthesia. What is the role of a SAD here?",
+      "ar": "رجل عمره 50 سنة لا يمكن تهويته ولا تنبيبه أثناء بدء التخدير. ما دور جهاز المسلك الهوائي فوق المزمار هنا؟",
+      "options_en": [
+        "Avoid because laryngoscopy is required",
+        "Rescue device; attempt LMA insertion",
+        "Elective device for non-fasting patients",
+        "Definitive airway inside trachea"
+      ],
+      "options_ar": [
+        "يُتجنّب لأنه يحتاج تنظير الحنجرة",
+        "جهاز إنقاذ؛ محاولة إدخال LMA",
+        "جهاز اختياري لمرضى غير صائمين",
+        "مسلك نهائي داخل الرغامي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Why can a non-medical person insert a SAD during cardiopulmonary cerebral resuscitation (CPCR)?",
+      "ar": "لماذا يمكن لشخص من غير الكوادر الطبية إدخال جهاز المسلك الهوائي فوق المزمار أثناء الإنعاش القلبي الرئوي الدماغي (CPCR)؟",
+      "options_en": [
+        "Extensive training; laryngoscopy required",
+        "Minimal training; no laryngoscopy needed",
+        "Its seal exceeds endotracheal tube",
+        "It is a definitive tracheal airway"
+      ],
+      "options_ar": [
+        "تدريب واسع؛ تنظير الحنجرة مطلوب",
+        "تدريب محدود؛ لا حاجة لتنظير الحنجرة",
+        "إحكامه أعلى من الأنبوب الرغامي",
+        "هو مسلك نهائي داخل الرغامي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "For short elective surgery under general anesthesia, a SAD may replace which airway options?",
+      "ar": "في جراحة قصيرة اختيارية تحت التخدير العام، ما الذي يمكن أن يحلّ جهاز المسلك الهوائي فوق المزمار محلّه؟",
+      "options_en": [
+        "Ventilation despite poor lung compliance",
+        "Awake fiberoptic-guided intubation only",
+        "Rescue use in CVCI only",
+        "Mask anesthesia or endotracheal tube"
+      ],
+      "options_ar": [
+        "التهوية رغم ضعف المطاوعة الرئوية",
+        "التنبيب اليقظ بالمنظار الليفي فقط",
+        "استعمال الإنقاذ في CVCI فقط",
+        "تخدير القناع أو الأنبوب الرغامي"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 68-year-old man with coronary artery disease needs general anesthesia. Why may a supraglottic airway device lower his cardiovascular risk compared with an endotracheal tube?",
+      "ar": "رجل عمره 68 سنة لديه داء الشريان التاجي ويحتاج تخديراً عاماً. لماذا قد يقلّل جهاز المسلك الهوائي فوق المزمار (supraglottic airway device) خطر القلب والأوعية مقارنةً بالأنبوب الرغامي؟",
+      "options_en": [
+        "Tolerance only at deep anesthesia",
+        "More postoperative sore throat occurs",
+        "Less sympathetic stimulation than laryngoscopy",
+        "Routine neuromuscular blockade is required"
+      ],
+      "options_ar": [
+        "يُتحمَّل فقط عند التخدير العميق",
+        "يحدث ألم حلق أكثر بعد العملية",
+        "تحفيز وديّ أقل من تنظير الحنجرة",
+        "يتطلّب عادةً الإحصار العصبي العضلي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 45-year-old woman in recovery after surgery with a supraglottic airway device asks about sore throat. Which incidence comparison with an endotracheal tube is correct?",
+      "ar": "امرأة عمرها 45 سنة في الإفاقة بعد عملية باستخدام جهاز المسلك الهوائي فوق المزمار تسأل عن ألم الحلق. أي مقارنة لحدوثه مع الأنبوب الرغامي صحيحة؟",
+      "options_en": [
+        "45% with both devices",
+        "17% device, 45% endotracheal tube",
+        "17% with both devices",
+        "45% device, 17% endotracheal tube"
+      ],
+      "options_ar": [
+        "45% مع كليهما",
+        "17% معه، 45% مع الأنبوب الرغامي",
+        "17% مع كليهما",
+        "45% معه، 17% مع الأنبوب الرغامي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which device ventilates above the vocal cords and is intermediate between a facemask and an endotracheal tube?",
+      "ar": "أي جهاز يوفّر التهوية فوق الحبال الصوتية ويُعدّ حلاً وسطاً بين قناع الوجه والأنبوب الرغامي؟",
+      "options_en": [
+        "Supraglottic airway device",
+        "Endotracheal tube",
+        "Laryngoscope",
+        "Facemask"
+      ],
+      "options_ar": [
+        "جهاز المسلك الهوائي فوق المزمار",
+        "الأنبوب الرغامي",
+        "منظار الحنجرة",
+        "قناع الوجه"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Inexperienced staff easily place a supraglottic airway device in a 30-year-old man, then ventilate without holding it. Which advantage does this show?",
+      "ar": "كوادر غير متمرّسة تُدخل بسهولة جهاز المسلك الهوائي فوق المزمار لرجل عمره 30 سنة، ثم توفّر التهوية دون إمساكه. أي ميزة يوضّح هذا؟",
+      "options_en": [
+        "More coughing and sore throat",
+        "Greater sympathetic stimulation than laryngoscopy",
+        "Hands-free, relatively secure airway",
+        "Less hemodynamic stability during anesthesia"
+      ],
+      "options_ar": [
+        "سعال وألم حلق أكثر",
+        "تحفيز وديّ أكبر من تنظير الحنجرة",
+        "مسلك هوائي دون يدين وآمن نسبياً",
+        "استقرار أقل في الدورة الدموية"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During emergence, a 52-year-old woman is lightly anesthetized but still tolerates her supraglottic airway device. How does this compare with an endotracheal tube?",
+      "ar": "أثناء الإفاقة، امرأة عمرها 52 سنة بتخدير خفيف لكنها ما تزال تتحمّل جهاز المسلك الهوائي فوق المزمار. كيف يقارن هذا بالأنبوب الرغامي؟",
+      "options_en": [
+        "Tolerated at lighter anesthesia levels",
+        "Never tolerated during emergence",
+        "Tolerated only at deeper levels",
+        "Tolerated equally at all levels"
+      ],
+      "options_ar": [
+        "يُتحمَّل عند مستويات تخدير أخف",
+        "لا يُتحمَّل أبداً أثناء الإفاقة",
+        "يُتحمَّل فقط عند مستويات أعمق",
+        "يُتحمَّل بالتساوي عند كل المستويات"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 40-year-old man receives a supraglottic airway device without a muscle relaxant. Which statement about neuromuscular blockade is usually true?",
+      "ar": "رجل عمره 40 سنة يتلقّى جهاز المسلك الهوائي فوق المزمار دون مُرخٍ عضلي. أي عبارة عن الإحصار العصبي العضلي صحيحة عادةً؟",
+      "options_en": [
+        "Must always be reversed afterward",
+        "Typically not required",
+        "Antagonist side effects are unavoidable",
+        "Always required for placement"
+      ],
+      "options_ar": [
+        "يجب دائماً معاكسة الإحصار بعده",
+        "غير مطلوب عادةً",
+        "آثار مضاداته الجانبية لا يمكن تجنّبها",
+        "مطلوب دائماً للإدخال"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which combination correctly describes the general advantages of a supraglottic airway device?",
+      "ar": "أي مجموعة تصف بشكل صحيح المزايا العامة لجهاز المسلك الهوائي فوق المزمار؟",
+      "options_en": [
+        "Less invasive, stable circulation, less coughing",
+        "Less invasive, unstable circulation, more coughing",
+        "More invasive, stable circulation, more coughing",
+        "More invasive, unstable circulation, less coughing"
+      ],
+      "options_ar": [
+        "أقل توغّلاً، دورة مستقرة، سعال أقل",
+        "أقل توغّلاً، دورة غير مستقرة، سعال أكثر",
+        "أكثر توغّلاً، دورة مستقرة، سعال أكثر",
+        "أكثر توغّلاً، دورة غير مستقرة، سعال أقل"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 50-year-old man under anesthesia needs blind tracheal intubation with a secure perilaryngeal seal. Which device fits this need?",
+      "ar": "رجل عمره 50 سنة تحت التخدير يحتاج إلى التنبيب الرغامي الأعمى مع إحكام آمن حول الحنجرة. ما الجهاز المناسب؟",
+      "options_en": [
+        "i-gel airway",
+        "Cobra perilaryngeal airway",
+        "Baska mask airway",
+        "Laryngeal tube"
+      ],
+      "options_ar": [
+        "جهاز آي-جل (i-gel)",
+        "قناع كوبرا حول الحنجرة (Cobra PLA)",
+        "قناع باسكا (Baska Mask)",
+        "الأنبوب الحنجري (L-tube)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 40-year-old woman is ventilated through a laryngeal tube during anesthesia. Which cuff arrangement helps protect against aspiration?",
+      "ar": "امرأة عمرها 40 سنة تُجرى لها التهوية بالأنبوب الحنجري أثناء التخدير. ما ترتيب الكُفّتين الذي يساعد على الحماية من الاستنشاق الرئوي؟",
+      "options_en": [
+        "Both cuffs in pharynx",
+        "Both cuffs in esophagus",
+        "Distal esophageal and proximal pharyngeal cuffs",
+        "Distal pharyngeal and proximal esophageal cuffs"
+      ],
+      "options_ar": [
+        "الكُفّتان معاً في البلعوم",
+        "الكُفّتان معاً في المريء",
+        "كُفّة بعيدة بالمريء وقريبة بالبلعوم",
+        "كُفّة بعيدة بالبلعوم وقريبة بالمريء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 35-year-old, 170-cm man needs a laryngeal tube for ventilation. Which size and colour code should be selected?",
+      "ar": "رجل عمره 35 سنة وطوله 170 سم يحتاج إلى الأنبوب الحنجري للتهوية. ما الحجم ورمز اللون المناسبان؟",
+      "options_en": [
+        "Size 3, yellow",
+        "Size 5, purple",
+        "Size 4, red",
+        "Size 2.5, orange"
+      ],
+      "options_ar": [
+        "الحجم 3، أصفر",
+        "الحجم 5، بنفسجي",
+        "الحجم 4، أحمر",
+        "الحجم 2.5، برتقالي"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old woman ventilates well with an i-gel. A trainee reaches for a syringe to inflate its cuff; what is correct?",
+      "ar": "امرأة عمرها 60 سنة تُجرى لها التهوية جيداً بجهاز آي-جل (i-gel). يمدّ متدرب يده لمحقنة لنفخ الكُفّة؛ ما التصرف الصحيح؟",
+      "options_en": [
+        "Deflate cuff before continuing ventilation",
+        "Inflate cuff slowly with air",
+        "Fill cuff with saline instead",
+        "Stop; non-inflatable cuff already seals inlet"
+      ],
+      "options_ar": [
+        "فرّغ الكُفّة قبل متابعة التهوية",
+        "انفخ الكُفّة ببطء بالهواء",
+        "املأ الكُفّة بمحلول ملحي بدلاً من ذلك",
+        "أوقفه؛ الكُفّة غير قابلة للنفخ وتُحكم الإغلاق"
+      ],
+      "answer": 3
+    }
+  ]
+}

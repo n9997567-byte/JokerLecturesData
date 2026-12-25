@@ -1,0 +1,345 @@
+{
+  "id": "surgery-mcq-6",
+  "questions": [
+    {
+      "en": "Which junction is the pylorus?",
+      "ar": "أيُّ موضع اتصال هو البواب (Pylorus)؟",
+      "options_en": [
+        "Between the stomach and the oesophagus",
+        "Between the stomach and the duodenum",
+        "Between the duodenum and the jejunum",
+        "Between the ileum and the caecum"
+      ],
+      "options_ar": [
+        "بين المعدة والمريء",
+        "بين المعدة والاثنا عشر (Duodenum)",
+        "بين الاثنا عشر والصائم",
+        "بين اللفائفي والأعور"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "The duodenum is a C-shaped tube, ___ cm long, consisting of four parts.",
+      "ar": "الاثنا عشر (Duodenum) أنبوب على شكل حرف C، طوله ___ سم، ويتكوَّن من أربعة أجزاء.",
+      "options_en": [
+        "15 cm",
+        "25 cm",
+        "20 cm",
+        "30 cm"
+      ],
+      "options_ar": [
+        "15 سم",
+        "25 سم",
+        "20 سم",
+        "30 سم"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A patient with pernicious anaemia has autoimmune gastritis (Type A). Circulating antibodies are directed against which cells?",
+      "ar": "مريض مصاب بفقر الدم الخبيث (Pernicious anaemia) لديه التهاب معدة مناعي ذاتي (Type A). الأجسام المضادة الجائلة موجَّهة ضد أيِّ خلايا؟",
+      "options_en": [
+        "Mucous cells",
+        "G cells",
+        "Parietal cells",
+        "Chief cells"
+      ],
+      "options_ar": [
+        "الخلايا المخاطية (Mucous cells)",
+        "الخلايا G (G cells)",
+        "الخلايا الجدارية (Parietal cells)",
+        "الخلايا الرئيسية (Chief cells)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "All of the following detect Helicobacter pylori (H. pylori) EXCEPT:",
+      "ar": "كلٌّ ممّا يلي يكشف عن الملوِّية البوابية (Helicobacter pylori) ما عدا:",
+      "options_en": [
+        "Histology",
+        "Urea breath test",
+        "Angiography",
+        "CLO test"
+      ],
+      "options_ar": [
+        "الفحص النسيجي (Histology)",
+        "اختبار نَفَس اليوريا (Urea breath test)",
+        "تصوير الأوعية (Angiography)",
+        "اختبار CLO (CLO test)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient with long-standing Helicobacter pylori infection is monitored for a malignant complication. Which condition is most concerning?",
+      "ar": "يُتابَع مريض مصاب بعدوى طويلة الأمد بالملوية البوابية (Helicobacter pylori) تحسّباً لمضاعفة خبيثة. أي حالة هي الأكثر إثارة للقلق؟",
+      "options_en": [
+        "Peptic ulceration",
+        "Acute gastritis",
+        "Gastric cancer",
+        "Chronic gastritis"
+      ],
+      "options_ar": [
+        "القرحة الهضمية (Peptic ulceration)",
+        "التهاب المعدة الحاد (Acute gastritis)",
+        "سرطان المعدة (Gastric cancer)",
+        "التهاب المعدة المزمن (Chronic gastritis)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Helicobacter pylori is found in faeces, so its spread is most likely by the ___ route.",
+      "ar": "توجد الملوية البوابية (Helicobacter pylori) في البراز، لذا يكون انتشارها غالباً بالطريق ___.",
+      "options_en": [
+        "Faecal-oral",
+        "Blood-borne",
+        "Vector-borne",
+        "Airborne"
+      ],
+      "options_ar": [
+        "البرازي-الفموي (Faecal-oral)",
+        "المنقول بالدم (Blood-borne)",
+        "المنقول بالنواقل (Vector-borne)",
+        "الهوائي (Airborne)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A gastric biopsy is needed. Which investigation obtains the biopsy?",
+      "ar": "يلزم أخذ خزعة من المعدة. أي فحص يتيح الحصول على الخزعة؟",
+      "options_en": [
+        "Ultrasound scan",
+        "CT scan",
+        "Contrast radiology",
+        "Flexible endoscopy"
+      ],
+      "options_ar": [
+        "السونار (Ultrasound scan)",
+        "المفراس (CT)",
+        "الأشعة بالصبغة (Contrast radiology)",
+        "التنظير المرن (Flexible endoscopy)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A patient has retained digested food in the stomach at induction of anesthesia. Which complication is most likely?",
+      "ar": "يوجد لدى مريض طعام مهضوم محتجز في المعدة عند بدء التخدير (induction of anesthesia). أي مضاعفة هي الأكثر احتمالاً؟",
+      "options_en": [
+        "Atelectasis",
+        "Aspiration",
+        "Bronchospasm",
+        "Laryngospasm"
+      ],
+      "options_ar": [
+        "الانخماص الرئوي (Atelectasis)",
+        "الاستنشاق الرئوي (Aspiration)",
+        "تشنّج القصبات (Bronchospasm)",
+        "تشنّج الحنجرة (Laryngospasm)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A health survey screens 1,000 adults for Helicobacter pylori (H. pylori). Up to how many would be expected to be infected?",
+      "ar": "يفحص مسح صحي 1000 بالغ للكشف عن الملوِّية البوابية (Helicobacter pylori). ما الحد الأقصى المتوقع لعدد المصابين؟",
+      "options_en": [
+        "500 people",
+        "250 people",
+        "1,000 people",
+        "750 people"
+      ],
+      "options_ar": [
+        "500 شخص",
+        "250 شخصاً",
+        "1000 شخص",
+        "750 شخصاً"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "The duodenum is 25 cm long and has four parts, so the average length of one part is ___ cm.",
+      "ar": "يبلغ طول الاثنا عشر (Duodenum) 25 سم ويتكون من أربعة أجزاء، لذا يبلغ متوسط طول الجزء الواحد ___ سم.",
+      "options_en": [
+        "12.50 cm",
+        "5.00 cm",
+        "8.33 cm",
+        "6.25 cm"
+      ],
+      "options_ar": [
+        "12.50 سم",
+        "5.00 سم",
+        "8.33 سم",
+        "6.25 سم"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Up to 50% of the world's population is infected with Helicobacter pylori (H. pylori). This is up to what fraction of the population?",
+      "ar": "يصاب ما يصل إلى 50% من سكان العالم بالملوِّية البوابية (Helicobacter pylori). ما الكسر الذي يعادل ذلك من السكان؟",
+      "options_en": [
+        "3/4",
+        "1/3",
+        "1/2",
+        "1/4"
+      ],
+      "options_ar": [
+        "3/4",
+        "1/3",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During flexible endoscopy, the scope has advanced 12.5 cm into the duodenum. It has reached the end of which part?",
+      "ar": "أثناء التنظير المرن (Flexible endoscopy)، تقدم المنظار 12.5 سم داخل الاثنا عشر (Duodenum). إلى نهاية أي جزء وصل؟",
+      "options_en": [
+        "Second part",
+        "Fourth part",
+        "Third part",
+        "First part"
+      ],
+      "options_ar": [
+        "الجزء الثاني",
+        "الجزء الرابع",
+        "الجزء الثالث",
+        "الجزء الأول"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Food enters the stomach from the oesophagus through which junction?",
+      "ar": "يدخل الطعام إلى المعدة (Stomach) من المريء (Oesophagus) عبر أيّ موضع اتصال (Junction)؟",
+      "options_en": [
+        "Duodenum",
+        "Oesophagus",
+        "Cardia",
+        "Pylorus"
+      ],
+      "options_ar": [
+        "الاثنا عشر (Duodenum)",
+        "المريء (Oesophagus)",
+        "الفؤاد (Cardia)",
+        "البواب (Pylorus)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "The stomach is defined as a muscular ____.",
+      "ar": "المعدة (Stomach) هي ____ عضلي.",
+      "options_en": [
+        "Tube",
+        "Reservoir",
+        "Bag",
+        "C-shaped tube"
+      ],
+      "options_ar": [
+        "أنبوب (Tube)",
+        "خزّان (Reservoir)",
+        "كيس (Bag)",
+        "أنبوب على شكل حرف C (C-shaped tube)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has a positive urea breath test. Which property of Helicobacter pylori explains this result?",
+      "ar": "لدى مريض نتيجة إيجابية في اختبار نَفَس اليوريا (Urea breath test). أيّ خاصية من خصائص الملوِّية البوابية (Helicobacter pylori) تفسّر هذه النتيجة؟",
+      "options_en": [
+        "Is spiral-shaped",
+        "Occurs in faeces",
+        "Spreads by the faecal-oral route",
+        "Hydrolyses urea to ammonia"
+      ],
+      "options_ar": [
+        "حلزوني الشكل (Spiral-shaped)",
+        "يوجد في البراز (Occurs in faeces)",
+        "ينتقل بالطريق البرازي–الفموي (Faecal-oral spread)",
+        "يُحلِّل اليوريا منتجاً الأمونيا (Hydrolyses urea to ammonia)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "All of the following are investigations for the stomach and duodenum EXCEPT:",
+      "ar": "كل ما يلي من فحوصات المعدة (Stomach) والاثنا عشر (Duodenum) ما عدا:",
+      "options_en": [
+        "Contrast radiology",
+        "Laparoscopy",
+        "Serology",
+        "Ultrasound scan"
+      ],
+      "options_ar": [
+        "الأشعة بالصبغة (Contrast radiology)",
+        "تنظير البطن (Laparoscopy)",
+        "الفحص المصلي (Serology)",
+        "السونار (Ultrasound scan)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A patient has long-standing Helicobacter pylori infection with chronic gastritis. Which malignant complication should be monitored?",
+      "ar": "مريض لديه عدوى طويلة الأمد بالملوية البوابية (Helicobacter pylori) مع التهاب المعدة المزمن. ما المضاعفة الخبيثة التي يجب مراقبتها؟",
+      "options_en": [
+        "Peptic ulceration",
+        "Gastric cancer",
+        "Pernicious anaemia",
+        "Chronic gastritis"
+      ],
+      "options_ar": [
+        "القرحة الهضمية (Peptic ulceration)",
+        "سرطان المعدة (Gastric cancer)",
+        "فقر الدم الخبيث (Pernicious anaemia)",
+        "التهاب المعدة المزمن (Chronic gastritis)"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Helicobacter pylori can be detected from a stool sample by the ______ test.",
+      "ar": "يمكن الكشف عن الملوية البوابية (Helicobacter pylori) من عينة براز بواسطة اختبار ______.",
+      "options_en": [
+        "Faecal antigen",
+        "Serology",
+        "Histology",
+        "CLO test"
+      ],
+      "options_ar": [
+        "مستضد البراز (Faecal antigen)",
+        "الفحص المصلي (Serology)",
+        "الفحص النسيجي (Histology)",
+        "اختبار CLO (CLO test)"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A patient has Type A autoimmune gastritis with circulating antibodies to parietal cells. Which associated condition should be monitored?",
+      "ar": "مريض لديه التهاب المعدة المناعي الذاتي من النوع A مع أجسام مضادة جائلة للخلايا الجدارية (Parietal cells). ما الحالة المصاحبة التي يجب مراقبتها؟",
+      "options_en": [
+        "Gastric cancer",
+        "Helicobacter pylori infection",
+        "Peptic ulceration",
+        "Pernicious anaemia"
+      ],
+      "options_ar": [
+        "سرطان المعدة (Gastric cancer)",
+        "عدوى الملوية البوابية (Helicobacter pylori)",
+        "القرحة الهضمية (Peptic ulceration)",
+        "فقر الدم الخبيث (Pernicious anaemia)"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "Several patients on a ward are infected with Helicobacter pylori, which is found in faeces. Which route of spread should staff prevent?",
+      "ar": "أُصيب عدة مرضى في ردهة بالملوية البوابية (Helicobacter pylori)، وهي توجد في البراز. ما طريق الانتشار الذي يجب على الكادر منعه؟",
+      "options_en": [
+        "Droplet",
+        "Airborne",
+        "Blood-borne",
+        "Faecal-oral"
+      ],
+      "options_ar": [
+        "بالقطيرات (Droplet)",
+        "الهوائي (Airborne)",
+        "المنقول بالدم (Blood-borne)",
+        "البرازي-الفموي (Faecal-oral)"
+      ],
+      "answer": 3
+    }
+  ]
+}

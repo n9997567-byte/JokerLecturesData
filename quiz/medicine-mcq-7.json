@@ -1,0 +1,345 @@
+{
+  "id": "medicine-mcq-7",
+  "questions": [
+    {
+      "en": "A 46-year-old man reports exertional central chest constriction. His father developed coronary artery disease at 48; how is this family history classified?",
+      "ar": "رجل عمره 46 سنة يشكو من ضيق وسط الصدر عند الجهد. أصيب والده بمرض الشريان التاجي بعمر 48؛ كيف يُصنَّف هذا التاريخ العائلي؟",
+      "options_en": [
+        "Early-onset, as under 55 years",
+        "Late-onset, as over 55 years",
+        "Early-onset, as under 50 years",
+        "Not familial unless under 40 years"
+      ],
+      "options_ar": [
+        "بداية مبكرة، لأنه دون 55 سنة",
+        "بداية متأخرة، لأنه فوق 55 سنة",
+        "بداية مبكرة، لأنه دون 50 سنة",
+        "ليس عائلياً إلا دون 40 سنة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 62-year-old woman has constricting central chest discomfort when walking, relieved 4 minutes after glyceryl trinitrate (GTN). What best explains her symptoms?",
+      "ar": "امرأة عمرها 62 سنة تشكو من ضيق وسط الصدر عند المشي، ويزول بعد 4 دقائق من نترات الغليسيريل (GTN). ما أفضل تفسير لأعراضها؟",
+      "options_en": [
+        "Transient myocardial ischemia from supply-demand imbalance",
+        "Angina at rest without myocardial injury",
+        "Partial occlusion causing partial-thickness infarction",
+        "Myocardial necrosis from complete occlusion"
+      ],
+      "options_ar": [
+        "إقفار عابر لاختلال إمداد الأوكسيجين والطلب",
+        "ذبحة عند الراحة دون إصابة قلبية",
+        "احتشاء جزئي السماكة لانسداد جزئي",
+        "نخر عضلة القلب لانسداد كامل"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old man has prolonged chest pain, nausea and ST-segment elevation. What does this ECG pattern indicate?",
+      "ar": "رجل عمره 70 سنة لديه ألم صدر مطوّل وغثيان وارتفاع قطعة (ST). ماذا يعني تخطيط القلب هذا؟",
+      "options_en": [
+        "Partial coronary occlusion, unstable angina",
+        "Ventricular dysfunction before hospital discharge",
+        "Major coronary occlusion, transmural infarction",
+        "No myocardial injury, unstable angina"
+      ],
+      "options_ar": [
+        "انسداد تاجي جزئي وذبحة غير مستقرة",
+        "ضعف بطيني قبل الخروج من المستشفى",
+        "انسداد تاجي رئيسي واحتشاء كامل السماكة",
+        "لا إصابة قلبية وذبحة غير مستقرة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old woman has angina at rest, with no detectable rise in serial troponin. What is the most likely diagnosis?",
+      "ar": "امرأة عمرها 58 سنة لديها ذبحة عند الراحة، ولا ارتفاع قابل للكشف في التروبونين المتسلسل. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Myocardial infarction with myocardial necrosis",
+        "Transmural infarction from major occlusion",
+        "Stable angina relieved by rest",
+        "Unstable angina without myocardial injury"
+      ],
+      "options_ar": [
+        "احتشاء عضلة القلب مع نخر قلبي",
+        "احتشاء كامل السماكة لانسداد رئيسي",
+        "ذبحة مستقرة تزول بالراحة",
+        "ذبحة غير مستقرة دون إصابة قلبية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 66-year-old man with suspected acute coronary syndrome is admitted urgently, but primary percutaneous coronary intervention (PCI) cannot be achieved. What reperfusion alternative is indicated?",
+      "ar": "رجل عمره 66 سنة يُشتبه بمتلازمة تاجية حادة وأُدخل بصورة عاجلة، لكن التدخل التاجي الأولي (PCI) غير ممكن. ما بديل إعادة التروية المناسب؟",
+      "options_en": [
+        "Echocardiography before discharge only",
+        "Intravenous opiates alone",
+        "Immediate thrombolytic therapy",
+        "Serial troponin measurement only"
+      ],
+      "options_ar": [
+        "تخطيط صدى القلب قبل الخروج فقط",
+        "أفيونات وريدية فقط",
+        "علاج حالّ للخثرة فوراً",
+        "قياس التروبونين المتسلسل فقط"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man arrives 6 hours after onset of myocardial infarction. What first aspirin dose should he receive orally?",
+      "ar": "رجل عمره 60 سنة وصل بعد 6 ساعات من بدء احتشاء عضلة القلب (myocardial infarction). ما أول جرعة أسبرين (aspirin) تُعطى له بالفم؟",
+      "options_en": [
+        "150 mg",
+        "300 mg",
+        "75 mg",
+        "600 mg"
+      ],
+      "options_ar": [
+        "150 ملغ",
+        "300 ملغ",
+        "75 ملغ",
+        "600 ملغ"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 55-year-old woman has unstable angina with ongoing chest pain. Which first-aid drug is valuable sublingually?",
+      "ar": "امرأة عمرها 55 سنة لديها ذبحة صدرية غير مستقرة (unstable angina) وألم صدري مستمر. ما الدواء المفيد كإسعاف أولي تحت اللسان؟",
+      "options_en": [
+        "Amlodipine",
+        "Metoprolol",
+        "Glyceryl trinitrate",
+        "Aspirin"
+      ],
+      "options_ar": [
+        "أملوديبين (amlodipine)",
+        "ميتوبرولول (metoprolol)",
+        "ثلاثي نترات الغليسيريل (glyceryl trinitrate)",
+        "أسبرين (aspirin)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "How do beta-blockers lower myocardial oxygen demand?",
+      "ar": "كيف تخفض حاصرات بيتا (beta-blockers) طلب عضلة القلب للأوكسيجين؟",
+      "options_en": [
+        "Increase heart rate and contractility",
+        "Reduce pressure and contractility only",
+        "Increase SA node firing rate",
+        "Reduce heart rate, blood pressure, contractility"
+      ],
+      "options_ar": [
+        "تزيد النبض والانقباضية",
+        "تخفض الضغط والانقباضية فقط",
+        "تزيد إطلاق العقدة الجيبية (SA)",
+        "تخفض النبض وضغط الدم والانقباضية"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 65-year-old man stopped his beta-blocker abruptly before surgery. Which rebound complication may occur?",
+      "ar": "رجل عمره 65 سنة أوقف حاصر بيتا فجأة قبل الجراحة. ما المضاعفة الارتدادية التي قد تحدث؟",
+      "options_en": [
+        "Dangerous arrhythmias",
+        "Improved angina symptoms",
+        "Severe bradycardia",
+        "Lower myocardial oxygen demand"
+      ],
+      "options_ar": [
+        "اضطرابات نظم خطيرة",
+        "تحسّن أعراض الذبحة",
+        "بطء شديد في النبض",
+        "انخفاض طلب عضلة القلب للأوكسيجين"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 70-year-old woman taking amlodipine develops reflex tachycardia. Which drug should it best be combined with?",
+      "ar": "امرأة عمرها 70 سنة تأخذ أملوديبين (amlodipine) وحدث لديها تسارع نبض انعكاسي. ما الدواء الأفضل جمعه معه؟",
+      "options_en": [
+        "Sublingual glyceryl trinitrate",
+        "Aspirin",
+        "A beta-blocker",
+        "Another dihydropyridine"
+      ],
+      "options_ar": [
+        "ثلاثي نترات الغليسيريل تحت اللسان",
+        "أسبرين (aspirin)",
+        "حاصر بيتا (beta-blocker)",
+        "دايهيدروبيريدين آخر (dihydropyridine)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man develops constricting central chest discomfort on exertion, relieved by glyceryl trinitrate (GTN) within 5 minutes. What imbalance causes this symptom complex?",
+      "ar": "رجل عمره 58 سنة يشعر بانزعاج ضاغط وسط الصدر عند الجهد، ويزول بالغليسيريل ثلاثي النترات (GTN) خلال 5 دقائق. ما الاختلال المسبب لهذه الأعراض؟",
+      "options_en": [
+        "Partial occlusion without myocardial ischaemia",
+        "Transient myocardial oxygen supply-demand imbalance",
+        "Increased ventricular function after infarction",
+        "Permanent myocardial necrosis from occlusion"
+      ],
+      "options_ar": [
+        "انسداد جزئي دون نقص تروية القلب",
+        "اختلال مؤقت بإمداد عضلة القلب بالأوكسيجين وطلبها",
+        "زيادة وظيفة البطين بعد الاحتشاء",
+        "نخر دائم بعضلة القلب بسبب الانسداد"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 64-year-old woman has angina at rest, with no detectable troponin rise and no myocardial necrosis. What is the most likely diagnosis?",
+      "ar": "امرأة عمرها 64 سنة لديها ذبحة عند الراحة، دون ارتفاع قابل للكشف بالتروبونين ودون نخر بعضلة القلب. ما التشخيص الأرجح؟",
+      "options_en": [
+        "Transmural myocardial infarction",
+        "Partial-thickness myocardial infarction",
+        "Unstable angina",
+        "Stable exertional angina pectoris"
+      ],
+      "options_ar": [
+        "احتشاء عضلة القلب كامل السماكة",
+        "احتشاء عضلة القلب جزئي السماكة",
+        "الذبحة غير المستقرة",
+        "الذبحة الصدرية المستقرة عند الجهد"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 70-year-old man with prolonged cardiac pain and breathlessness has ST-segment elevation on ECG. What does this finding indicate?",
+      "ar": "رجل عمره 70 سنة لديه ألم قلبي طويل وضيق نفس، مع ارتفاع مقطع ST في تخطيط القلب (ECG). ماذا يعني هذا؟",
+      "options_en": [
+        "Transient ischaemia relieved by rest",
+        "Major coronary occlusion, transmural infarction",
+        "Partial coronary occlusion, partial-thickness infarction",
+        "No myocardial injury or necrosis"
+      ],
+      "options_ar": [
+        "نقص تروية مؤقت يزول بالراحة",
+        "انسداد رئيسي تاجي واحتشاء كامل السماكة",
+        "انسداد جزئي تاجي واحتشاء جزئي السماكة",
+        "لا إصابة ولا نخر بعضلة القلب"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "Which regular exercise pattern has a protective effect against atherosclerosis?",
+      "ar": "أي نمط تمرين منتظم له تأثير وقائي ضد تصلب الشرايين؟",
+      "options_en": [
+        "Cycling 20 minutes, once monthly",
+        "Swimming 60 minutes, once monthly",
+        "Brisk walking 5 minutes, once weekly",
+        "Brisk walking 20 minutes, two-three times weekly"
+      ],
+      "options_ar": [
+        "ركوب دراجة 20 دقيقة، مرة شهرياً",
+        "سباحة 60 دقيقة، مرة شهرياً",
+        "مشي سريع 5 دقائق، مرة أسبوعياً",
+        "مشي سريع 20 دقيقة، مرتين-ثلاث أسبوعياً"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 72-year-old man needs immediate reperfusion therapy, but primary percutaneous coronary intervention (PCI) cannot be achieved. What therapy is indicated instead?",
+      "ar": "رجل عمره 72 سنة يحتاج إعادة تروية فورية، لكن التدخل التاجي عبر الجلد الأولي (PCI) غير ممكن. ما العلاج المناسب بدلاً منه؟",
+      "options_en": [
+        "Intravenous opiate analgesia",
+        "Serial troponin measurement",
+        "Thrombolytic therapy",
+        "Echocardiography before discharge"
+      ],
+      "options_ar": [
+        "مسكن أفيوني وريدي",
+        "قياس التروبونين بشكل متسلسل",
+        "العلاج الحالّ للخثرة",
+        "تخطيط صدى القلب قبل المغادرة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 58-year-old man stops bisoprolol suddenly and develops worsening angina with a dangerous arrhythmia. What mechanism explains this?",
+      "ar": "رجل عمره 58 سنة أوقف بيسوبرولول فجأة، فازدادت الذبحة لديه وظهر اضطراب خطير في النظم. ما الآلية التي تفسّر ذلك؟",
+      "options_en": [
+        "AV-node inhibition from diltiazem therapy",
+        "Rebound after abrupt beta-blocker withdrawal",
+        "Slow SA-node firing from verapamil",
+        "Reflex tachycardia from dihydropyridine therapy"
+      ],
+      "options_ar": [
+        "تثبيط العقدة الأذينية البطينية من ديلتيازيم",
+        "تأثير ارتدادي بعد إيقاف حاصر بيتا فجأة",
+        "بطء إطلاق العقدة الجيبية من فيراباميل",
+        "تسرّع انعكاسي من علاج ديهيدروبيريدين"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 64-year-old woman with angina starts nifedipine alone and develops reflex tachycardia. Why is adding a beta-blocker preferred?",
+      "ar": "امرأة عمرها 64 سنة عندها ذبحة بدأت نيفيديبين وحده فظهر لديها تسرّع انعكاسي. لماذا يُفضّل إضافة حاصر بيتا؟",
+      "options_en": [
+        "It increases heart rate further",
+        "It counters tachycardia, lowering oxygen demand",
+        "It raises blood pressure and contractility",
+        "It increases myocardial oxygen demand"
+      ],
+      "options_ar": [
+        "يزيد سرعة القلب أكثر",
+        "يقاوم التسرّع ويقلّل طلب الأوكسيجين القلبي",
+        "يرفع الضغط وقوة الانقباض",
+        "يزيد طلب الأوكسيجين القلبي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "How does rupture of a plaque's fibrous cap lead to STEMI?",
+      "ar": "كيف يؤدي تمزّق الغطاء الليفي للويحة إلى احتشاء عضلة القلب (STEMI)؟",
+      "options_en": [
+        "Clot forms around rupture, blocking artery",
+        "AV conduction becomes inhibited",
+        "SA node fires more slowly",
+        "Reflex tachycardia blocks the artery"
+      ],
+      "options_ar": [
+        "تتكوّن جلطة حول التمزّق فتسدّ الشريان",
+        "يُثبّط التوصيل عبر العقدة الأذينية البطينية",
+        "تطلق العقدة الجيبية ببطء أكثر",
+        "يسدّ التسرّع الانعكاسي الشريان"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Why can verapamil be used as monotherapy for angina, unlike nifedipine?",
+      "ar": "لماذا يمكن استعمال فيراباميل وحده لعلاج الذبحة، بخلاف نيفيديبين؟",
+      "options_en": [
+        "It causes reflex tachycardia alone",
+        "It increases myocardial oxygen demand",
+        "It raises rate, pressure, contractility",
+        "It slows SA firing, inhibits AV conduction"
+      ],
+      "options_ar": [
+        "يسبّب تسرّعاً انعكاسياً وحده",
+        "يزيد طلب الأوكسيجين القلبي",
+        "يرفع السرعة والضغط والانقباض",
+        "يبطئ العقدة الجيبية ويثبّط التوصيل الأذيني البطيني"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 59-year-old woman after myocardial infarction continues antithrombotic aspirin after the first tablet. Which maintenance regimen is correct?",
+      "ar": "امرأة عمرها 59 سنة بعد احتشاء عضلة القلب تستمر على الأسبرين (aspirin) المضاد للتخثر بعد القرص الأول. ما نظام الاستمرار الصحيح؟",
+      "options_en": [
+        "75–325 mg orally once daily",
+        "300 mg orally within 12 hours",
+        "300 mg sublingually once daily",
+        "75–325 mg orally once only"
+      ],
+      "options_ar": [
+        "75–325 ملغ فموياً مرة يومياً",
+        "300 ملغ فموياً خلال 12 ساعة",
+        "300 ملغ تحت اللسان مرة يومياً",
+        "75–325 ملغ فموياً مرة واحدة فقط"
+      ],
+      "answer": 0
+    }
+  ]
+}

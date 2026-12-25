@@ -1,0 +1,430 @@
+{
+  "id": "theory-mcq-2",
+  "questions": [
+    {
+      "en": "A 50-year-old man breathes spontaneously during maintenance, and excess fresh gas flow accumulates. What does the adjustable pressure limiting (APL) valve allow?",
+      "ar": "يتنفس رجل عمره 50 سنة تلقائياً أثناء استمرار التخدير، ويتراكم تدفّق الغاز الطازج الزائد. ماذا يسمح به صمام تحديد الضغط القابل للضبط (APL)؟",
+      "options_en": [
+        "Room air to enter system",
+        "Exhaled gas to remain trapped",
+        "Exhaled and excess gas to leave",
+        "Fresh gas to bypass patient"
+      ],
+      "options_ar": [
+        "دخول هواء الغرفة إلى النظام",
+        "بقاء الغاز الزفيري محبوساً",
+        "خروج الغاز الزفيري والزائد",
+        "تجاوز الغاز الطازج للمريض"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "An APL valve is inspected before induction. Which three ports does it have?",
+      "ar": "يُفحص صمام تحديد الضغط القابل للضبط (APL) قبل بدء التخدير. ما المنافذ الثلاثة التي يحتوي عليها؟",
+      "options_en": [
+        "Inlet, exhaust and reservoir ports",
+        "Inlet, patient and reservoir ports",
+        "Inlet, patient and exhaust ports",
+        "Patient, exhaust and vaporizer ports"
+      ],
+      "options_ar": [
+        "منافذ الدخول والعادم وكيس الخزّان",
+        "منافذ الدخول والمريض وكيس الخزّان",
+        "منافذ الدخول والمريض والعادم",
+        "منافذ المريض والعادم والمبخّرة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 30-year-old woman receives assisted ventilation. The clinician turns the APL dial, increasing spring tension on its lightweight disc. What directly increases?",
+      "ar": "تتلقى امرأة عمرها 30 سنة التهوية المساعَدة. يدير الطبيب قرص ضبط صمام (APL)، فيزيد شدّ النابض على القرص الخفيف. ما الذي يزيد مباشرة؟",
+      "options_en": [
+        "Valve opening pressure",
+        "Breathing system dead space",
+        "Room air entry",
+        "Condensed water surface tension"
+      ],
+      "options_ar": [
+        "ضغط فتح الصمام",
+        "الحيّز الميّت لنظام التنفس",
+        "دخول هواء الغرفة",
+        "الشدّ السطحي للماء المتكثّف"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 60-year-old man is ventilated while the scavenging system malfunctions, causing excessive negative pressure and keeping the APL valve open throughout respiration. What results?",
+      "ar": "يُهوّى رجل عمره 60 سنة بينما يتعطل نظام جمع الغازات الزائدة والتخلّص منها، فيسبب ضغطاً سلبياً مفرطاً ويبقي صمام (APL) مفتوحاً طوال التنفس. ما النتيجة؟",
+      "options_en": [
+        "Excessive positive pressure on patient",
+        "Enormous increase in dead space",
+        "Loss of all fresh gas",
+        "Disc sticking from condensed water"
+      ],
+      "options_ar": [
+        "ضغط إيجابي مفرط على المريض",
+        "زيادة هائلة في الحيّز الميّت",
+        "فقدان كل الغاز الطازج",
+        "التصاق القرص بسبب الماء المتكثّف"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 25-year-old woman receives assisted ventilation with the APL valve closed, exposing her to excessive positive pressure. In some designs, safety relief actuates near what pressure?",
+      "ar": "تتلقى امرأة عمرها 25 سنة التهوية المساعَدة وصمام (APL) مغلق، فتتعرض لضغط إيجابي مفرط. في بعض التصاميم، عند أي ضغط تقريباً تعمل آلية الأمان؟",
+      "options_en": [
+        "20 cm H₂O",
+        "40 cm H₂O",
+        "60 cm H₂O",
+        "100 cm H₂O"
+      ],
+      "options_ar": [
+        "20 سم ماء",
+        "40 سم ماء",
+        "60 سم ماء",
+        "100 سم ماء"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "During a long operation, water vapour from a 40-year-old man's exhaled gas condenses on the APL valve. What usually prevents the disc sticking?",
+      "ar": "أثناء عملية طويلة، يتكثّف بخار الماء من الغاز الزفيري لرجل عمره 40 سنة على صمام (APL). ما الذي يمنع عادةً التصاق القرص؟",
+      "options_en": [
+        "Hydrophobic disc repels water",
+        "Dial controls opening pressure",
+        "Exhaust opens to atmosphere",
+        "Spring holds disc firmly"
+      ],
+      "options_ar": [
+        "القرص الكاره للماء يطرده",
+        "قرص الضبط يتحكم بضغط الفتح",
+        "العادم مفتوح على الجو",
+        "النابض يثبّت القرص بقوة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "The APL exhaust port is not open to the atmosphere. Using a shroud, it can instead connect to what?",
+      "ar": "منفذ عادم صمام (APL) غير مفتوح على الجو. باستخدام غطاء، إلى ماذا يمكن وصله بدلاً من ذلك؟",
+      "options_en": [
+        "Fresh gas outlet",
+        "Reservoir bag",
+        "Patient airway",
+        "Scavenging system"
+      ],
+      "options_ar": [
+        "مخرج الغاز الطازج",
+        "كيس الخزّان",
+        "المسلك الهوائي للمريض",
+        "نظام جمع الغازات الزائدة والتخلّص منها"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 40-year-old man under anaesthesia breathes oxygen and inhaled agent through an assembly linking his airway to the machine and removing exhaled carbon dioxide. What is this assembly?",
+      "ar": "رجل عمره 40 سنة تحت التخدير يتنفس أوكسيجين وعاملاً مستنشقاً عبر مجموعة تربط مسلكه الهوائي بالجهاز وتزيل ثاني أكسيد الكربون الزفيري. ما هذه المجموعة؟",
+      "options_en": [
+        "Reservoir bag",
+        "Expiratory valve",
+        "Breathing system",
+        "Corrugated tube"
+      ],
+      "options_ar": [
+        "كيس الخزّان (reservoir bag)",
+        "الصمام الزفيري (expiratory valve)",
+        "نظام التنفس (breathing system)",
+        "أنبوب مموّج (corrugated tube)"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 30-year-old woman is ventilated with total rebreathing allowed in the circuit. Which added component is required with flow-directing valves?",
+      "ar": "امرأة عمرها 30 سنة تتلقى التهوية مع السماح بإعادة التنفس الكاملة في الدائرة. ما المكوّن الإضافي المطلوب مع الصمامات الموجّهة للجريان؟",
+      "options_en": [
+        "Corrugated connecting tube",
+        "Fresh gas entry port",
+        "Carbon dioxide absorber",
+        "Reservoir bag"
+      ],
+      "options_ar": [
+        "أنبوب ربط مموّج",
+        "منفذ دخول الغاز الطازج",
+        "ممتص ثاني أكسيد الكربون",
+        "كيس الخزّان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 60-year-old man exhales into the circuit during maintenance. Through which component is expired gas vented to the atmosphere?",
+      "ar": "رجل عمره 60 سنة يزفر داخل الدائرة أثناء استمرار التخدير. عبر أي مكوّن يُطرح الغاز الزفيري إلى الجو؟",
+      "options_en": [
+        "Fresh gas entry port",
+        "Patient airway port",
+        "Expiratory port or valve",
+        "Reservoir bag"
+      ],
+      "options_ar": [
+        "منفذ دخول الغاز الطازج",
+        "منفذ مسلك هواء المريض",
+        "منفذ أو صمام زفيري",
+        "كيس الخزّان"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Which is an essential requirement for gas delivery from machine to alveoli, rather than a desirable feature?",
+      "ar": "ما المتطلب الأساسي لإيصال الغاز من الجهاز إلى الحويصلات، وليس مواصفة مرغوبة؟",
+      "options_en": [
+        "Adequate humidification of inspired gas",
+        "Economy of fresh gas",
+        "Conservation of heat",
+        "Same concentration, shortest possible time"
+      ],
+      "options_ar": [
+        "ترطيب كافٍ للغاز المستنشق",
+        "الاقتصاد في الغاز الطازج",
+        "الحفاظ على الحرارة",
+        "التركيز نفسه، أقصر وقت ممكن"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 5-year-old child breathes spontaneously through a circuit. Which pair of essential properties should it have?",
+      "ar": "طفل عمره 5 سنوات يتنفس تلقائياً عبر دائرة تنفس. ما الصفتان الأساسيتان المطلوبتان فيها؟",
+      "options_en": [
+        "Minimal dead space, low resistance",
+        "Large dead space, high resistance",
+        "Minimal dead space, high resistance",
+        "Large dead space, low resistance"
+      ],
+      "options_ar": [
+        "الحيّز الميّت الأدنى، مقاومة منخفضة",
+        "الحيّز الميّت الكبير، مقاومة مرتفعة",
+        "الحيّز الميّت الأدنى، مقاومة مرتفعة",
+        "الحيّز الميّت الكبير، مقاومة منخفضة"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Efficiency of a desirable system during spontaneous and controlled ventilation is judged by what?",
+      "ar": "بماذا تُقاس كفاءة النظام المرغوب أثناء التهوية (ventilation) التلقائية والمسيطر عليها؟",
+      "options_en": [
+        "Heat conservation, lightweight design",
+        "CO₂ elimination, fresh gas utilization",
+        "Humidification, convenience during use",
+        "Dead space, airway resistance"
+      ],
+      "options_ar": [
+        "الحفاظ على الحرارة وخفّة الوزن",
+        "إزالة ثاني أكسيد الكربون واستخدام الغاز الطازج",
+        "الترطيب وسهولة الاستخدام",
+        "الحيّز الميّت ومقاومة المسلك الهوائي"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-year-old woman has a long operation; her system economizes fresh gas, conserves heat, and humidifies inspired gas. These are which features?",
+      "ar": "امرأة عمرها 70 سنة في عملية طويلة؛ نظامها يقتصد بالغاز الطازج ويحافظ على الحرارة ويرطّب الغاز المستنشق. ما تصنيف هذه المواصفات؟",
+      "options_en": [
+        "Reservoir bag functions",
+        "Flow-directing valve functions",
+        "Desirable system features",
+        "Essential circuit requirements"
+      ],
+      "options_ar": [
+        "وظائف كيس الخزّان",
+        "وظائف الصمامات الموجّهة للجريان",
+        "مواصفات النظام المرغوب",
+        "المتطلبات الأساسية للدائرة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 35-year-old man during maintenance with a system without CO₂ absorber has very low fresh gas flow and rising expired CO₂. What mechanism best explains this?",
+      "ar": "رجل عمره 35 سنة أثناء استمرار التخدير بنظام دون ممتصّ لثاني أكسيد الكربون، تدفّق الغاز الطازج منخفض جداً وثاني أكسيد الكربون الزفيري يرتفع. ما الآلية الأرجح؟",
+      "options_en": [
+        "Suffocation from absent fresh gas",
+        "Total rebreathing through circle absorber",
+        "Wastage from excess fresh gas",
+        "Ineffective elimination of CO₂"
+      ],
+      "options_ar": [
+        "اختناق بسبب غياب الغاز الطازج",
+        "إعادة تنفس كاملة عبر ممتصّ الدائرة",
+        "هدر بسبب زيادة الغاز الطازج",
+        "إزالة غير فعّالة لثاني أكسيد الكربون"
+      ],
+      "answer": 3
+    },
+    {
+      "en": "A 40-year-old woman is ventilated through a breathing system after fresh gas flow is accidentally switched off. What immediate danger follows?",
+      "ar": "تُهوّى امرأة عمرها 40 سنة عبر نظام تنفس بعد إيقاف تدفّق الغاز الطازج خطأً. ما الخطر المباشر التالي؟",
+      "options_en": [
+        "Wastage of fresh gas",
+        "Pollution of the operating theatre",
+        "Suffocation of the patient",
+        "Partial rebreathing of expired gas"
+      ],
+      "options_ar": [
+        "هدر الغاز الطازج",
+        "تلوّث غرفة العمليات",
+        "اختناق المريضة",
+        "إعادة تنفس جزئية للغاز الزفيري"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "Why does an open system, such as gauze with an anaesthetic drop, cause no rebreathing?",
+      "ar": "لماذا لا يسبّب النظام المفتوح، مثل الشاش مع قطرة عامل تخدير، إعادة تنفس؟",
+      "options_en": [
+        "Absorber removes CO₂ from gas",
+        "Reservoir returns expired gas partially",
+        "Expired gas vents freely outward",
+        "Circle returns expired gas totally"
+      ],
+      "options_ar": [
+        "يزيل الممتصّ ثاني أكسيد الكربون",
+        "يعيد الخزّان الغاز الزفيري جزئياً",
+        "يخرج الغاز الزفيري بحرّية للخارج",
+        "تعيد الدائرة الغاز الزفيري كلياً"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 6-year-old child receives anaesthesia through a Mapleson system without a CO₂ absorber during maintenance. Why is it semi-closed?",
+      "ar": "طفل عمره 6 سنوات على نظام مابلسون (Mapleson) دون ممتصّ لثاني أكسيد الكربون أثناء استمرار التخدير. لماذا يُعد النظام شبه مغلق؟",
+      "options_en": [
+        "Some expired gas is rebreathed",
+        "All expired gas is rebreathed",
+        "Expired CO₂ is absorbed",
+        "No expired gas is rebreathed"
+      ],
+      "options_ar": [
+        "يُعاد تنفس بعض الغاز الزفيري",
+        "يُعاد تنفس كل الغاز الزفيري",
+        "يُمتص ثاني أكسيد الكربون الزفيري",
+        "لا يُعاد تنفس أي غاز زفيري"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "A 55-year-old man is ventilated through a circle system with unidirectional flow and total rebreathing. How is CO₂ accumulation prevented?",
+      "ar": "يُهوّى رجل عمره 55 سنة عبر نظام دائرة ذي جريان أحادي الاتجاه وإعادة تنفس كاملة. كيف يُمنع تراكم ثاني أكسيد الكربون؟",
+      "options_en": [
+        "Absorber removes expired CO₂",
+        "Reservoir allows partial rebreathing only",
+        "Expired gas vents through gauze",
+        "Nasal cannula prevents all rebreathing"
+      ],
+      "options_ar": [
+        "يزيل الممتصّ ثاني أكسيد الكربون",
+        "يسمح الخزّان بإعادة تنفس جزئية فقط",
+        "يخرج الغاز الزفيري عبر الشاش",
+        "تمنع القنية الأنفية كل إعادة التنفس"
+      ],
+      "answer": 0
+    },
+    {
+      "en": "Which bidirectional-flow systems are classified as efferent reservoir systems without CO₂ absorption?",
+      "ar": "أي أنظمة ذات جريان ثنائي الاتجاه تُصنّف أنظمة خزّان صادرة دون امتصاص لثاني أكسيد الكربون؟",
+      "options_en": [
+        "Mapleson A, B, C, Lack",
+        "Mapleson D, E, F, Bain",
+        "Circle system with absorber",
+        "Humphrey ADE combined system"
+      ],
+      "options_ar": [
+        "مابلسون A وB وC ولاك",
+        "مابلسون D وE وF وبين",
+        "نظام الدائرة مع الممتصّ",
+        "نظام همفري ADE المدمج"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 60-year-old woman has good CO₂ elimination, but fresh gas flow remains far above optimum throughout maintenance. What efficiency problem results?",
+      "ar": "امرأة عمرها 60 سنة لديها إزالة جيدة لثاني أكسيد الكربون، لكن تدفّق الغاز الطازج يبقى أعلى بكثير من الأمثل أثناء استمرار التخدير. ما مشكلة الكفاءة الناتجة؟",
+      "options_en": [
+        "Ineffective elimination of CO₂",
+        "Wastage of fresh gas",
+        "Total rebreathing of expired gas",
+        "Suffocation from absent fresh gas"
+      ],
+      "options_ar": [
+        "إزالة غير فعّالة لثاني أكسيد الكربون",
+        "هدر الغاز الطازج",
+        "إعادة تنفس كاملة للغاز الزفيري",
+        "اختناق بسبب غياب الغاز الطازج"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A 70-kg man during maintenance produces 200 mL/minute of carbon dioxide, with end-tidal concentration 5%. What alveolar ventilation eliminates it?",
+      "ar": "رجل وزنه 70 كغ أثناء صيانة التخدير ينتج 200 مل/دقيقة من ثاني أكسيد الكربون، وتركيزه نهاية الزفير 5%. ما التهوية السنخية اللازمة لطرحه؟",
+      "options_en": [
+        "2 L/minute",
+        "6 L/minute",
+        "4 L/minute",
+        "8 L/minute"
+      ],
+      "options_ar": [
+        "2 لتر/دقيقة",
+        "6 لتر/دقيقة",
+        "4 لتر/دقيقة",
+        "8 لتر/دقيقة"
+      ],
+      "answer": 2
+    },
+    {
+      "en": "A 65-year-old woman in recovery has alveolar ventilation below 4 L/minute. Which complication should be watched for?",
+      "ar": "امرأة عمرها 65 سنة في الإفاقة، والتهوية السنخية عندها أقل من 4 لتر/دقيقة. ما المضاعفة التي يجب الانتباه لها؟",
+      "options_en": [
+        "Atelectasis",
+        "Hypercarbia",
+        "Hypocarbia",
+        "Laryngospasm"
+      ],
+      "options_ar": [
+        "الانخماص الرئوي",
+        "فرط ثاني أكسيد الكربون في الدم",
+        "نقص ثاني أكسيد الكربون في الدم",
+        "تشنّج الحنجرة"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "During induction, a set gas concentration must reach a man's alveoli in the shortest possible time. Where should fresh gas flow be delivered?",
+      "ar": "أثناء بدء التخدير، يجب أن يصل تركيز مضبوط من الغاز إلى حويصلات رجل في أقصر وقت ممكن. أين يجب إيصال تدفّق الغاز الطازج؟",
+      "options_en": [
+        "Into scavenging system",
+        "As near patient's airway as possible",
+        "Into reservoir bag only",
+        "Far from patient's airway"
+      ],
+      "options_ar": [
+        "داخل نظام جمع الغازات الزائدة والتخلّص منها",
+        "أقرب ما يمكن من مجرى هواء المريض",
+        "داخل كيس الخزّان فقط",
+        "بعيداً عن مجرى هواء المريض"
+      ],
+      "answer": 1
+    },
+    {
+      "en": "A woman is connected to an afferent reservoir system with adequate fresh gas flow; its expiratory valve is near her. Apparatus dead space extends to which point?",
+      "ar": "امرأة موصولة بنظام الخزّان الوارد مع تدفّق الغاز الطازج الكافي، وصمام الزفير قريب منها. إلى أي نقطة يمتد الحيّز الميّت للجهاز؟",
+      "options_en": [
+        "Expiratory valve near patient",
+        "Fresh gas entry point",
+        "Reservoir bag outlet",
+        "Bifurcation of two limbs"
+      ],
+      "options_ar": [
+        "صمام الزفير القريب من المريضة",
+        "نقطة دخول الغاز الطازج",
+        "مخرج كيس الخزّان",
+        "نقطة تفرّع الذراعين"
+      ],
+      "answer": 0
+    }
+  ]
+}
