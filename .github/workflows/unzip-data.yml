@@ -1,0 +1,15 @@
+name: Unzip lectures data
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for z in JokerLecturesData-part*.zip JokerLecturesMCQ.zip; do unzip -o "$z"; done
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add manifest.json lectures mcq quiz
+          git commit -m "Add lectures, MCQ and quiz data" || echo "nothing"
+          git push
