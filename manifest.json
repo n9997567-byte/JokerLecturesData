@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "subjects": [
     {
       "id": "surgery",
@@ -253,24 +253,6 @@
           "en": "Blood Warmer",
           "ar": "مدفئ الدم",
           "pages": 5
-        }
-      ]
-    },
-    {
-      "id": "test",
-      "icon": "book.fill",
-      "ar": "تجريبي",
-      "en": "test",
-      "color": "#0d94a6",
-      "lectures": [
-        {
-          "id": "test-1",
-          "no": 1,
-          "en": "تجريبي",
-          "ar": "tset",
-          "pages": 3,
-          "rev": 1,
-          "hash": "f90943caab7366dfb524bcd4a3d31615affe6865eea0dd5e24f1171f072c3984"
         }
       ]
     }
