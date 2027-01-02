@@ -22,20 +22,20 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.27",
-          "buildVersion": "27",
-          "date": "2027-01-02T12:46:59Z",
+          "version": "1.0.32",
+          "buildVersion": "32",
+          "date": "2027-01-02T15:00:47Z",
           "localizedDescription": "تحديث جوكر التخدير: إشعار داخل التطبيق عند نزول تحديث جديد مع زر حدّث الآن، وفحص تحديث التطبيق من الإعدادات.",
           "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-          "size": 2544799,
+          "size": 7924532,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.27",
-      "versionDate": "2027-01-02T12:46:59Z",
+      "version": "1.0.32",
+      "versionDate": "2027-01-02T15:00:47Z",
       "versionDescription": "تحديث جوكر التخدير: إشعار داخل التطبيق عند نزول تحديث جديد مع زر حدّث الآن، وفحص تحديث التطبيق من الإعدادات.",
       "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-      "size": 2544799
+      "size": 7924532
     }
   ],
   "news": []
