@@ -1,0 +1,42 @@
+{
+  "name": "جوكر التخدير تحديث",
+  "identifier": "com.nour.jokerlectures.source44",
+  "subtitle": "تحديثات تطبيق جوكر التخدير",
+  "description": "مصدر تحديثات تطبيق جوكر التخدير الرسمي من نور صبري.",
+  "iconURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/icon.png",
+  "website": "https://github.com/n9997567-byte/JokerLecturesData",
+  "tintColor": "19B6A0",
+  "featuredApps": [
+    "com.nour.jokerlectures"
+  ],
+  "apps": [
+    {
+      "name": "جوكر التخدير",
+      "bundleIdentifier": "com.nour.jokerlectures",
+      "developerName": "نور صبري",
+      "subtitle": "محاضرات واختبارات تقنيات التخدير",
+      "localizedDescription": "تطبيق محاضرات واختبارات MCQ لقسم تقنيات التخدير، مع تنزيل دون اتصال وتظليل وملاحظات وامتحان حقيقي.",
+      "iconURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/icon.png",
+      "tintColor": "19B6A0",
+      "category": "education",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.44",
+          "buildVersion": "44",
+          "date": "2027-01-02T20:07:04Z",
+          "localizedDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
+          "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/ee31797e63d0d7fcc48e3c1f9730b45f8ff39516/app/JokerLectures-unsigned.ipa",
+          "size": 8488364,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.44",
+      "versionDate": "2027-01-02T20:07:04Z",
+      "versionDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
+      "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/ee31797e63d0d7fcc48e3c1f9730b45f8ff39516/app/JokerLectures-unsigned.ipa",
+      "size": 8488364
+    }
+  ],
+  "news": []
+}
