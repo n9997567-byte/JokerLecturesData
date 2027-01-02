@@ -22,20 +22,20 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.46",
-          "buildVersion": "46",
-          "date": "2027-01-02T20:48:38Z",
+          "version": "1.0.47",
+          "buildVersion": "47",
+          "date": "2027-01-02T20:55:46Z",
           "localizedDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
           "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-          "size": 6454371,
+          "size": 6454468,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.46",
-      "versionDate": "2027-01-02T20:48:38Z",
+      "version": "1.0.47",
+      "versionDate": "2027-01-02T20:55:46Z",
       "versionDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
       "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-      "size": 6454371
+      "size": 6454468
     }
   ],
   "news": []
