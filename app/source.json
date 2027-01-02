@@ -22,20 +22,20 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.42",
-          "buildVersion": "42",
-          "date": "2027-01-02T19:20:09Z",
-          "localizedDescription": "تحديث جوكر التخدير: إشعار داخل التطبيق عند نزول تحديث جديد مع زر حدّث الآن، وفحص تحديث التطبيق من الإعدادات.",
+          "version": "1.0.43",
+          "buildVersion": "43",
+          "date": "2027-01-02T19:56:31Z",
+          "localizedDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
           "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-          "size": 7962684,
+          "size": 8462675,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.42",
-      "versionDate": "2027-01-02T19:20:09Z",
-      "versionDescription": "تحديث جوكر التخدير: إشعار داخل التطبيق عند نزول تحديث جديد مع زر حدّث الآن، وفحص تحديث التطبيق من الإعدادات.",
+      "version": "1.0.43",
+      "versionDate": "2027-01-02T19:56:31Z",
+      "versionDescription": "تحديث جوكر التخدير: دخول بالإيميل وكلمة السر ومزامنة سحابية، استعادة كلمة السر وتأكيد الإيميل، رسائل مع الأدمن ومركز إشعارات، أدوار وصلاحيات وسجل نشاط ونسخ احتياطي، وضع صيانة وإجبار تحديث ورموز دعوة، وإصلاح اختفاء الشريط الزجاجي عند الكتابة.",
       "downloadURL": "https://raw.githubusercontent.com/n9997567-byte/JokerLecturesData/main/app/JokerLectures-unsigned.ipa",
-      "size": 7962684
+      "size": 8462675
     }
   ],
   "news": []
