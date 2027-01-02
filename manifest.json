@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "subjects": [
     {
       "id": "surgery",
@@ -253,6 +253,24 @@
           "en": "Blood Warmer",
           "ar": "مدفئ الدم",
           "pages": 5
+        }
+      ]
+    },
+    {
+      "id": "tes",
+      "icon": "book.fill",
+      "ar": "تجريب",
+      "en": "tes",
+      "color": "#b03a2e",
+      "lectures": [
+        {
+          "id": "tes-1",
+          "no": 1,
+          "en": "tes",
+          "ar": "تجريب",
+          "pages": 7,
+          "rev": 1,
+          "hash": "f999cf45ebf69fdea062672d866eca5b8b01d5436ad5fec58a654826e06d9895"
         }
       ]
     }
